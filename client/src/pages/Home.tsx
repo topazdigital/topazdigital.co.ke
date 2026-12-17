@@ -1,256 +1,769 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Sparkles, Zap, Shield, Globe, Star, ChevronRight, Phone } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Play,
+  Code2,
+  Megaphone,
+  Layers,
+  CheckCircle2,
+  Star,
+  Globe,
+  Search,
+  Palette,
+  Server,
+  Smartphone,
+  ShieldCheck,
+  Zap,
+  Quote,
+  Lightbulb,
+  PenTool,
+  Rocket,
+  BarChart3,
+  Phone,
+  Briefcase,
+  Smile,
+  Clock3,
+  ChevronRight,
+  BadgeCheck,
+  type LucideIcon,
+} from "lucide-react";
 import { servicesApi, cyberApi, productsApi, hostingApi } from "@/lib/api";
 import SEO from "@/components/SEO";
+import Brand, { Squiggle } from "@/components/Brand";
+import ServiceIcon, { tones } from "@/components/ServiceIcon";
+import CtaBanner from "@/components/CtaBanner";
+import {
+  fallbackServices,
+  fallbackCyber,
+  fallbackProducts,
+  fallbackHosting,
+  parseFeatures,
+} from "@/lib/fallback";
 
 const stats = [
-  { value: "500+", label: "Projects Delivered" },
-  { value: "98%", label: "Client Satisfaction" },
-  { value: "60+", label: "Cyber Services" },
-  { value: "24/7", label: "Support" },
+  { value: "500+", label: "Projects Delivered", icon: Briefcase },
+  { value: "150+", label: "Happy Clients", icon: Smile },
+  { value: "16+", label: "Digital Services", icon: Layers },
+  { value: "24/7", label: "Support & Care", icon: Clock3 },
 ];
 
-const features = [
-  { icon: Zap, title: "Lightning Fast", desc: "Optimized builds that load in milliseconds." },
-  { icon: Shield, title: "Secure by Default", desc: "SSL, backups and monitoring included." },
-  { icon: Globe, title: "Kenya-First", desc: "Local payments, local support, local prices." },
-  { icon: Sparkles, title: "Modern Design", desc: "Pixel-perfect UI that converts visitors." },
+const advantages = [
+  { title: "One partner, every solution", desc: "From your first domain to your first 1,000 customers, we cover design, code, marketing, hosting and cyber services." },
+  { title: "Built for Kenyan businesses", desc: "We understand the local market, mobile money and how your customers search, compare and buy." },
+  { title: "Clear prices, no surprises", desc: "Fixed quotes, honest timelines and support you can reach by phone or WhatsApp." },
+  { title: "We stay after launch", desc: "Updates, backups, SEO and support keep your website fast, safe and growing." },
+];
+
+const works = [
+  {
+    title: "Betcheza",
+    tag: "Sports Platform",
+    desc: "A bold football community platform built for fans, predictions and match-day excitement.",
+    image: "/images/work-betcheza.jpg",
+  },
+  {
+    title: "Rich Dating Network",
+    tag: "Dating & Community",
+    desc: "A warm, safe matchmaking experience with profiles, chat and real connections.",
+    image: "/images/work-dating.jpg",
+  },
+  {
+    title: "Linkups Adventures",
+    tag: "Travel & Tours",
+    desc: "A bright booking website for safaris, beaches and unforgettable group adventures.",
+    image: "/images/work-travel.jpg",
+  },
+];
+
+const steps: { no: string; title: string; desc: string; icon: LucideIcon; tone: string }[] = [
+  { no: "01", title: "Discover", desc: "We listen first. We learn about your business, your customers and your goals.", icon: Lightbulb, tone: "bg-brand-50 text-brand-600" },
+  { no: "02", title: "Design", desc: "We turn the plan into a clear, beautiful experience that fits your brand.", icon: PenTool, tone: "bg-topaz-50 text-topaz-600" },
+  { no: "03", title: "Develop", desc: "We build a fast, secure product that works beautifully on every screen.", icon: Code2, tone: "bg-violet-50 text-violet-600" },
+  { no: "04", title: "Deliver & Grow", desc: "We launch, measure and improve with SEO, content and ongoing support.", icon: Rocket, tone: "bg-emerald-50 text-emerald-600" },
+];
+
+const cyberTiles = [
+  { title: "KRA & Tax", category: "KRA", icon: "finance", tone: "bg-brand-50 text-brand-600" },
+  { title: "eCitizen", category: "eCitizen", icon: "globe", tone: "bg-topaz-50 text-topaz-600" },
+  { title: "TSC Services", category: "TSC", icon: "education", tone: "bg-violet-50 text-violet-600" },
+  { title: "NTSA", category: "NTSA", icon: "car", tone: "bg-emerald-50 text-emerald-600" },
+  { title: "NHIF / SHA", category: "Health", icon: "health", tone: "bg-rose-50 text-rose-600" },
+  { title: "HELB & KUCCPS", category: "Education", icon: "education", tone: "bg-sky-50 text-sky-600" },
+  { title: "County Services", category: "County", icon: "county", tone: "bg-amber-50 text-amber-600" },
+  { title: "Business & More", category: "All", icon: "business", tone: "bg-slate-100 text-slate-700" },
+];
+
+const curatedTiles = [
+  { slug: "web-design-development", label: "Web Design", icon: "globe" },
+  { slug: "seo-services", label: "SEO & Growth", icon: "search" },
+  { slug: "social-media-marketing", label: "Digital Marketing", icon: "share-2" },
+  { slug: "ecommerce-development", label: "eCommerce", icon: "shopping-cart" },
+  { slug: "graphic-design", label: "Branding", icon: "pen-tool" },
+  { slug: "hosting-services", label: "Hosting", icon: "server" },
+  { slug: "cyber-cafe-services", label: "Cyber Services", icon: "landmark" },
 ];
 
 export default function Home() {
-  const [services, setServices] = useState<any[]>([]);
-  const [cyber, setCyber] = useState<any[]>([]);
-  const [products, setProducts] = useState<any[]>([]);
-  const [hosting, setHosting] = useState<any[]>([]);
+  const [services, setServices] = useState<any[]>(fallbackServices.filter((s) => s.featured));
+  const [cyber, setCyber] = useState<any[]>(fallbackCyber);
+  const [products, setProducts] = useState<any[]>(fallbackProducts.filter((p) => p.image_url).slice(0, 8));
+  const [hosting, setHosting] = useState<any[]>(fallbackHosting);
 
   useEffect(() => {
-    servicesApi.list({ featured: "1" }).then((d: any) => setServices(Array.isArray(d) ? d.slice(0, 6) : [])).catch(() => {});
-    cyberApi.list({ featured: "1" }).then((d: any) => setCyber(Array.isArray(d) ? d.slice(0, 8) : [])).catch(() => {});
-    productsApi.list({ limit: 8 }).then((d: any) => setProducts(d?.items || [])).catch(() => {});
-    hostingApi.list().then((d: any) => setHosting(Array.isArray(d) ? d : [])).catch(() => {});
+    servicesApi.list({ featured: "1" }).then((d: any) => { if (Array.isArray(d) && d.length) setServices(d); }).catch(() => {});
+    cyberApi.list({ featured: "1" }).then((d: any) => { if (Array.isArray(d) && d.length) setCyber(d); }).catch(() => {});
+    productsApi.list({ limit: 8 }).then((d: any) => { if (d?.items?.length) setProducts(d.items); }).catch(() => {});
+    hostingApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setHosting(d); }).catch(() => {});
   }, []);
+
+  const allServices = services.length ? services : fallbackServices;
+  const tiles = curatedTiles.map((c) => {
+    const found = allServices.find((s) => s.slug === c.slug);
+    return { slug: c.slug, title: c.label, icon: found?.icon || c.icon };
+  });
+
+  const visibleProducts = (products.length ? products : fallbackProducts)
+    .filter((p) => p.image_url)
+    .slice(0, 4);
+  const plans = (hosting.length ? hosting : fallbackHosting).slice(0, 3);
 
   return (
     <>
-      <SEO title="Topaz Digital | Kenya's Digital Growth Partner" description="Topaz Digital offers web design, development, SEO, hosting, domains and Kenyan cyber services (KRA, eCitizen, TSC). Nairobi, Kenya." />
-      {/* HERO */}
-      <section className="relative overflow-hidden bg-navy-950 text-white">
-        <div className="absolute inset-0 bg-mesh opacity-60" />
-        <div className="absolute inset-0 bg-grid opacity-40" />
-        <div className="absolute -top-40 -right-40 w-[500px] h-[500px] bg-topaz-500/30 rounded-full blur-3xl animate-pulse-slow" />
-        <div className="absolute -bottom-40 -left-40 w-[500px] h-[500px] bg-cyan-500/20 rounded-full blur-3xl animate-pulse-slow" />
+      <SEO
+        title="Topaz Digital | We Build Digital Success Together in Kenya"
+        description="Topaz Digital builds websites, brands and online growth for Kenyan businesses. Web design, SEO, hosting, domains, premium digital products and 60+ cyber services."
+        keywords="digital agency Kenya, web design Nairobi, SEO Kenya, hosting, domains, KRA filing, eCitizen, TSC"
+      />
 
-        <div className="container-x relative pt-20 pb-24 sm:pt-28 sm:pb-32">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-sm mb-6">
-                <Sparkles size={14} className="text-topaz-400" />
-                <span className="text-navy-100">Kenya's #1 Digital Growth Partner</span>
+      {/* ───────────────────────── HERO ───────────────────────── */}
+      <section className="relative overflow-hidden bg-hero">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <div className="absolute -left-24 top-24 h-72 w-72 rounded-full bg-topaz-400/15 blur-3xl" />
+          <div className="absolute right-0 top-0 h-[30rem] w-[30rem] rounded-full bg-brand-500/15 blur-3xl" />
+          <div className="bg-dots absolute left-8 top-10 h-32 w-48 opacity-50" />
+          <div className="absolute right-10 top-8 hidden h-28 w-28 rounded-full border-[14px] border-topaz-400/20 lg:block" />
+          <svg className="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path d="M0 52 C 260 96 480 6 780 42 C 1040 74 1240 30 1440 58 V90 H0Z" fill="currentColor" />
+          </svg>
+        </div>
+
+        <div className="container-x relative grid items-center gap-12 pb-24 pt-12 sm:pt-16 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pb-28 lg:pt-20">
+          <div className="relative z-10">
+            <span className="eyebrow-pill">
+              <span className="flex h-2 w-2"><span className="absolute inline-flex h-2 w-2 animate-ping rounded-full bg-topaz-400 opacity-75" /><span className="relative inline-flex h-2 w-2 rounded-full bg-topaz-500" /></span>
+              Innovate <span className="text-navy-300">•</span> Create <span className="text-navy-300">•</span> Grow
+            </span>
+
+            <h1 className="mt-6 font-display text-[2.55rem] font-extrabold leading-[1.06] tracking-tight text-navy-950 sm:text-6xl lg:text-[4.35rem]">
+              We Build Digital Success{" "}
+              <span className="relative inline-block whitespace-nowrap pb-3 text-topaz-500">
+                Together.
+                <Squiggle className="absolute -bottom-1 left-0 text-topaz-400" />
+              </span>
+            </h1>
+
+            <p className="lead mt-6 max-w-xl">
+              From stunning websites and smart marketing to hosting, domains and every Kenyan cyber service — Topaz Digital helps ambitious businesses win online.
+            </p>
+
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <Link to="/contact" className="btn-blue">
+                Start Your Project <ArrowRight size={18} />
+              </Link>
+              <a href="#our-work" className="group inline-flex items-center gap-3 text-sm font-bold text-navy-900">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-brand-200 bg-white text-brand-600 shadow-card transition group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white">
+                  <Play size={16} fill="currentColor" />
+                </span>
+                <span>See Our Work</span>
+              </a>
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <div className="flex -space-x-2.5">
+                {["WM", "JK", "AO", "NM"].map((initials, i) => (
+                  <span
+                    key={initials}
+                    className={`inline-flex h-9 w-9 items-center justify-center rounded-full border-2 border-white text-[10px] font-extrabold text-white ${
+                      ["bg-brand-600", "bg-topaz-500", "bg-violet-600", "bg-emerald-600"][i]
+                    }`}
+                  >
+                    {initials}
+                  </span>
+                ))}
               </div>
-              <h1 className="heading text-4xl sm:text-5xl lg:text-6xl leading-[1.05] mb-6">
-                We build digital <span className="gradient-text">experiences</span> that grow your business.
-              </h1>
-              <p className="text-lg text-navy-200 max-w-xl mb-8 leading-relaxed">
-                From stunning websites and SEO to hosting, domains and every Kenyan cyber service — KRA, eCitizen, TSC, NTSA and more. One partner. Endless possibilities.
+              <div>
+                <div className="flex items-center gap-1 text-topaz-500">
+                  {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={13} fill="currentColor" />)}
+                  <span className="ml-1 text-xs font-extrabold text-navy-900">4.9/5</span>
+                </div>
+                <p className="text-xs font-medium text-navy-500">Trusted by 150+ growing businesses</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Hero visual */}
+          <div className="relative mx-auto w-full max-w-[30rem] lg:max-w-[34rem]">
+            <div className="absolute -inset-3 rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-300 via-white to-topaz-200" aria-hidden="true" />
+            <div className="absolute -inset-3 -rotate-2 rounded-[2.75rem] border border-brand-200/70" aria-hidden="true" />
+            <div className="relative overflow-hidden rounded-[2.5rem] rounded-tr-[5.5rem] border-[6px] border-white bg-brand-100 shadow-soft">
+              <img
+                src="/images/hero-woman.jpg"
+                alt="A smiling Kenyan businesswoman working on her laptop with the Nairobi skyline behind her"
+                className="aspect-[1/1.02] w-full object-cover"
+                width={1024}
+                height={1024}
+                fetchPriority="high"
+              />
+              <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-navy-950/45 to-transparent" aria-hidden="true" />
+            </div>
+
+            {/* Floating badge: development */}
+            <div className="absolute -left-2 top-8 flex animate-float items-center gap-2.5 rounded-2xl border border-white/80 bg-white/95 px-3.5 py-2.5 shadow-soft backdrop-blur sm:-left-6 sm:top-12">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-white"><Code2 size={17} /></span>
+              <div>
+                <p className="text-[10px] font-bold text-navy-500">Web & Mobile</p>
+                <p className="text-xs font-extrabold text-navy-950">Development</p>
+              </div>
+            </div>
+
+            {/* Floating badge: marketing */}
+            <div className="absolute -right-2 top-[42%] flex animate-float items-center gap-2.5 rounded-2xl border border-white/80 bg-white/95 px-3.5 py-2.5 shadow-soft backdrop-blur animation-delay-150 sm:-right-5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-topaz-500 text-white"><Megaphone size={17} /></span>
+              <div>
+                <p className="text-[10px] font-bold text-navy-500">Digital</p>
+                <p className="text-xs font-extrabold text-navy-950">Marketing</p>
+              </div>
+            </div>
+
+            {/* Floating badge: software */}
+            <div className="absolute -bottom-4 left-3 flex animate-float items-center gap-2.5 rounded-2xl border border-white/80 bg-white/95 px-3.5 py-2.5 shadow-soft backdrop-blur animation-delay-300 sm:left-6">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600 text-white"><Layers size={17} /></span>
+              <div>
+                <p className="text-[10px] font-bold text-navy-500">Smart</p>
+                <p className="text-xs font-extrabold text-navy-950">Software Solutions</p>
+              </div>
+            </div>
+
+            <div className="absolute -right-1 -top-4 hidden rotate-3 rounded-2xl bg-topaz-500 px-4 py-2.5 text-center text-white shadow-orange sm:block">
+              <p className="font-display text-xl font-extrabold leading-none">5+</p>
+              <p className="text-[9px] font-bold uppercase tracking-wider">Years of impact</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── SERVICES STRIP ───────────────────────── */}
+      <section className="relative -mt-6 pb-4">
+        <div className="container-x">
+          <div className="grid gap-8 rounded-[2rem] border border-navy-100 bg-white p-6 shadow-soft sm:p-8 lg:grid-cols-12 lg:gap-10 lg:p-10">
+            <div className="lg:col-span-4">
+              <span className="eyebrow">Our Services</span>
+              <h2 className="mt-3 font-display text-2xl font-extrabold leading-tight tracking-tight text-navy-950 sm:text-3xl">
+                Everything you need to grow online.
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-navy-600">
+                One team for your website, brand, marketing and daily digital needs.
               </p>
-              <div className="flex flex-wrap gap-3 mb-10">
-                <Link to="/contact" className="btn-primary">Start Your Project <ArrowRight size={18} /></Link>
-                <Link to="/services" className="btn-secondary !bg-transparent !text-white !border-white/30 hover:!border-topaz-400">Explore Services</Link>
+              <Link to="/services" className="btn-ghost mt-4 !px-0">
+                Explore All Services <ArrowRight size={16} />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-8 xl:grid-cols-4">
+              {tiles.map((s, i) => (
+                <Link
+                  key={s.slug + i}
+                  to={s.slug === "cyber-cafe-services" ? "/cyber" : `/services/${s.slug}`}
+                  className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:bg-white hover:shadow-card sm:p-4"
+                >
+                  <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
+                    <ServiceIcon name={s.icon} size={20} />
+                  </span>
+                  <p className="mt-3 text-[13px] font-extrabold leading-snug text-navy-900 group-hover:text-brand-700">{s.title}</p>
+                  <span className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-navy-400 transition group-hover:text-topaz-600">
+                    Learn more <ChevronRight size={12} />
+                  </span>
+                </Link>
+              ))}
+              <Link to="/services" className="group flex flex-col justify-between rounded-2xl bg-navy-950 p-4 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-800">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-topaz-400"><Zap size={19} /></span>
+                <div>
+                  <p className="mt-3 text-[13px] font-extrabold leading-snug">See all 16 services</p>
+                  <span className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-topaz-300">View all <ArrowRight size={12} /></span>
+                </div>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── ADVANTAGE ───────────────────────── */}
+      <section className="section relative overflow-hidden bg-white">
+        <div className="container-x grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+          <div className="relative mx-auto w-full max-w-[32rem] lg:max-w-none">
+            <div className="absolute -left-6 top-4 h-[88%] w-[86%] rounded-[3rem] rounded-br-[7rem] bg-navy-950" aria-hidden="true" />
+            <div className="absolute -bottom-5 -left-3 h-28 w-28 rounded-full bg-topaz-500" aria-hidden="true" />
+            <div className="absolute -right-3 -top-5 hidden h-24 w-24 rounded-full border-[12px] border-brand-200 sm:block" aria-hidden="true" />
+            <div className="bg-dots-orange absolute -right-4 bottom-16 h-28 w-28 opacity-70" aria-hidden="true" />
+
+            <div className="relative ml-auto w-[91%] overflow-hidden rounded-[2.5rem] rounded-tl-[6rem] border-[7px] border-white bg-brand-50 shadow-soft">
+              <img
+                src="/images/workspace.jpg"
+                alt="A modern workspace with a laptop showing a blue and orange brand design"
+                className="aspect-[4/3] w-full object-cover"
+                loading="lazy"
+                width={1184}
+                height={880}
+              />
+            </div>
+
+            <div className="absolute right-1 top-6 flex animate-float items-center gap-2.5 rounded-2xl border border-navy-100 bg-white px-3.5 py-3 shadow-soft sm:-right-3">
+              <Brand compact />
+              <span className="hidden text-[10px] font-bold leading-tight text-navy-500 sm:block">Built to<br />perform</span>
+            </div>
+
+            <div className="absolute -bottom-6 right-4 flex items-center gap-3 rounded-3xl bg-white p-4 pr-5 shadow-soft sm:right-8">
+              <div className="flex h-14 w-14 flex-col items-center justify-center rounded-2xl bg-topaz-500 text-white">
+                <span className="font-display text-xl font-extrabold leading-none">5+</span>
+                <span className="text-[8px] font-bold uppercase tracking-wide">Years</span>
               </div>
-              <div className="flex flex-wrap gap-6 text-sm text-navy-300">
-                {["No hidden fees", "Local support", "Fast delivery"].map(t => (
-                  <span key={t} className="flex items-center gap-2"><CheckCircle2 size={16} className="text-topaz-400" /> {t}</span>
+              <div>
+                <p className="text-sm font-extrabold text-navy-950">Digital excellence</p>
+                <p className="text-[11px] font-medium text-navy-500">Design • Build • Grow</p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span className="eyebrow">The Topaz Advantage</span>
+            <h2 className="section-title mt-3">
+              More Than an Agency. Your{" "}
+              <span className="relative inline-block whitespace-nowrap text-topaz-500">
+                Growth Partner.
+                <Squiggle className="absolute -bottom-2 left-0 text-topaz-300" />
+              </span>
+            </h2>
+            <p className="lead mt-5">
+              We combine creative design, solid engineering and local market know-how. The result is a digital presence that looks great, works hard and brings you real customers.
+            </p>
+
+            <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              {advantages.map((a) => (
+                <div key={a.title} className="flex gap-3 rounded-2xl border border-navy-100 bg-[#f9fbff] p-4 transition hover:border-brand-200 hover:bg-white hover:shadow-card">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-topaz-500 text-white">
+                    <CheckCircle2 size={15} />
+                  </span>
+                  <div>
+                    <h3 className="text-sm font-extrabold text-navy-950">{a.title}</h3>
+                    <p className="mt-1 text-xs leading-relaxed text-navy-600">{a.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/contact" className="btn-primary">
+                Get a Quote <ArrowRight size={17} />
+              </Link>
+              <a href="tel:+254723744915" className="btn-secondary">
+                <Phone size={16} /> +254 723 744 915
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── OUR WORK ───────────────────────── */}
+      <section id="our-work" className="section relative scroll-mt-24 overflow-hidden bg-brand-50/70">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <div className="absolute -right-20 top-10 h-72 w-72 rounded-full bg-brand-200/50 blur-3xl" />
+          <div className="absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-topaz-200/40 blur-3xl" />
+        </div>
+        <div className="container-x relative">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow justify-center">Our Work</span>
+            <h2 className="section-title mt-3">
+              Digital Experiences That{" "}
+              <span className="text-topaz-500">Deliver Results.</span>
+            </h2>
+            <p className="lead mt-4">
+              A look at the kind of brands, platforms and experiences we love to build.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
+            {works.map((w) => (
+              <Link
+                key={w.title}
+                to="/contact"
+                className="group relative overflow-hidden rounded-[2rem] bg-navy-950 shadow-card transition-all duration-500 hover:-translate-y-2 hover:shadow-soft"
+              >
+                <div className="aspect-[4/3.3] overflow-hidden">
+                  <img
+                    src={w.image}
+                    alt={w.title}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    loading="lazy"
+                    width={1184}
+                    height={880}
+                  />
+                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/55 to-transparent" aria-hidden="true" />
+                <span className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-navy-950 shadow-card transition-all duration-300 group-hover:bg-topaz-500 group-hover:text-white">
+                  <ArrowUpRight size={18} />
+                </span>
+                <div className="absolute inset-x-0 bottom-0 p-6 text-white">
+                  <span className="inline-flex rounded-full border border-white/20 bg-white/15 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-topaz-300 backdrop-blur">
+                    {w.tag}
+                  </span>
+                  <h3 className="mt-3 font-display text-2xl font-extrabold tracking-tight">{w.title}</h3>
+                  <p className="mt-1.5 max-h-0 overflow-hidden text-sm leading-relaxed text-navy-100 opacity-0 transition-all duration-500 group-hover:max-h-24 group-hover:opacity-100">
+                    {w.desc}
+                  </p>
+                  <div className="mt-3 flex items-center gap-1.5 text-xs font-bold text-white/90">
+                    Start a project like this <ArrowRight size={13} />
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── APPROACH ───────────────────────── */}
+      <section className="section relative overflow-hidden bg-white">
+        <div className="container-x">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow justify-center">Our Approach</span>
+            <h2 className="section-title mt-3">
+              From Idea to <span className="text-topaz-500">Impact.</span>
+            </h2>
+            <p className="lead mt-4">A simple, proven process that keeps you informed at every step.</p>
+          </div>
+
+          <div className="relative mt-14">
+            <div className="absolute left-[12%] right-[12%] top-10 hidden border-t-2 border-dashed border-brand-200 lg:block" aria-hidden="true" />
+            <div className="relative grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+              {steps.map((s, i) => (
+                <div key={s.no} className="group text-center">
+                  <div className="relative mx-auto inline-flex">
+                    <span className={`flex h-20 w-20 items-center justify-center rounded-full border-[6px] border-white ${s.tone} shadow-card transition-transform duration-300 group-hover:-translate-y-1.5 group-hover:scale-105`}>
+                      <s.icon size={28} />
+                    </span>
+                    <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-navy-950 text-[10px] font-extrabold text-white ring-4 ring-white">
+                      {s.no}
+                    </span>
+                    {i < steps.length - 1 && (
+                      <span className="absolute -right-16 top-1/2 hidden -translate-y-1/2 translate-x-1/2 text-topaz-400 lg:block" aria-hidden="true">
+                        <svg width="46" height="24" viewBox="0 0 46 24" fill="none">
+                          <path d="M2 12h36m0 0-7-7m7 7-7 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="mt-5 font-display text-lg font-extrabold text-navy-950">{s.title}</h3>
+                  <p className="mx-auto mt-2 max-w-[16rem] text-sm leading-relaxed text-navy-600">{s.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── TESTIMONIAL + STATS ───────────────────────── */}
+      <section className="section bg-brand-50/70">
+        <div className="container-x grid gap-6 lg:grid-cols-[1.12fr_0.88fr]">
+          <div className="relative overflow-hidden rounded-[2.25rem] bg-navy-950 p-8 text-white sm:p-10 lg:p-12">
+            <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+              <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-600/40 blur-3xl" />
+              <div className="absolute -bottom-16 -left-10 h-52 w-52 rounded-full bg-topaz-500/20 blur-3xl" />
+              <div className="absolute right-8 top-8 h-28 w-28 rounded-full border-[16px] border-white/[0.05]" />
+            </div>
+            <div className="relative flex h-full flex-col">
+              <div className="flex items-center justify-between gap-4">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-topaz-500 text-white shadow-orange">
+                  <Quote size={22} fill="currentColor" />
+                </span>
+                <div className="flex items-center gap-1 text-topaz-400">
+                  {Array.from({ length: 5 }).map((_, i) => <Star key={i} size={16} fill="currentColor" />)}
+                </div>
+              </div>
+
+              <blockquote className="mt-7 font-display text-xl font-bold leading-relaxed text-white sm:text-2xl">
+                “Topaz Digital made moving our business online simple. They listened, delivered on time and helped us win our first online customers within weeks.”
+              </blockquote>
+
+              <div className="mt-auto flex items-center gap-3 pt-8">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-topaz-400 to-topaz-600 font-display text-sm font-extrabold text-white">
+                  GW
+                </span>
+                <div>
+                  <p className="text-sm font-extrabold text-white">Grace W.</p>
+                  <p className="text-xs font-medium text-navy-300">Retail business owner, Nairobi</p>
+                </div>
+                <span className="ml-auto hidden items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-[10px] font-bold text-navy-200 sm:inline-flex">
+                  <BadgeCheck size={13} className="text-topaz-400" /> Verified client
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 gap-4 sm:gap-5">
+            {stats.map((s, i) => (
+              <div key={s.label} className="group relative overflow-hidden rounded-[1.75rem] border border-navy-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft sm:p-6">
+                <span className={`absolute inset-x-0 top-0 h-1 ${["bg-brand-600", "bg-topaz-500", "bg-violet-600", "bg-emerald-500"][i]}`} aria-hidden="true" />
+                <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${tones[i]} transition-transform duration-300 group-hover:scale-110`}>
+                  <s.icon size={19} />
+                </span>
+                <div className="mt-4 font-display text-3xl font-extrabold tracking-tight text-navy-950 sm:text-4xl">{s.value}</div>
+                <div className="mt-1 text-xs font-semibold text-navy-500 sm:text-sm">{s.label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── CYBER SERVICES ───────────────────────── */}
+      <section className="section relative overflow-hidden bg-white">
+        <div className="container-x grid items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
+          <div>
+            <span className="eyebrow">Cyber Services</span>
+            <h2 className="section-title mt-3">
+              Kenyan Government Services,{" "}
+              <span className="text-topaz-500">Handled for You.</span>
+            </h2>
+            <p className="lead mt-5">
+              KRA, eCitizen, TSC, NTSA, NHIF/SHA, HELB and more. Skip the queues and the confusing portals. We handle the paperwork quickly, accurately and affordably.
+            </p>
+            <ul className="mt-6 space-y-3">
+              {[
+                "60+ services under one roof, from KRA returns to passport applications",
+                "Fast turnaround with clear updates on WhatsApp or phone",
+                "Your documents stay private and secure",
+              ].map((t) => (
+                <li key={t} className="flex items-start gap-2.5 text-sm font-medium text-navy-700">
+                  <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-topaz-500" /> {t}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to="/cyber" className="btn-blue">
+                Browse Cyber Services <ArrowRight size={17} />
+              </Link>
+              <a href="tel:+254723744915" className="btn-secondary">
+                <Phone size={16} /> Ask a Question
+              </a>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="rounded-[2.25rem] border border-navy-100 bg-[#f7f9ff] p-4 shadow-card sm:p-6">
+              <div className="mb-4 flex items-center justify-between gap-3 px-1">
+                <div className="flex items-center gap-2">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-topaz-500 text-white"><ShieldCheck size={18} /></span>
+                  <div>
+                    <p className="text-sm font-extrabold text-navy-950">Popular cyber services</p>
+                    <p className="text-[11px] font-medium text-navy-500">Tap a category to see prices and requirements</p>
+                  </div>
+                </div>
+                <span className="hidden rounded-full bg-white px-3 py-1.5 text-[11px] font-extrabold text-brand-700 shadow-sm sm:inline-flex">{cyber.length || 60}+ services</span>
+              </div>
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {cyberTiles.map((c) => (
+                  <Link
+                    key={c.title}
+                    to={c.category === "All" ? "/cyber" : `/cyber?category=${encodeURIComponent(c.category)}`}
+                    className="group rounded-2xl border border-navy-100 bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-card"
+                  >
+                    <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${c.tone} transition-transform duration-300 group-hover:scale-110`}>
+                      <ServiceIcon name={c.icon} size={19} />
+                    </span>
+                    <p className="mt-3 text-[13px] font-extrabold text-navy-900 group-hover:text-brand-700">{c.title}</p>
+                    <span className="mt-1 inline-flex items-center gap-0.5 text-[10px] font-bold text-navy-400 group-hover:text-topaz-600">
+                      View services <ChevronRight size={11} />
+                    </span>
+                  </Link>
                 ))}
               </div>
             </div>
-
-            {/* Hero visual */}
-            <div className="relative hidden lg:block">
-              <div className="relative w-full aspect-square max-w-md mx-auto">
-                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-topaz-500/20 to-cyan-500/20 backdrop-blur-sm border border-white/10 shadow-2xl animate-float" />
-                <div className="absolute inset-6 rounded-2xl bg-navy-900/80 border border-white/10 p-6 flex flex-col gap-4">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-xl bg-topaz-500/20 flex items-center justify-center"><Zap className="text-topaz-400" size={20} /></div>
-                    <div>
-                      <div className="text-sm text-navy-300">Revenue Growth</div>
-                      <div className="text-2xl font-display font-bold text-white">+127%</div>
-                    </div>
-                  </div>
-                  <div className="h-2 rounded-full bg-white/10 overflow-hidden">
-                    <div className="h-full w-3/4 bg-gradient-to-r from-topaz-400 to-cyan-400 rounded-full" />
-                  </div>
-                  <div className="grid grid-cols-2 gap-3 mt-2">
-                    {["SEO", "Web Design", "Hosting", "Cyber"].map(s => (
-                      <div key={s} className="px-3 py-2 rounded-lg bg-white/5 border border-white/10 text-xs font-medium">{s}</div>
-                    ))}
-                  </div>
-                  <div className="mt-auto flex items-center justify-between">
-                    <div className="flex -space-x-2">
-                      {[1,2,3,4].map(i => <div key={i} className="w-8 h-8 rounded-full bg-gradient-to-br from-topaz-400 to-cyan-400 border-2 border-navy-900" />)}
-                    </div>
-                    <div className="text-xs text-navy-300">Trusted by 500+ businesses</div>
-                  </div>
-                </div>
-                {/* floating badges */}
-                <div className="absolute -top-6 -left-6 px-4 py-2 rounded-xl glass text-sm font-medium animate-float" style={{ animationDelay: "1s" }}>🚀 Launched in 3 days</div>
-                <div className="absolute -bottom-6 -right-6 px-4 py-2 rounded-xl glass text-sm font-medium animate-float" style={{ animationDelay: "2s" }}>⭐ 4.9/5 Rating</div>
-              </div>
-            </div>
-          </div>
-
-          {/* stats */}
-          <div className="mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6">
-            {stats.map(s => (
-              <div key={s.label} className="text-center">
-                <div className="text-3xl sm:text-4xl font-display font-bold gradient-text">{s.value}</div>
-                <div className="text-sm text-navy-300 mt-1">{s.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURES */}
-      <section className="section bg-white">
-        <div className="container-x">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-topaz-600 font-semibold text-sm uppercase tracking-wider mb-3">Why Topaz</p>
-            <h2 className="heading text-3xl sm:text-4xl text-navy-900">Everything you need to win online.</h2>
-            <p className="text-navy-600 mt-4">A single partner for design, development, marketing, hosting and Kenyan government services.</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {features.map(f => (
-              <div key={f.title} className="card p-6">
-                <div className="w-12 h-12 rounded-xl bg-topaz-50 flex items-center justify-center mb-4">
-                  <f.icon className="text-topaz-600" size={22} />
-                </div>
-                <h3 className="font-display font-semibold text-navy-900 mb-2">{f.title}</h3>
-                <p className="text-sm text-navy-600">{f.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section className="section bg-navy-50">
-        <div className="container-x">
-          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
-            <div>
-              <p className="text-topaz-600 font-semibold text-sm uppercase tracking-wider mb-3">Our Services</p>
-              <h2 className="heading text-3xl sm:text-4xl text-navy-900">Digital solutions that scale.</h2>
-            </div>
-            <Link to="/services" className="btn-ghost text-topaz-600 font-semibold">View all services <ChevronRight size={16} /></Link>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {services.length === 0 && Array.from({ length: 6 }).map((_, i) => (
-              <div key={i} className="card p-6 h-40 animate-pulse bg-navy-100" />
-            ))}
-            {services.map(s => (
-              <Link key={s.id} to={`/services/${s.slug}`} className="card p-6 group">
-                <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-topaz-100 to-topaz-50 flex items-center justify-center mb-4 group-hover:scale-110 transition">
-                  <Zap className="text-topaz-600" size={20} />
-                </div>
-                <h3 className="font-display font-semibold text-navy-900 mb-2 group-hover:text-topaz-600 transition">{s.title}</h3>
-                <p className="text-sm text-navy-600 line-clamp-2">{s.short_desc}</p>
-                <div className="mt-4 text-topaz-600 text-sm font-semibold flex items-center gap-1">Learn more <ArrowRight size={14} /></div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* CYBER */}
-      <section className="section bg-white">
-        <div className="container-x">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <p className="text-topaz-600 font-semibold text-sm uppercase tracking-wider mb-3">Cyber Services</p>
-              <h2 className="heading text-3xl sm:text-4xl text-navy-900 mb-4">All Kenyan government services, handled for you.</h2>
-              <p className="text-navy-600 mb-6">KRA, eCitizen, TSC, NTSA, NHIF, NSSF, HELB and 60+ more — fast, accurate and affordable.</p>
-              <Link to="/cyber" className="btn-primary">Browse Cyber Services <ArrowRight size={18} /></Link>
-            </div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-              {cyber.length ? cyber.map(c => (
-                <Link key={c.id} to={`/cyber/${c.slug}`} className="p-3 rounded-xl border border-navy-100 hover:border-topaz-400 hover:bg-topaz-50 text-center text-xs font-medium text-navy-800 transition">
-                  {c.title}
-                </Link>
-              )) : Array.from({ length: 8 }).map((_, i) => <div key={i} className="p-3 rounded-xl border border-navy-100 h-12 animate-pulse bg-navy-50" />)}
+            <div className="absolute -right-3 -top-4 hidden rotate-6 items-center gap-2 rounded-2xl bg-brand-600 px-4 py-2.5 text-xs font-extrabold text-white shadow-blue sm:flex">
+              <Zap size={15} className="text-topaz-300" /> Same-day options
             </div>
           </div>
         </div>
       </section>
 
-      {/* SHOP */}
-      <section className="section bg-navy-950 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-mesh opacity-50" />
+      {/* ───────────────────────── SHOP ───────────────────────── */}
+      <section className="section relative overflow-hidden bg-navy-950 text-white">
+        <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+          <div className="absolute -left-24 top-0 h-96 w-96 rounded-full bg-brand-600/30 blur-3xl" />
+          <div className="absolute -bottom-24 right-0 h-96 w-96 rounded-full bg-topaz-500/20 blur-3xl" />
+          <div className="bg-dots absolute right-12 top-10 h-32 w-32 opacity-20" />
+        </div>
         <div className="container-x relative">
-          <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10">
-            <div>
-              <p className="text-topaz-400 font-semibold text-sm uppercase tracking-wider mb-3">Shop</p>
-              <h2 className="heading text-3xl sm:text-4xl">Premium themes, plugins & scripts.</h2>
+          <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+            <div className="max-w-2xl">
+              <span className="eyebrow !text-topaz-400">Topaz Shop</span>
+              <h2 className="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-[2.65rem]">
+                Premium Themes, Plugins &{" "}
+                <span className="text-topaz-400">Ready-Made Scripts.</span>
+              </h2>
+              <p className="mt-4 max-w-xl text-sm leading-relaxed text-navy-200 sm:text-base">
+                Launch faster with proven digital products. Browse 90+ hand-picked themes, apps and scripts at prices that make sense for African businesses.
+              </p>
             </div>
-            <Link to="/shop" className="btn-secondary !bg-transparent !text-white !border-white/30">Browse shop <ChevronRight size={16} /></Link>
+            <Link to="/shop" className="btn-glass shrink-0">
+              Browse the Shop <ArrowRight size={17} />
+            </Link>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {products.length === 0 && Array.from({ length: 4 }).map((_, i) => <div key={i} className="h-64 rounded-2xl bg-white/5 animate-pulse" />)}
-            {products.slice(0, 8).map(p => (
-              <Link key={p.id} to={`/shop/${p.slug}`} className="group rounded-2xl bg-white/5 border border-white/10 overflow-hidden hover:border-topaz-400 transition">
-                <div className="aspect-video bg-navy-800 overflow-hidden">
-                  {p.image_url && <img src={p.image_url} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" />}
+
+          <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-5">
+            {visibleProducts.map((p) => (
+              <Link
+                key={p.id || p.slug}
+                to={`/shop/${p.slug}`}
+                className="group overflow-hidden rounded-[1.65rem] border border-white/10 bg-white/[0.06] transition-all duration-300 hover:-translate-y-1.5 hover:border-topaz-400/60 hover:bg-white/[0.1]"
+              >
+                <div className="relative aspect-[16/11] overflow-hidden bg-navy-800">
+                  <img
+                    src={p.image_url}
+                    alt={p.title}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    loading="lazy"
+                  />
+                  <span className="absolute left-3 top-3 rounded-full bg-navy-950/80 px-2.5 py-1 text-[10px] font-bold capitalize text-topaz-300 backdrop-blur">
+                    {String(p.category || "product").replace("-", " ")}
+                  </span>
                 </div>
                 <div className="p-4">
-                  <div className="text-xs text-topaz-400 mb-1 capitalize">{p.category}</div>
-                  <h3 className="text-sm font-semibold line-clamp-2 mb-2">{p.title}</h3>
-                  <div className="flex items-center gap-2">
-                    <span className="text-topaz-400 font-bold">${p.price}</span>
-                    {p.original_price > p.price && <span className="text-navy-400 text-xs line-through">${p.original_price}</span>}
+                  <h3 className="line-clamp-2 min-h-[2.5rem] text-[13px] font-bold leading-snug text-white">{p.title}</h3>
+                  <div className="mt-3 flex items-center justify-between gap-2">
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="font-display text-lg font-extrabold text-topaz-400">${p.price}</span>
+                      {p.original_price > p.price && <span className="text-[11px] text-navy-400 line-through">${p.original_price}</span>}
+                    </div>
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/10 text-white transition group-hover:bg-topaz-500">
+                      <ArrowUpRight size={15} />
+                    </span>
                   </div>
                 </div>
               </Link>
             ))}
           </div>
+
+          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-navy-300">
+            <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Instant download</span>
+            <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Lifetime updates</span>
+            <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Secure checkout</span>
+          </div>
         </div>
       </section>
 
-      {/* HOSTING */}
-      <section className="section bg-white">
+      {/* ───────────────────────── HOSTING & DOMAINS ───────────────────────── */}
+      <section className="section relative overflow-hidden bg-brand-50/70">
         <div className="container-x">
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <p className="text-topaz-600 font-semibold text-sm uppercase tracking-wider mb-3">Hosting</p>
-            <h2 className="heading text-3xl sm:text-4xl text-navy-900">Fast, secure hosting for Kenya.</h2>
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow justify-center">Hosting & Domains</span>
+            <h2 className="section-title mt-3">
+              A Fast Home for Your <span className="text-topaz-500">Next Big Idea.</span>
+            </h2>
+            <p className="lead mt-4">Secure hosting and a memorable domain — the foundations of every great website.</p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {hosting.map(h => (
-              <div key={h.id} className={`card p-6 ${h.popular ? "ring-2 ring-topaz-400" : ""}`}>
-                {h.popular && <div className="text-xs font-bold text-topaz-600 mb-2">POPULAR</div>}
-                <h3 className="font-display font-bold text-navy-900 text-xl">{h.name}</h3>
-                <div className="mt-3"><span className="text-3xl font-display font-bold text-navy-900">KES {h.price}</span><span className="text-navy-500 text-sm">/{h.period}</span></div>
-                <ul className="mt-4 space-y-2 text-sm text-navy-600">
-                  {(typeof h.features === "string" ? JSON.parse(h.features) : h.features || []).map((f: string) => (
-                    <li key={f} className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> {f}</li>
-                  ))}
-                </ul>
-                <Link to="/hosting" className="btn-primary w-full mt-6 text-sm">Choose Plan</Link>
+
+          <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[0.82fr_1.18fr]">
+            {/* Domain card */}
+            <div className="relative flex flex-col overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 p-7 text-white shadow-blue sm:p-9">
+              <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+                <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-white/10 blur-2xl" />
+                <div className="absolute -bottom-14 -left-10 h-48 w-48 rounded-full bg-topaz-400/30 blur-2xl" />
+                <Globe className="absolute -bottom-8 -right-8 h-44 w-44 text-white/[0.07]" />
               </div>
-            ))}
+              <div className="relative">
+                <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white/15 text-white backdrop-blur">
+                  <Globe size={23} />
+                </span>
+                <h3 className="mt-5 font-display text-2xl font-extrabold">Find your perfect domain.</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-brand-100">
+                  Search .co.ke, .com, .org, .africa and more. Free DNS and email forwarding included.
+                </p>
+              </div>
+
+              <div className="relative mt-6">
+                <Link to="/domains" className="flex items-center justify-between gap-3 rounded-2xl border border-white/25 bg-white/95 p-2 pl-4 text-navy-900 shadow-card transition hover:bg-white">
+                  <span className="flex min-w-0 items-center gap-2 text-sm font-bold">
+                    <Search size={17} className="shrink-0 text-brand-600" />
+                    <span className="truncate">yourbrand<span className="text-navy-400">.co.ke</span></span>
+                  </span>
+                  <span className="shrink-0 rounded-xl bg-topaz-500 px-4 py-2.5 text-xs font-extrabold text-white">Search</span>
+                </Link>
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {[".co.ke", ".com", ".org", ".africa"].map((tld) => (
+                    <span key={tld} className="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-[11px] font-bold backdrop-blur">{tld}</span>
+                  ))}
+                </div>
+                <p className="mt-5 flex items-center gap-2 text-xs font-semibold text-brand-100">
+                  <BadgeCheck size={15} className="text-topaz-300" /> Domains from KES 1,000 / year
+                </p>
+              </div>
+            </div>
+
+            {/* Hosting plans */}
+            <div className="grid gap-4 sm:grid-cols-3">
+              {plans.map((h) => {
+                const features = parseFeatures(h.features).slice(0, 4);
+                const popular = Boolean(h.popular);
+                return (
+                  <div
+                    key={h.id || h.slug}
+                    className={`relative flex flex-col rounded-[1.85rem] p-5 transition-all duration-300 hover:-translate-y-1.5 sm:p-6 ${
+                      popular
+                        ? "bg-navy-950 text-white shadow-soft"
+                        : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
+                    }`}
+                  >
+                    {popular && (
+                      <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-topaz-500 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-white shadow-orange">
+                        Most Popular
+                      </span>
+                    )}
+                    <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${popular ? "bg-white/10 text-topaz-400" : "bg-brand-50 text-brand-600"}`}>
+                      <Server size={19} />
+                    </span>
+                    <h3 className="mt-4 font-display text-lg font-extrabold">{h.name}</h3>
+                    <div className="mt-2 flex items-end gap-1">
+                      <span className={`font-display text-[1.7rem] font-extrabold leading-none ${popular ? "text-white" : "text-navy-950"}`}>
+                        KES {Number(h.price).toLocaleString()}
+                      </span>
+                    </div>
+                    <p className={`mt-1 text-[11px] font-semibold ${popular ? "text-navy-300" : "text-navy-500"}`}>per {h.period || "month"} · {h.storage}</p>
+                    <ul className="mt-4 flex-1 space-y-2">
+                      {features.map((f) => (
+                        <li key={f} className={`flex items-start gap-2 text-xs font-medium ${popular ? "text-navy-100" : "text-navy-600"}`}>
+                          <CheckCircle2 size={14} className={`mt-0.5 shrink-0 ${popular ? "text-topaz-400" : "text-brand-500"}`} /> {f}
+                        </li>
+                      ))}
+                    </ul>
+                    <Link
+                      to="/hosting"
+                      className={`mt-5 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${
+                        popular
+                          ? "bg-topaz-500 text-white hover:bg-topaz-600"
+                          : "border border-navy-200 bg-white text-navy-900 hover:border-brand-400 hover:text-brand-700"
+                      }`}
+                    >
+                      Choose Plan <ArrowRight size={14} />
+                    </Link>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="section bg-gradient-to-r from-topaz-500 to-topaz-600 text-white">
-        <div className="container-x text-center">
-          <h2 className="heading text-3xl sm:text-4xl mb-4">Ready to grow your business?</h2>
-          <p className="text-topaz-50 mb-8 max-w-xl mx-auto">Let's build something great together. Talk to our team today.</p>
-          <div className="flex flex-wrap justify-center gap-3">
-            <Link to="/contact" className="btn-secondary">Contact Us <ArrowRight size={18} /></Link>
-            <a href="tel:+254723744915" className="btn-secondary"><Phone size={18} /> Call +254 723 744 915</a>
-          </div>
-        </div>
-      </section>
+      <CtaBanner />
     </>
   );
 }
-

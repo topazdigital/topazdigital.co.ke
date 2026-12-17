@@ -1,0 +1,64 @@
+import { ReactNode } from "react";
+import { Link } from "react-router-dom";
+
+type Crumb = { label: string; to?: string };
+
+type Props = {
+  eyebrow: string;
+  title: ReactNode;
+  description: ReactNode;
+  crumbs?: Crumb[];
+  children?: ReactNode;
+  visual?: ReactNode;
+  align?: "left" | "center";
+  titleClassName?: string;
+};
+
+export default function PageHero({ eyebrow, title, description, crumbs, children, visual, align = "left", titleClassName = "" }: Props) {
+  const centered = align === "center";
+  return (
+    <section className="relative overflow-hidden bg-hero">
+      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+        <div className="absolute -right-24 -top-28 h-[26rem] w-[26rem] rounded-full bg-brand-500/15 blur-3xl" />
+        <div className="absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-topaz-400/15 blur-3xl" />
+        <div className="absolute right-8 top-10 hidden h-40 w-40 rounded-full border-[18px] border-brand-500/10 lg:block" />
+        <div className="bg-dots absolute left-6 top-10 h-28 w-28 opacity-50" />
+        <svg className="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 40 C 240 78 480 4 760 34 C 1040 64 1230 22 1440 46 V70 H0Z" fill="currentColor" />
+        </svg>
+      </div>
+
+      <div className={`container-x relative pb-20 pt-12 sm:pt-16 lg:pb-24 lg:pt-20 ${visual ? "grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-14" : "max-w-4xl"}`}>
+        <div className={centered ? "text-center" : ""}>
+          {crumbs && (
+            <nav aria-label="Breadcrumb" className={`mb-6 flex flex-wrap items-center gap-1.5 text-xs font-semibold text-navy-500 ${centered ? "justify-center" : ""}`}>
+              <Link to="/" className="transition hover:text-brand-600">Home</Link>
+              {crumbs.map((c) => (
+                <span key={c.label} className="flex items-center gap-1.5">
+                  <span className="text-navy-300">/</span>
+                  {c.to ? <Link to={c.to} className="transition hover:text-brand-600">{c.label}</Link> : <span className="text-navy-700">{c.label}</span>}
+                </span>
+              ))}
+            </nav>
+          )}
+
+          <span className="eyebrow-pill">
+            <span className="h-2 w-2 rounded-full bg-brand-600" />
+            {eyebrow}
+          </span>
+
+          <h1 className={`page-title mt-5 ${centered ? "mx-auto max-w-3xl" : ""} ${titleClassName}`}>{title}</h1>
+          <div className={`lead mt-5 ${centered ? "mx-auto max-w-2xl" : "max-w-xl"}`}>{description}</div>
+
+          {children && (
+            <div className={`mt-8 flex flex-wrap items-center gap-3 ${centered ? "justify-center" : ""}`}>
+              {children}
+            </div>
+          )}
+        </div>
+
+        {visual && <div className="relative">{visual}</div>}
+      </div>
+    </section>
+  );
+}

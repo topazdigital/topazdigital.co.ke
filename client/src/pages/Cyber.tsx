@@ -1,62 +1,240 @@
-import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
-import { Search, ArrowRight } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
+import { Link, useSearchParams } from "react-router-dom";
+import { ArrowRight, CheckCircle2, Clock3, MessageCircle, Phone, Search, ShieldCheck, X } from "lucide-react";
 import { cyberApi } from "@/lib/api";
 import SEO from "@/components/SEO";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
+import ServiceIcon from "@/components/ServiceIcon";
+import { Squiggle } from "@/components/Brand";
+import { cyberCategoryNames, fallbackCyber } from "@/lib/fallback";
+
+const categoryStyles: Record<string, { tone: string; icon: string }> = {
+  KRA: { tone: "bg-brand-50 text-brand-600", icon: "finance" },
+  eCitizen: { tone: "bg-topaz-50 text-topaz-600", icon: "globe" },
+  TSC: { tone: "bg-violet-50 text-violet-600", icon: "education" },
+  NTSA: { tone: "bg-emerald-50 text-emerald-600", icon: "car" },
+  Health: { tone: "bg-rose-50 text-rose-600", icon: "health" },
+  Education: { tone: "bg-sky-50 text-sky-600", icon: "education" },
+  County: { tone: "bg-amber-50 text-amber-600", icon: "county" },
+  Finance: { tone: "bg-teal-50 text-teal-600", icon: "finance" },
+  Telecom: { tone: "bg-indigo-50 text-indigo-600", icon: "telecom" },
+  IT: { tone: "bg-fuchsia-50 text-fuchsia-600", icon: "it" },
+  Other: { tone: "bg-slate-100 text-slate-600", icon: "other" },
+};
+
+function CyberVisual() {
+  const tiles = [
+    { title: "KRA & Tax", desc: "Returns, PIN, TCC", icon: "finance", tone: "bg-brand-50 text-brand-600", badge: "From KES 300" },
+    { title: "eCitizen", desc: "Passport, ID, business", icon: "globe", tone: "bg-topaz-50 text-topaz-600", badge: "Guided same day" },
+    { title: "TSC", desc: "Numbers, transfers, leave", icon: "education", tone: "bg-violet-50 text-violet-600", badge: "From KES 200" },
+    { title: "NTSA", desc: "Licences, logbooks", icon: "car", tone: "bg-emerald-50 text-emerald-600", badge: "From KES 500" },
+  ];
+  return (
+    <div className="relative mx-auto w-full max-w-md">
+      <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-topaz-100 via-white to-brand-100" aria-hidden="true" />
+      <div className="relative grid grid-cols-2 gap-3 sm:gap-4">
+        {tiles.map((t, i) => (
+          <div key={t.title} className={`rounded-[1.65rem] border border-navy-100 bg-white p-4 shadow-card sm:p-5 ${i % 2 ? "translate-y-4" : ""}`}>
+            <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${t.tone}`}><ServiceIcon name={t.icon} size={21} /></span>
+            <h3 className="mt-4 font-display text-base font-extrabold text-navy-950">{t.title}</h3>
+            <p className="mt-1 text-xs font-medium text-navy-500">{t.desc}</p>
+            <span className="mt-3 inline-flex rounded-full bg-[#f5f8ff] px-2.5 py-1 text-[10px] font-extrabold text-brand-700">{t.badge}</span>
+          </div>
+        ))}
+      </div>
+      <div className="absolute -bottom-9 left-1/2 flex w-max -translate-x-1/2 items-center gap-2.5 rounded-2xl bg-navy-950 px-4 py-3 text-white shadow-soft">
+        <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-topaz-500 text-white"><ShieldCheck size={18} /></span>
+        <div>
+          <p className="text-[10px] font-semibold text-navy-300">One trusted team for</p>
+          <p className="text-xs font-extrabold">60+ Kenyan cyber services</p>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export default function Cyber() {
-  const [items, setItems] = useState<any[]>([]);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialCat = searchParams.get("category");
+  const [items, setItems] = useState<any[]>(fallbackCyber);
   const [q, setQ] = useState("");
-  const [cat, setCat] = useState("All");
-  const [loading, setLoading] = useState(true);
+  const [cat, setCat] = useState(initialCat && cyberCategoryNames.includes(initialCat) ? initialCat : "All");
+
   useEffect(() => {
-    setLoading(true);
-    cyberApi.list({ q: q || undefined, category: cat === "All" ? undefined : cat }).then((d: any) => { setItems(Array.isArray(d) ? d : []); setLoading(false); }).catch(() => setLoading(false));
-  }, [q, cat]);
-  const cats = ["All", "KRA", "eCitizen", "TSC", "NTSA", "Health", "Education", "County", "Finance", "Telecom", "IT", "Other"];
+    const c = searchParams.get("category");
+    if (c && cyberCategoryNames.includes(c)) setCat(c);
+  }, [searchParams]);
+
+  useEffect(() => {
+    cyberApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setItems(d); }).catch(() => {});
+  }, []);
+
+  const counts = useMemo(() => {
+    const map: Record<string, number> = {};
+    items.forEach((i) => { map[i.category] = (map[i.category] || 0) + 1; });
+    return map;
+  }, [items]);
+
+  const filtered = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    return items.filter((i) => {
+      const inCat = cat === "All" || i.category === cat;
+      const inQuery = !needle || [i.title, i.short_desc, i.category].join(" ").toLowerCase().includes(needle);
+      return inCat && inQuery;
+    });
+  }, [items, q, cat]);
+
+  const chooseCat = (c: string) => {
+    setCat(c);
+    if (c === "All") setSearchParams({}, { replace: true });
+    else setSearchParams({ category: c }, { replace: true });
+  };
+
   return (
     <>
-      <SEO title="Cyber Services Kenya | KRA, eCitizen, TSC | Topaz Digital" description="All Kenyan cyber services: KRA filing, eCitizen, TSC, NTSA, NHIF, NSSF and more." />
-      <section className="section bg-navy-950 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-mesh opacity-50" />
-        <div className="container-x relative text-center">
-          <p className="text-topaz-400 font-semibold text-sm uppercase tracking-wider mb-3">Cyber Services</p>
-          <h1 className="heading text-4xl sm:text-5xl mb-4">All Kenyan government services, one place.</h1>
-          <p className="text-navy-200 max-w-2xl mx-auto">Fast, accurate and affordable. We handle the paperwork so you don't have to.</p>
-        </div>
-      </section>
+      <SEO
+        title="Cyber Services Kenya | KRA, eCitizen, TSC, NTSA | Topaz Digital"
+        description="Apply for KRA filing, eCitizen, TSC, NTSA, NHIF/SHA, HELB, county and business services online. Fast, accurate and affordable cyber services in Kenya."
+        keywords="KRA filing, eCitizen services, TSC number application, NTSA, NHIF SHA, HELB, cyber cafe Kenya"
+      />
+
+      <PageHero
+        eyebrow="Cyber Services"
+        title={
+          <>
+            All Kenyan Government Services,{" "}
+            <span className="relative inline-block whitespace-nowrap text-topaz-500">
+              One Trusted Place.
+              <Squiggle className="absolute -bottom-2 left-0 text-topaz-400" />
+            </span>
+          </>
+        }
+        description="KRA, eCitizen, TSC, NTSA, NHIF/SHA, HELB and more. Skip the queues and confusing portals. We handle the paperwork so you don’t have to."
+        visual={<CyberVisual />}
+      >
+        <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-primary">
+          <MessageCircle size={17} /> Chat on WhatsApp
+        </a>
+        <a href="tel:+254723744915" className="btn-secondary"><Phone size={16} /> +254 723 744 915</a>
+      </PageHero>
+
       <section className="section bg-white">
         <div className="container-x">
-          <div className="flex flex-col sm:flex-row gap-3 mb-8">
-            <div className="relative flex-1">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-navy-400" size={18} />
-              <input value={q} onChange={e => setQ(e.target.value)} placeholder="Search services (KRA, passport, TSC...)" className="w-full pl-10 pr-4 py-3 rounded-xl border border-navy-200 focus:border-topaz-400 focus:outline-none" />
+          <div className="rounded-[2rem] border border-navy-100 bg-[#f8faff] p-5 sm:p-6">
+            <div className="relative">
+              <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-brand-500" size={19} />
+              <input
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                placeholder="Search services: KRA, passport, TSC, driving licence…"
+                aria-label="Search cyber services"
+                className="input-base !py-4 !pl-12 !pr-12"
+              />
+              {q && (
+                <button onClick={() => setQ("")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1 text-navy-400 transition hover:bg-navy-100 hover:text-navy-700">
+                  <X size={17} />
+                </button>
+              )}
+            </div>
+
+            <div className="no-scrollbar mt-4 flex gap-2 overflow-x-auto pb-1">
+              {cyberCategoryNames.map((c) => (
+                <button
+                  key={c}
+                  onClick={() => chooseCat(c)}
+                  className={`shrink-0 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${cat === c ? "bg-brand-600 text-white shadow-blue" : "border border-navy-100 bg-white text-navy-700 hover:border-brand-300 hover:bg-brand-50"}`}
+                >
+                  {c} {c !== "All" && counts[c] ? <span className={cat === c ? "text-brand-100" : "text-navy-400"}>{counts[c]}</span> : null}
+                </button>
+              ))}
             </div>
           </div>
-          <div className="flex flex-wrap gap-2 mb-8">
-            {cats.map(c => (
-              <button key={c} onClick={() => setCat(c)} className={`px-3 py-1.5 rounded-full text-xs font-medium transition ${cat === c ? "bg-topaz-500 text-white" : "bg-navy-50 text-navy-700 hover:bg-navy-100"}`}>{c}</button>
-            ))}
+
+          <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm font-semibold text-navy-600">
+              Showing <span className="text-navy-950">{filtered.length}</span> of {items.length} services
+              {cat !== "All" && <> in <span className="text-brand-700">{cat}</span></>}
+            </p>
+            <p className="flex items-center gap-1.5 text-xs font-semibold text-navy-500">
+              <ShieldCheck size={15} className="text-topaz-500" /> Prices include our service fee. Government fees are shown before you pay.
+            </p>
           </div>
-          {loading ? (
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{Array.from({ length: 9 }).map((_, i) => <div key={i} className="h-28 rounded-xl bg-navy-50 animate-pulse" />)}</div>
+
+          {filtered.length === 0 ? (
+            <div className="mt-8 rounded-[2rem] border border-dashed border-navy-200 bg-[#f8faff] py-16 text-center">
+              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-brand-600 shadow-card"><Search size={24} /></span>
+              <h3 className="mt-4 font-display text-xl font-extrabold text-navy-950">No services match that search.</h3>
+              <p className="mx-auto mt-2 max-w-md text-sm text-navy-600">Try a different word or category. We can also help with many services that are not listed.</p>
+              <button onClick={() => { setQ(""); chooseCat("All"); }} className="btn-blue mt-6">Show All Services</button>
+            </div>
           ) : (
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {items.map(c => (
-                <Link key={c.id} to={`/cyber/${c.slug}`} className="card p-5 group">
-                  <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-display font-semibold text-navy-900 text-sm group-hover:text-topaz-600 transition">{c.title}</h3>
-                    <span className="text-topaz-600 font-bold text-sm whitespace-nowrap">KES {c.price}</span>
-                  </div>
-                  <p className="text-xs text-navy-600 mt-2 line-clamp-2">{c.short_desc}</p>
-                  <div className="mt-3 text-xs text-navy-400">{c.turnaround}</div>
-                </Link>
-              ))}
-              {items.length === 0 && <div className="col-span-full text-center text-navy-500 py-10">No services found.</div>}
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {filtered.map((c) => {
+                const style = categoryStyles[c.category] || categoryStyles.Other;
+                return (
+                  <Link key={c.id || c.slug} to={`/cyber/${c.slug}`} className="card card-hover group flex flex-col p-5">
+                    <div className="flex items-start justify-between gap-3">
+                      <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${style.tone} transition-transform duration-300 group-hover:scale-110`}>
+                        <ServiceIcon name={style.icon} size={21} />
+                      </span>
+                      <span className="rounded-full bg-topaz-50 px-3 py-1.5 text-xs font-extrabold text-topaz-700">
+                        KES {Number(c.price).toLocaleString()}
+                      </span>
+                    </div>
+                    <p className="mt-4 text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600">{c.category}</p>
+                    <h3 className="mt-1 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{c.title}</h3>
+                    <p className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-navy-600">{c.short_desc}</p>
+                    <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-navy-100 pt-3.5">
+                      <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy-500">
+                        <Clock3 size={13} className="text-brand-500" /> {c.turnaround || "Fast"}
+                      </span>
+                      <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-brand-600">
+                        View details <ArrowRight size={13} className="transition group-hover:translate-x-0.5" />
+                      </span>
+                    </div>
+                  </Link>
+                );
+              })}
             </div>
           )}
+
+          <div className="mt-12 flex flex-col items-center justify-between gap-5 rounded-[2rem] bg-gradient-to-r from-brand-700 to-brand-600 p-6 text-white sm:flex-row sm:p-8">
+            <div className="flex items-start gap-4">
+              <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 sm:flex"><MessageCircle size={22} /></span>
+              <div>
+                <h3 className="font-display text-lg font-extrabold sm:text-xl">Not sure what you need? Just ask.</h3>
+                <p className="mt-1 max-w-xl text-sm leading-relaxed text-brand-100">Send us a message on WhatsApp with your question. We will tell you the exact requirements, price and turnaround before you commit.</p>
+              </div>
+            </div>
+            <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
+              Ask on WhatsApp <ArrowRight size={16} />
+            </a>
+          </div>
+
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {[
+              { title: "Clear requirements", desc: "We tell you exactly what to bring or send before you pay." },
+              { title: "Fast turnaround", desc: "Many services are completed the same day." },
+              { title: "Private & secure", desc: "Your personal documents are handled with care." },
+            ].map((x) => (
+              <div key={x.title} className="flex items-start gap-3 rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
+                <CheckCircle2 size={19} className="mt-0.5 shrink-0 text-topaz-500" />
+                <div>
+                  <h3 className="text-sm font-extrabold text-navy-950">{x.title}</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-navy-600">{x.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
+
+      <CtaBanner
+        title="Need Help With a Government Service?"
+        text="Call or WhatsApp us with your question. We will guide you through the requirements and handle the rest."
+        primaryLabel="Send Us a Message"
+      />
     </>
   );
 }

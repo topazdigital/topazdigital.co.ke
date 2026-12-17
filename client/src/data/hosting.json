@@ -1,0 +1,6 @@
+[
+  {"slug":"starter","name":"Starter","price":299,"period":"month","storage":"5 GB SSD","bandwidth":"Unmetered","features":["1 Website","Free SSL","Daily Backups","Email Support","cPanel"],"popular":0,"sort_order":1},
+  {"slug":"business","name":"Business","price":799,"period":"month","storage":"25 GB SSD","bandwidth":"Unmetered","features":["10 Websites","Free SSL","Daily Backups","Priority Support","cPanel","Free Domain"],"popular":1,"sort_order":2},
+  {"slug":"premium","name":"Premium","price":1999,"period":"month","storage":"100 GB SSD","bandwidth":"Unmetered","features":["Unlimited Websites","Free SSL","Hourly Backups","24/7 Support","cPanel","Free Domain","CDN"],"popular":0,"sort_order":3},
+  {"slug":"vps","name":"VPS Hosting","price":3500,"period":"month","storage":"80 GB NVMe","bandwidth":"4 TB","features":["4 vCPU","8 GB RAM","Root Access","Dedicated IP","24/7 Support"],"popular":0,"sort_order":4}
+]

@@ -1,41 +1,222 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowRight, ExternalLink, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Download, ExternalLink, LifeBuoy, ShieldCheck } from "lucide-react";
 import { productsApi } from "@/lib/api";
 import SEO from "@/components/SEO";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
+import { fallbackProducts, getFallbackProduct } from "@/lib/fallback";
+
+const included = [
+  "Instant download after your purchase is confirmed",
+  "Lifetime updates for the product you buy",
+  "Documentation and setup guidance where provided",
+  "Friendly local support by phone, WhatsApp or email",
+];
+
+const steps = [
+  { no: "01", title: "Pick your product", desc: "Check the details on this page and make sure it fits your project." },
+  { no: "02", title: "Buy securely", desc: "Click “Buy Now” to complete your purchase on the secure product page." },
+  { no: "03", title: "Download & build", desc: "Get your files right away. Need help installing? Just ask us." },
+];
 
 export default function ProductDetail() {
   const { slug } = useParams();
-  const [p, setP] = useState<any>(null);
-  useEffect(() => { if (slug) productsApi.get(slug).then(setP).catch(() => {}); }, [slug]);
-  if (!p) return <div className="section container-x text-center">Loading…</div>;
-  return (
-    <>
-      <SEO title={`${p.title} | Topaz Digital Shop`} description={p.description?.slice(0, 160)} />
-      <section className="section bg-white">
-        <div className="container-x grid lg:grid-cols-2 gap-10">
-          <div className="rounded-2xl overflow-hidden bg-navy-100">
-            {p.image_url && <img src={p.image_url} alt={p.title} className="w-full h-full object-cover" />}
-          </div>
-          <div>
-            <Link to="/shop" className="text-topaz-600 text-sm mb-4 inline-block">← Back to shop</Link>
-            <div className="text-xs text-topaz-600 mb-2 capitalize">{p.category}{p.subcategory ? ` · ${p.subcategory}` : ""}</div>
-            <h1 className="heading text-3xl text-navy-900 mb-4">{p.title}</h1>
-            <div className="flex items-center gap-3 mb-6">
-              <span className="text-3xl font-bold text-topaz-600">${p.price}</span>
-              {p.original_price > p.price && <span className="text-navy-400 line-through">${p.original_price}</span>}
-            </div>
-            <p className="text-navy-700 leading-relaxed mb-6">{p.description}</p>
-            <div className="flex flex-wrap gap-3">
-              <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary">Buy Now <ExternalLink size={16} /></a>
-              <Link to="/contact" className="btn-secondary">Need help? Contact us</Link>
-            </div>
-            <ul className="mt-6 space-y-2 text-sm text-navy-600">
-              {["Instant download", "Lifetime updates", "Premium support"].map(t => <li key={t} className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" />{t}</li>)}
-            </ul>
-          </div>
+  const [p, setP] = useState<any>(() => getFallbackProduct(slug) || null);
+
+  useEffect(() => {
+    setP(getFallbackProduct(slug) || null);
+    if (slug) productsApi.get(slug).then((d) => { if (d) setP(d); }).catch(() => {});
+  }, [slug]);
+
+  if (!p) {
+    return (
+      <section className="section bg-hero">
+        <div className="container-x text-center">
+          <span className="eyebrow-pill">Product not found</span>
+          <h1 className="page-title mt-5">We couldn’t find that product.</h1>
+          <p className="lead mx-auto mt-4 max-w-xl">It may have been removed from the shop. Browse other themes, plugins and scripts.</p>
+          <Link to="/shop" className="btn-blue mt-8"><ArrowLeft size={16} /> Back to Shop</Link>
         </div>
       </section>
+    );
+  }
+
+  const related = fallbackProducts.filter((x) => x.slug !== p.slug && x.category === p.category && x.image_url).slice(0, 4);
+  const categoryLabel = String(p.category || "Digital product").replace("-", " ");
+
+  const productVisual = (
+    <div className="relative mx-auto w-full max-w-lg">
+      <div className="absolute -inset-4 rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
+      <div className="relative overflow-hidden rounded-[2rem] border-[6px] border-white bg-white shadow-soft">
+        <div className="aspect-[16/11] overflow-hidden bg-brand-50">
+          {p.image_url ? (
+            <img src={p.image_url} alt={p.title} className="h-full w-full object-cover" width={1184} height={880} />
+          ) : (
+            <div className="flex h-full w-full items-center justify-center text-brand-300"><Download size={48} /></div>
+          )}
+        </div>
+        <div className="flex items-center justify-between gap-4 p-4 sm:p-5">
+          <div>
+            <p className="text-[10px] font-extrabold uppercase tracking-wider text-topaz-600">{categoryLabel}{p.subcategory ? ` · ${p.subcategory}` : ""}</p>
+            <div className="mt-1 flex items-baseline gap-2">
+              <span className="font-display text-2xl font-extrabold text-navy-950">${p.price}</span>
+              {p.original_price > p.price && <span className="text-sm font-semibold text-navy-400 line-through">${p.original_price}</span>}
+            </div>
+          </div>
+          {p.original_price > p.price && (
+            <span className="rounded-full bg-topaz-50 px-3 py-1.5 text-[11px] font-extrabold text-topaz-700">
+              Save {Math.round((1 - p.price / p.original_price) * 100)}%
+            </span>
+          )}
+        </div>
+      </div>
+      <div className="absolute -bottom-5 -right-2 flex animate-float items-center gap-2 rounded-2xl border border-white bg-white px-3 py-2.5 shadow-soft sm:-right-5">
+        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-500 text-white"><Download size={16} /></span>
+        <div>
+          <p className="text-[9px] font-bold text-navy-500">Delivery</p>
+          <p className="text-[11px] font-extrabold text-navy-950">Instant download</p>
+        </div>
+      </div>
+    </div>
+  );
+
+  return (
+    <>
+      <SEO title={`${p.title} | Topaz Digital Shop`} description={(p.description || p.title).slice(0, 160)} />
+
+      <PageHero
+        eyebrow="Topaz Shop"
+        crumbs={[{ label: "Shop", to: "/shop" }, { label: p.title.length > 42 ? p.title.slice(0, 42) + "…" : p.title }]}
+        title={p.title}
+        titleClassName={p.title.length > 55 ? "!text-[1.9rem] sm:!text-[2.4rem] lg:!text-[2.55rem] !leading-[1.14]" : ""}
+        description="A ready-made digital product you can download and use today. Secure checkout, instant delivery and local support if you get stuck."
+        visual={productVisual}
+      >
+        {p.source_url ? (
+          <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary">Buy Now — ${p.price} <ExternalLink size={16} /></a>
+        ) : (
+          <Link to="/contact" className="btn-primary">Ask to Buy <ArrowRight size={17} /></Link>
+        )}
+        <Link to="/contact" className="btn-secondary">Need Help? Contact Us</Link>
+      </PageHero>
+
+      <section className="section bg-white">
+        <div className="container-x grid gap-10 lg:grid-cols-[1fr_21rem] lg:gap-14">
+          <div>
+            <span className="eyebrow">Product Details</span>
+            <h2 className="section-title mt-3 !text-3xl">Everything you need to know.</h2>
+            <p className="mt-5 whitespace-pre-line text-base leading-relaxed text-navy-700">
+              {p.description && p.description.trim().length > 12 ? p.description : `This product gives you a strong starting point for your next project. It is ready to download and use, with our team available to help you get set up.`}
+            </p>
+
+            <div className="mt-9 grid gap-6 sm:grid-cols-2">
+              <div className="rounded-[1.75rem] border border-navy-100 bg-[#f8faff] p-6">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-600"><CheckCircle2 size={21} /></span>
+                <h3 className="mt-4 font-display text-lg font-extrabold text-navy-950">What’s included</h3>
+                <ul className="mt-4 space-y-3">
+                  {included.map((t) => (
+                    <li key={t} className="flex items-start gap-2.5 text-sm leading-relaxed text-navy-700">
+                      <CheckCircle2 size={16} className="mt-0.5 shrink-0 text-topaz-500" /> {t}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="flex flex-col justify-between rounded-[1.75rem] bg-navy-950 p-6 text-white">
+                <div>
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/10 text-topaz-400"><ShieldCheck size={21} /></span>
+                  <h3 className="mt-4 font-display text-lg font-extrabold">Buy with confidence</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-navy-200">
+                    We only list products we believe are useful and good value. If you are unsure whether this product fits your project, ask us before you buy.
+                  </p>
+                </div>
+                <div className="mt-6 flex flex-wrap gap-2">
+                  {["Secure checkout", "Instant delivery", "Local help"].map((t) => (
+                    <span key={t} className="rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-[11px] font-bold text-navy-100">{t}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-12">
+              <span className="eyebrow">How It Works</span>
+              <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">From checkout to download in minutes.</h2>
+              <div className="mt-6 grid gap-4 sm:grid-cols-3">
+                {steps.map((s) => (
+                  <div key={s.no} className="rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
+                    <span className="font-display text-2xl font-extrabold text-topaz-500">{s.no}</span>
+                    <h3 className="mt-2 text-sm font-extrabold text-navy-950">{s.title}</h3>
+                    <p className="mt-1.5 text-xs leading-relaxed text-navy-600">{s.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          <aside className="lg:sticky lg:top-28 lg:h-fit">
+            <div className="card overflow-hidden p-0">
+              <div className="bg-gradient-to-br from-navy-950 via-navy-900 to-brand-800 p-6 text-white">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-topaz-300">{categoryLabel}{p.subcategory ? ` · ${p.subcategory}` : ""}</p>
+                <h3 className="mt-2 line-clamp-2 font-display text-lg font-extrabold leading-snug">{p.title}</h3>
+                <div className="mt-4 flex items-baseline gap-2">
+                  <span className="font-display text-3xl font-extrabold">${p.price}</span>
+                  {p.original_price > p.price && <span className="text-sm font-medium text-navy-300 line-through">${p.original_price}</span>}
+                </div>
+              </div>
+              <div className="p-6">
+                {p.source_url ? (
+                  <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary w-full">Buy Now <ExternalLink size={16} /></a>
+                ) : (
+                  <Link to="/contact" className="btn-primary w-full">Ask to Buy <ArrowRight size={16} /></Link>
+                )}
+                <Link to="/contact" className="btn-secondary mt-3 w-full"><LifeBuoy size={16} /> Ask a Question</Link>
+                <ul className="mt-5 space-y-2.5 text-xs font-medium text-navy-600">
+                  <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> One-time payment</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> Instant download</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> Lifetime updates</li>
+                </ul>
+                <p className="mt-4 text-center text-[11px] text-navy-500">Checkout opens on the product’s secure partner page.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      {related.length > 0 && (
+        <section className="pb-4">
+          <div className="container-x">
+            <div className="flex items-end justify-between gap-4">
+              <div>
+                <span className="eyebrow">You May Also Like</span>
+                <h2 className="mt-2 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">More from the shop.</h2>
+              </div>
+              <Link to="/shop" className="btn-ghost hidden sm:inline-flex">Browse all <ArrowRight size={15} /></Link>
+            </div>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {related.map((r) => (
+                <Link key={r.id || r.slug} to={`/shop/${r.slug}`} className="card card-hover group overflow-hidden">
+                  <div className="aspect-[16/10] overflow-hidden bg-brand-50">
+                    <img src={r.image_url} alt={r.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                  </div>
+                  <div className="p-4">
+                    <h3 className="line-clamp-2 min-h-[2.5rem] text-[13px] font-extrabold leading-snug text-navy-950 group-hover:text-brand-700">{r.title}</h3>
+                    <div className="mt-3 flex items-center justify-between">
+                      <span className="font-display text-base font-extrabold text-topaz-600">${r.price}</span>
+                      <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white"><ArrowUpRight size={15} /></span>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <CtaBanner
+        title="Want It Installed and Customised for You?"
+        text="Our team can install, brand and adjust this product to fit your business. Ask for a quick quote."
+        primaryLabel="Request Installation"
+      />
     </>
   );
 }

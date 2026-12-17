@@ -1,45 +1,189 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, CheckCircle2, Phone, Sparkles, Star } from "lucide-react";
 import { servicesApi } from "@/lib/api";
 import SEO from "@/components/SEO";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
+import ServiceIcon, { tones } from "@/components/ServiceIcon";
+import { Squiggle } from "@/components/Brand";
+import { fallbackServices } from "@/lib/fallback";
 
-export default function Services() {
-  const [items, setItems] = useState<any[]>([]);
-  const [cat, setCat] = useState("All");
-  useEffect(() => { servicesApi.list().then((d: any) => setItems(Array.isArray(d) ? d : [])).catch(() => {}); }, []);
-  const cats = ["All", ...Array.from(new Set(items.map(i => i.category)))];
-  const filtered = cat === "All" ? items : items.filter(i => i.category === cat);
+function ServicesVisual() {
   return (
-    <>
-      <SEO title="Digital Services | Topaz Digital" description="Full-service digital agency: web design, development, SEO, marketing, hosting and domains." />
-      <section className="section bg-navy-950 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-mesh opacity-50" />
-        <div className="container-x relative text-center">
-          <p className="text-topaz-400 font-semibold text-sm uppercase tracking-wider mb-3">Services</p>
-          <h1 className="heading text-4xl sm:text-5xl mb-4">Specialist digital solutions for every goal.</h1>
-          <p className="text-navy-200 max-w-2xl mx-auto">From strategy to launch and beyond, we deliver end-to-end digital services.</p>
+    <div className="relative mx-auto w-full max-w-md">
+      <div className="absolute -inset-4 rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
+      <div className="relative rounded-[2rem] border border-navy-100 bg-white p-5 shadow-soft sm:p-6">
+        <div className="flex items-center justify-between border-b border-navy-100 pb-4">
+          <div className="flex items-center gap-2.5">
+            <span className="h-2.5 w-2.5 rounded-full bg-topaz-500" />
+            <span className="h-2.5 w-2.5 rounded-full bg-brand-400" />
+            <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
+          </div>
+          <span className="rounded-full bg-brand-50 px-3 py-1 text-[10px] font-extrabold text-brand-700">Your growth plan</span>
         </div>
-      </section>
-      <section className="section bg-white">
-        <div className="container-x">
-          <div className="flex flex-wrap gap-2 mb-8">
-            {cats.map(c => (
-              <button key={c} onClick={() => setCat(c)} className={`px-4 py-2 rounded-full text-sm font-medium transition ${cat === c ? "bg-topaz-500 text-white" : "bg-navy-50 text-navy-700 hover:bg-navy-100"}`}>{c}</button>
+
+        <div className="mt-5 grid grid-cols-2 gap-3">
+          {[
+            { icon: "globe", label: "Design", tone: "bg-brand-50 text-brand-600" },
+            { icon: "search", label: "SEO", tone: "bg-topaz-50 text-topaz-600" },
+            { icon: "shopping-cart", label: "eCommerce", tone: "bg-violet-50 text-violet-600" },
+            { icon: "landmark", label: "Cyber", tone: "bg-emerald-50 text-emerald-600" },
+          ].map((t) => (
+            <div key={t.label} className="rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5">
+              <span className={`flex h-9 w-9 items-center justify-center rounded-xl ${t.tone}`}><ServiceIcon name={t.icon} size={18} /></span>
+              <p className="mt-2.5 text-xs font-extrabold text-navy-900">{t.label}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-4 rounded-2xl bg-navy-950 p-4 text-white">
+          <div className="flex items-center justify-between">
+            <p className="text-[11px] font-semibold text-navy-300">Average client growth</p>
+            <span className="rounded-full bg-topaz-500 px-2.5 py-1 text-[10px] font-extrabold">+127%</span>
+          </div>
+          <div className="mt-3 flex h-16 items-end gap-2">
+            {[35, 50, 42, 66, 58, 82, 100].map((h, i) => (
+              <div key={i} className={`flex-1 rounded-t-md ${i === 6 ? "bg-topaz-400" : "bg-brand-500/70"}`} style={{ height: `${h}%` }} />
             ))}
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {filtered.map(s => (
-              <Link key={s.id} to={`/services/${s.slug}`} className="card p-6 group">
-                <h3 className="font-display font-semibold text-navy-900 mb-2 group-hover:text-topaz-600 transition">{s.title}</h3>
-                <p className="text-sm text-navy-600 line-clamp-3">{s.short_desc}</p>
-                {s.price_from > 0 && <div className="mt-4 text-topaz-600 font-bold">From KES {Number(s.price_from).toLocaleString()}</div>}
-                <div className="mt-3 text-topaz-600 text-sm font-semibold flex items-center gap-1">Learn more <ArrowRight size={14} /></div>
+          <p className="mt-2 text-[10px] font-medium text-navy-400">Strategy · Design · Build · Grow</p>
+        </div>
+      </div>
+
+      <div className="absolute -left-3 -top-6 flex animate-float items-center gap-2 rounded-2xl border border-white bg-white px-3 py-2.5 shadow-soft sm:-left-6">
+        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-topaz-500 text-white"><Sparkles size={15} /></span>
+        <div>
+          <p className="text-[9px] font-bold text-navy-500">No hidden fees</p>
+          <p className="text-[11px] font-extrabold text-navy-950">Clear quotes</p>
+        </div>
+      </div>
+      <div className="absolute -bottom-5 -right-2 flex animate-float items-center gap-2 rounded-2xl border border-white bg-white px-3 py-2.5 shadow-soft animation-delay-150 sm:-right-5">
+        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-brand-600 text-white"><BadgeCheck size={16} /></span>
+        <div>
+          <p className="text-[9px] font-bold text-navy-500">Trusted by</p>
+          <p className="text-[11px] font-extrabold text-navy-950">150+ clients</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Services() {
+  const [items, setItems] = useState<any[]>(fallbackServices);
+  const [cat, setCat] = useState("All");
+
+  useEffect(() => {
+    servicesApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setItems(d); }).catch(() => {});
+  }, []);
+
+  const cats = useMemo(() => ["All", ...Array.from(new Set(items.map((i) => i.category).filter(Boolean)))], [items]);
+  const filtered = cat === "All" ? items : items.filter((i) => i.category === cat);
+
+  return (
+    <>
+      <SEO
+        title="Digital Services in Kenya | Web Design, SEO & More | Topaz Digital"
+        description="Full-service digital agency in Kenya: web design, development, SEO, digital marketing, branding, eCommerce, hosting and domains."
+        keywords="web design Kenya, digital agency Nairobi, SEO services, eCommerce development, branding"
+      />
+
+      <PageHero
+        eyebrow="Our Digital Services"
+        title={
+          <>
+            Big Ideas. Smart Strategy.{" "}
+            <span className="relative inline-block whitespace-nowrap text-topaz-500">
+              Real Results.
+              <Squiggle className="absolute -bottom-2 left-0 text-topaz-400" />
+            </span>
+          </>
+        }
+        description="From your first website to a full digital growth engine, we bring strategy, design, technology and marketing together under one roof."
+        visual={<ServicesVisual />}
+      >
+        <Link to="/contact" className="btn-primary">Get a Free Quote <ArrowRight size={17} /></Link>
+        <Link to="/cyber" className="btn-secondary">Explore Cyber Services</Link>
+      </PageHero>
+
+      <section className="section bg-white">
+        <div className="container-x">
+          <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <span className="eyebrow">What We Do</span>
+              <h2 className="section-title mt-3">Specialist services for every goal.</h2>
+            </div>
+            <p className="max-w-md text-sm leading-relaxed text-navy-600">
+              Pick one service or combine several. Tell us what you want to achieve and we will shape a package around it.
+            </p>
+          </div>
+
+          <div className="no-scrollbar mt-8 flex gap-2 overflow-x-auto pb-2">
+            {cats.map((c) => (
+              <button
+                key={c}
+                onClick={() => setCat(c)}
+                className={`shrink-0 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${cat === c ? "bg-brand-600 text-white shadow-blue" : "border border-navy-100 bg-white text-navy-700 hover:border-brand-300 hover:bg-brand-50"}`}
+              >
+                {c}
+              </button>
+            ))}
+          </div>
+
+          <p className="mt-5 text-xs font-semibold text-navy-500">
+            Showing <span className="text-navy-950">{filtered.length}</span> of {items.length} services
+          </p>
+
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {filtered.map((s, i) => (
+              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="card card-hover group flex flex-col p-6">
+                <div className="flex items-center justify-between gap-3">
+                  <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
+                    <ServiceIcon name={s.icon} size={22} />
+                  </span>
+                  <span className="rounded-full bg-[#f5f8ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-navy-500">
+                    {s.category}
+                  </span>
+                </div>
+                <h3 className="mt-5 font-display text-lg font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{s.title}</h3>
+                <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-navy-600">{s.short_desc}</p>
+                <div className="mt-5 flex items-end justify-between gap-3 border-t border-dashed border-navy-100 pt-4">
+                  <div>
+                    {s.price_from > 0 ? (
+                      <>
+                        <p className="text-[10px] font-bold uppercase tracking-wider text-navy-400">From</p>
+                        <p className="font-display text-lg font-extrabold text-navy-950">KES {Number(s.price_from).toLocaleString()}</p>
+                      </>
+                    ) : (
+                      <p className="text-sm font-extrabold text-navy-950">Custom quote</p>
+                    )}
+                  </div>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white">
+                    <ArrowUpRight size={17} />
+                  </span>
+                </div>
               </Link>
             ))}
           </div>
+
+          <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-6 text-center sm:flex-row sm:text-left">
+            <div className="flex items-center gap-4">
+              <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-topaz-500 shadow-card sm:flex"><Star size={22} fill="currentColor" /></span>
+              <div>
+                <p className="font-display text-base font-extrabold text-navy-950">Not sure which service you need?</p>
+                <p className="mt-0.5 text-sm text-navy-600">Talk to us. We will give you honest advice, even if the answer is “you don’t need it yet”.</p>
+              </div>
+            </div>
+            <a href="tel:+254723744915" className="btn-primary shrink-0"><Phone size={16} /> Call +254 723 744 915</a>
+          </div>
         </div>
       </section>
+
+      <CtaBanner
+        title="Have a Project in Mind? Let’s Make It Extraordinary?"
+        text="Share your idea and goals with us. We will respond with a clear plan, timeline and quote."
+        primaryLabel="Request a Free Quote"
+      />
     </>
   );
 }

@@ -3,23 +3,126 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { font-family: "Inter", system-ui, sans-serif; }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply font-sans text-navy-900 bg-white antialiased;
+  }
+  h1, h2, h3, h4, h5 {
+    @apply font-display;
+  }
+  ::selection {
+    background: #ff8a12;
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid #2457e6;
+    outline-offset: 2px;
+  }
 }
 
 @layer components {
-  .container-x { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
-  .btn-primary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-topaz-500 to-topaz-600 shadow-glow hover:from-topaz-400 hover:to-topaz-500 transition-all duration-300; }
-  .btn-secondary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-navy-900 bg-white border border-navy-100 hover:border-topaz-400 transition-all duration-300; }
-  .btn-ghost { @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg font-medium text-navy-800 hover:bg-navy-50 transition; }
-  .card { @apply bg-white rounded-2xl border border-navy-100 shadow-card hover:shadow-glow transition-all duration-300; }
-  .section { @apply py-16 sm:py-20; }
-  .heading { @apply font-display font-bold tracking-tight; }
-  .gradient-text { @apply bg-clip-text text-transparent bg-gradient-to-r from-topaz-500 via-topaz-400 to-cyan-500; }
-  .glass { @apply bg-white/10 backdrop-blur-xl border border-white/20; }
+  .container-x {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-topaz-500 px-6 py-3.5 text-sm font-bold text-white shadow-orange transition-all duration-300 hover:-translate-y-0.5 hover:bg-topaz-600 focus:outline-none focus-visible:ring-4 focus-visible:ring-topaz-200 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-blue {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-6 py-3.5 text-sm font-bold text-white shadow-blue transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-200 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-navy-200 bg-white px-6 py-3.5 text-sm font-bold text-navy-900 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-400 hover:text-brand-700 focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-100 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-glass {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/20 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/20;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-bold text-brand-600 transition hover:text-brand-800;
+  }
+
+  .card {
+    @apply rounded-3xl border border-navy-100/80 bg-white shadow-card transition-all duration-300;
+  }
+  .card-hover {
+    @apply hover:-translate-y-1.5 hover:border-brand-200 hover:shadow-soft;
+  }
+
+  .section {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .heading {
+    @apply font-display font-extrabold tracking-tight;
+  }
+  .page-title {
+    @apply font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-navy-950 sm:text-5xl lg:text-[3.5rem];
+  }
+  .section-title {
+    @apply font-display text-3xl font-extrabold leading-[1.14] tracking-tight text-navy-950 sm:text-4xl lg:text-[2.65rem];
+  }
+  .lead {
+    @apply text-base leading-relaxed text-navy-600 sm:text-lg;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.2em] text-topaz-600;
+  }
+  .eyebrow-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-navy-100 bg-white/90 px-4 py-2 text-xs font-bold tracking-wide text-navy-700 shadow-sm;
+  }
+
+  .input-base {
+    @apply w-full rounded-2xl border border-navy-200 bg-white px-4 py-3.5 text-sm text-navy-900 transition placeholder:text-navy-400 focus:border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-100;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-navy-100 bg-white px-4 py-2 text-xs font-bold text-navy-700 transition hover:border-brand-300 hover:bg-brand-50 hover:text-brand-700;
+  }
+  .chip-active {
+    @apply border-transparent bg-brand-600 text-white shadow-blue hover:bg-brand-600 hover:text-white;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand-600 via-brand-500 to-topaz-500 bg-clip-text text-transparent;
+  }
+  .glass {
+    @apply border border-white/25 bg-white/10 backdrop-blur-xl;
+  }
 }
 
 @layer utilities {
-  .bg-grid { background-image: radial-gradient(circle, rgba(245,166,35,0.15) 1px, transparent 1px); background-size: 24px 24px; }
-  .bg-mesh { background: radial-gradient(at 20% 20%, rgba(245,166,35,0.25) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(6,182,212,0.2) 0px, transparent 50%), radial-gradient(at 0% 100%, rgba(11,18,32,0.4) 0px, transparent 50%); }
+  .bg-hero {
+    background:
+      radial-gradient(60% 70% at 85% 20%, rgba(36, 87, 230, 0.12) 0%, transparent 62%),
+      radial-gradient(45% 55% at 5% 95%, rgba(255, 138, 18, 0.12) 0%, transparent 65%),
+      linear-gradient(125deg, #ffffff 0%, #f5f8ff 48%, #e9f1ff 100%);
+  }
+  .bg-dots {
+    background-image: radial-gradient(rgba(36, 87, 230, 0.2) 1.2px, transparent 1.2px);
+    background-size: 22px 22px;
+  }
+  .bg-dots-orange {
+    background-image: radial-gradient(rgba(255, 138, 18, 0.28) 1.2px, transparent 1.2px);
+    background-size: 20px 20px;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .animation-delay-150 {
+    animation-delay: 150ms;
+  }
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
 }

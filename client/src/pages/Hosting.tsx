@@ -1,40 +1,252 @@
 import { useEffect, useState } from "react";
-import { CheckCircle2 } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowRight, CheckCircle2, Cloud, DatabaseBackup, Headphones, LockKeyhole, MessageCircle, Server, ShieldCheck, Zap } from "lucide-react";
 import { hostingApi } from "@/lib/api";
 import SEO from "@/components/SEO";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
+import { Squiggle } from "@/components/Brand";
+import { fallbackHosting, parseFeatures } from "@/lib/fallback";
 
-export default function Hosting() {
-  const [plans, setPlans] = useState<any[]>([]);
-  useEffect(() => { hostingApi.list().then((d: any) => setPlans(Array.isArray(d) ? d : [])).catch(() => {}); }, []);
+const perks = [
+  { icon: Zap, title: "Fast SSD storage", desc: "Your pages load quickly, even at busy times." },
+  { icon: ShieldCheck, title: "Free SSL security", desc: "A padlock and HTTPS on every website." },
+  { icon: DatabaseBackup, title: "Daily backups", desc: "We keep safe copies so you never lose your site." },
+  { icon: Headphones, title: "Local support", desc: "Real people in Kenya, ready to help by phone." },
+  { icon: Cloud, title: "99.9% uptime", desc: "Reliable servers so your business stays online." },
+  { icon: LockKeyhole, title: "cPanel control", desc: "Easy email, files and database management." },
+];
+
+const faqs = [
+  { q: "Can you move my existing website to Topaz hosting?", a: "Yes. We migrate your files, database and email, then check everything works before switching. Basic migration is free on the Business plan and above." },
+  { q: "Do I need a domain name as well?", a: "Yes. If you do not have one, we can register it for you from KES 1,000 a year. If you already own a domain, we will help you connect it." },
+  { q: "What is the difference between shared hosting and VPS?", a: "Shared hosting is perfect for most websites and small online stores. VPS gives you more power, memory and root access for busy sites or custom applications." },
+  { q: "How do I pay?", a: "Pay by M-Pesa or bank transfer. We accept monthly and annual payments. Annual plans save you money." },
+  { q: "Do you help set up my website?", a: "Yes. We can install WordPress, set up your email and build your site for you. Ask for a quote." },
+];
+
+function HostingVisual() {
   return (
-    <>
-      <SEO title="Web Hosting Kenya | Topaz Digital" description="Fast, secure and reliable web hosting for Kenya. Shared, VPS and dedicated plans." />
-      <section className="section bg-navy-950 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-mesh opacity-50" />
-        <div className="container-x relative text-center">
-          <p className="text-topaz-400 font-semibold text-sm uppercase tracking-wider mb-3">Hosting</p>
-          <h1 className="heading text-4xl sm:text-5xl mb-4">Hosting that never sleeps.</h1>
-          <p className="text-navy-200 max-w-2xl mx-auto">99.9% uptime, free SSL, daily backups and 24/7 support. Built for Kenya.</p>
-        </div>
-      </section>
-      <section className="section bg-white">
-        <div className="container-x grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {plans.map(h => (
-            <div key={h.id} className={`card p-6 ${h.popular ? "ring-2 ring-topaz-400 scale-105" : ""}`}>
-              {h.popular && <div className="text-xs font-bold text-topaz-600 mb-2">POPULAR</div>}
-              <h3 className="font-display font-bold text-navy-900 text-xl">{h.name}</h3>
-              <div className="mt-3"><span className="text-3xl font-display font-bold text-navy-900">KES {Number(h.price).toLocaleString()}</span><span className="text-navy-500 text-sm">/{h.period}</span></div>
-              <p className="text-sm text-navy-500 mt-1">{h.storage} · {h.bandwidth}</p>
-              <ul className="mt-4 space-y-2 text-sm text-navy-600">
-                {(typeof h.features === "string" ? JSON.parse(h.features) : h.features || []).map((f: string) => (
-                  <li key={f} className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> {f}</li>
-                ))}
-              </ul>
-              <a href="tel:+254723744915" className="btn-primary w-full mt-6 text-sm">Get Started</a>
+    <div className="relative mx-auto w-full max-w-md">
+      <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
+      <div className="relative rounded-[2rem] border border-navy-100 bg-white p-5 shadow-soft sm:p-6">
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand-600 text-white"><Server size={20} /></span>
+            <div>
+              <p className="text-sm font-extrabold text-navy-950">Server status</p>
+              <p className="text-[11px] font-medium text-navy-500">Topaz cloud · Nairobi</p>
             </div>
+          </div>
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1.5 text-[10px] font-extrabold text-emerald-700">
+            <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-500" /> Live
+          </span>
+        </div>
+
+        <div className="mt-6 flex items-end justify-between">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-wider text-navy-400">Uptime this year</p>
+            <p className="mt-1 font-display text-5xl font-extrabold tracking-tight text-navy-950">99.9<span className="text-topaz-500">%</span></p>
+          </div>
+          <span className="mb-1 inline-flex rounded-full bg-topaz-50 px-3 py-1.5 text-[11px] font-extrabold text-topaz-700">Above target</span>
+        </div>
+
+        <div className="mt-5 flex h-24 items-end gap-1.5">
+          {[62, 78, 70, 86, 74, 92, 80, 96, 84, 100, 90, 98].map((h, i) => (
+            <div key={i} className={`flex-1 rounded-t-md ${i === 9 || i === 11 ? "bg-topaz-400" : "bg-brand-500/75"}`} style={{ height: `${h}%` }} />
           ))}
         </div>
+        <div className="mt-2 flex justify-between text-[9px] font-semibold text-navy-400"><span>Jan</span><span>Jun</span><span>Dec</span></div>
+
+        <div className="mt-5 grid grid-cols-2 gap-3">
+          <div className="flex items-center gap-2.5 rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600"><ShieldCheck size={17} /></span>
+            <div>
+              <p className="text-[10px] font-semibold text-navy-500">Security</p>
+              <p className="text-xs font-extrabold text-navy-950">SSL active</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2.5 rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50 text-brand-600"><DatabaseBackup size={17} /></span>
+            <div>
+              <p className="text-[10px] font-semibold text-navy-500">Backups</p>
+              <p className="text-xs font-extrabold text-navy-950">Today, 3:00am</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="absolute -bottom-8 -left-3 flex animate-float items-center gap-2 rounded-2xl border border-white bg-white px-3 py-2.5 shadow-soft sm:-left-6">
+        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-topaz-500 text-white"><Zap size={15} /></span>
+        <div>
+          <p className="text-[9px] font-bold text-navy-500">Load speed</p>
+          <p className="text-[11px] font-extrabold text-navy-950">0.4 seconds</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default function Hosting() {
+  const [plans, setPlans] = useState<any[]>(fallbackHosting);
+
+  useEffect(() => {
+    hostingApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setPlans(d); }).catch(() => {});
+  }, []);
+
+  return (
+    <>
+      <SEO
+        title="Web Hosting in Kenya | Fast, Secure & Local Support | Topaz Digital"
+        description="Fast, secure and reliable web hosting in Kenya. Shared, VPS and dedicated plans with 99.9% uptime, free SSL, daily backups and local support."
+        keywords="web hosting Kenya, hosting Nairobi, VPS hosting Kenya, secure hosting, cPanel hosting"
+      />
+
+      <PageHero
+        eyebrow="Web Hosting"
+        title={
+          <>
+            Hosting That{" "}
+            <span className="relative inline-block whitespace-nowrap text-topaz-500">
+              Never Sleeps.
+              <Squiggle className="absolute -bottom-2 left-0 text-topaz-400" />
+            </span>
+          </>
+        }
+        description="Fast, secure and reliable hosting built for Kenyan businesses. 99.9% uptime, free SSL, daily backups and a local team you can actually reach."
+        visual={<HostingVisual />}
+      >
+        <a href="#plans" className="btn-primary">View Hosting Plans <ArrowRight size={17} /></a>
+        <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-secondary"><MessageCircle size={16} /> Ask a Question</a>
+      </PageHero>
+
+      <section id="plans" className="section scroll-mt-24 bg-white">
+        <div className="container-x">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow justify-center">Simple Pricing</span>
+            <h2 className="section-title mt-3">Choose the plan that fits you.</h2>
+            <p className="lead mt-4">No hidden fees. No long contracts. Upgrade, downgrade or cancel whenever you need.</p>
+          </div>
+
+          <div className="mt-12 grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {plans.map((h) => {
+              const features = parseFeatures(h.features);
+              const popular = Boolean(h.popular);
+              return (
+                <div
+                  key={h.id || h.slug}
+                  className={`relative flex flex-col rounded-[2rem] p-6 transition-all duration-300 hover:-translate-y-1.5 sm:p-7 ${
+                    popular
+                      ? "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-blue"
+                      : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
+                  }`}
+                >
+                  {popular && (
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-topaz-500 px-4 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-white shadow-orange">
+                      Most Popular
+                    </span>
+                  )}
+                  <div className="flex items-center justify-between">
+                    <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${popular ? "bg-white/15 text-white" : "bg-brand-50 text-brand-600"}`}>
+                      <Server size={21} />
+                    </span>
+                    {!popular && <span className="text-[10px] font-extrabold uppercase tracking-wider text-navy-400">{String(h.name).toLowerCase().includes("vps") ? "VPS hosting" : "Shared hosting"}</span>}
+                  </div>
+                  <h3 className="mt-5 font-display text-xl font-extrabold">{h.name}</h3>
+                  <div className="mt-3 flex items-end gap-1">
+                    <span className="text-sm font-bold">KES</span>
+                    <span className="font-display text-[2.4rem] font-extrabold leading-none tracking-tight">{Number(h.price).toLocaleString()}</span>
+                    <span className={`pb-1 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>/{h.period || "month"}</span>
+                  </div>
+                  <p className={`mt-2 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>{h.storage} · {h.bandwidth}</p>
+
+                  <ul className="mt-6 flex-1 space-y-3">
+                    {features.map((f) => (
+                      <li key={f} className={`flex items-start gap-2.5 text-sm ${popular ? "text-brand-50" : "text-navy-700"}`}>
+                        <CheckCircle2 size={16} className={`mt-0.5 shrink-0 ${popular ? "text-topaz-300" : "text-topaz-500"}`} /> {f}
+                      </li>
+                    ))}
+                  </ul>
+
+                  <Link
+                    to={`/contact?service=hosting-${encodeURIComponent(h.slug || h.name.toLowerCase())}`}
+                    className={`mt-7 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-3 text-sm font-extrabold transition ${
+                      popular
+                        ? "bg-topaz-500 text-white shadow-orange hover:bg-topaz-600"
+                        : "bg-navy-950 text-white hover:bg-brand-700"
+                    }`}
+                  >
+                    Get Started <ArrowRight size={15} />
+                  </Link>
+                  <a href="tel:+254723744915" className={`mt-3 text-center text-[11px] font-bold ${popular ? "text-brand-100 hover:text-white" : "text-navy-500 hover:text-brand-700"}`}>
+                    Or call +254 723 744 915
+                  </a>
+                </div>
+              );
+            })}
+          </div>
+
+          <p className="mt-7 text-center text-xs font-medium text-navy-500">
+            All prices are in Kenyan Shillings. Annual billing is available. Prices exclude the cost of a domain name.
+          </p>
+        </div>
       </section>
+
+      <section className="pb-4">
+        <div className="container-x">
+          <div className="rounded-[2.25rem] border border-navy-100 bg-[#f8faff] p-6 sm:p-9">
+            <div className="mx-auto max-w-2xl text-center">
+              <span className="eyebrow justify-center">Every Plan Includes</span>
+              <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">The essentials, taken care of.</h2>
+            </div>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {perks.map((p) => (
+                <div key={p.title} className="flex items-start gap-3.5 rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-brand-600"><p.icon size={20} /></span>
+                  <div>
+                    <h3 className="text-sm font-extrabold text-navy-950">{p.title}</h3>
+                    <p className="mt-1 text-xs leading-relaxed text-navy-600">{p.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-white">
+        <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
+          <div>
+            <span className="eyebrow">Hosting FAQs</span>
+            <h2 className="section-title mt-3">Questions? We have answers.</h2>
+            <p className="lead mt-4">Still unsure which plan is right? Tell us about your website and we will recommend the best fit.</p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href="tel:+254723744915" className="btn-primary">Call +254 723 744 915 <ArrowRight size={16} /></a>
+              <Link to="/contact" className="btn-secondary">Send a Message</Link>
+            </div>
+          </div>
+
+          <div className="space-y-3">
+            {faqs.map((f, i) => (
+              <details key={f.q} open={i === 0} className="group rounded-2xl border border-navy-100 bg-white p-5 shadow-card transition open:border-brand-200 sm:p-6">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-display text-sm font-extrabold text-navy-950 sm:text-base">
+                  {f.q}
+                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-open:rotate-45 group-open:bg-topaz-500 group-open:text-white">
+                    <span className="text-lg leading-none">+</span>
+                  </span>
+                </summary>
+                <p className="mt-3 text-sm leading-relaxed text-navy-600">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBanner
+        title="Need Help Choosing a Hosting Plan?"
+        text="Tell us about your website and how many visitors you expect. We will recommend the right plan and help you move."
+        primaryLabel="Get Hosting Advice"
+      />
     </>
   );
 }

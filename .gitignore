@@ -4,6 +4,7 @@ server/dist/
 *.log
 .env
 .env.local
-.DS_Store*.tsbuildinfo
+.DS_Store
+*.tsbuildinfo
 vite.config.d.ts
 vite.config.js
