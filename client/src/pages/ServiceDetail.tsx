@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, BadgeCheck, CheckCircle2, Clock3, Phone, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, BadgeCheck, CheckCircle2, Clock3, MessageCircle, Phone, ShieldCheck, Sparkles } from "lucide-react";
 import { servicesApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
 import { fallbackServices, getFallbackService } from "@/lib/fallback";
+import { waLink } from "@/lib/site";
 
 const includedByCategory: Record<string, string[]> = {
   Development: [
@@ -86,7 +87,22 @@ export default function ServiceDetail() {
 
   return (
     <>
-      <SEO title={`${s.title} in Kenya | Topaz Digital`} description={s.short_desc} />
+      <SEO
+        title={`${s.title} in Kenya | Topaz Digital`}
+        description={s.short_desc}
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: s.title,
+          description: s.short_desc,
+          serviceType: s.category,
+          areaServed: { "@type": "Country", name: "Kenya" },
+          provider: { "@type": "Organization", name: "Topaz Digital", url: "https://topazdigital.co.ke" },
+          ...(s.price_from > 0
+            ? { offers: { "@type": "Offer", priceCurrency: "KES", price: Number(s.price_from), url: `https://topazdigital.co.ke/services/${s.slug}` } }
+            : {}),
+        }}
+      />
 
       <PageHero
         eyebrow={s.category || "Digital Service"}
@@ -167,7 +183,8 @@ export default function ServiceDetail() {
                   <div className="flex items-center justify-between gap-3"><span className="text-navy-500">Support</span><span className="font-bold text-navy-900">Local team</span></div>
                 </div>
                 <Link to={`/contact?service=${encodeURIComponent(s.slug)}`} className="btn-primary mt-6 w-full">Request a Quote <ArrowRight size={16} /></Link>
-                <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full">Chat on WhatsApp</a>
+                <a href={waLink(`Hi Topaz Digital! I'd like a quote for ${s.title}.`)} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full"><MessageCircle size={15} /> Chat on WhatsApp</a>
+                <Link to="/quote" className="btn-ghost mt-3 w-full !justify-center !text-xs">Estimate your cost <ArrowRight size={14} /></Link>
                 <p className="mt-4 flex items-center justify-center gap-1.5 text-[11px] font-semibold text-navy-500">
                   <Clock3 size={13} className="text-brand-500" /> We reply within one business day
                 </p>

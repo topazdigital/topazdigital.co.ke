@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { ArrowLeft, ArrowRight, CheckCircle2, LockKeyhole, Mail, ShieldCheck } from "lucide-react";
 import { setToken, authApi } from "@/lib/api";
 import { BrandMark, Squiggle } from "@/components/Brand";
@@ -11,6 +12,10 @@ export default function AdminLogin() {
   const [loading, setLoading] = useState(false);
   const nav = useNavigate();
 
+  useEffect(() => {
+    if (localStorage.getItem("topaz_admin_token")) nav("/admin", { replace: true });
+  }, [nav]);
+
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
@@ -19,7 +24,7 @@ export default function AdminLogin() {
       const r = await authApi.login(email, password);
       localStorage.setItem("topaz_admin_token", r.data.token);
       setToken(r.data.token);
-      nav("/admin");
+      nav("/admin", { replace: true });
     } catch (e: any) {
       setErr(e?.response?.data?.error || "Login failed. Check your email and password.");
     } finally {
@@ -29,6 +34,10 @@ export default function AdminLogin() {
 
   return (
     <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-hero px-4 py-10">
+      <Helmet>
+        <meta name="robots" content="noindex, nofollow" />
+        <title>Admin Login | Topaz Digital</title>
+      </Helmet>
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
         <div className="absolute -left-24 top-10 h-72 w-72 rounded-full bg-topaz-400/15 blur-3xl" />
         <div className="absolute -right-16 bottom-0 h-80 w-80 rounded-full bg-brand-500/15 blur-3xl" />

@@ -1,0 +1,127 @@
+import { Link } from "react-router-dom";
+import { ArrowRight, ArrowUpRight, BookOpen, Clock3 } from "lucide-react";
+import SEO from "@/components/SEO";
+import PageHero from "@/components/PageHero";
+import CtaBanner from "@/components/CtaBanner";
+import { Squiggle } from "@/components/Brand";
+import { blogPosts } from "@/lib/content";
+import { Helmet } from "react-helmet-async";
+
+const formatDate = (date: string) =>
+  new Date(date).toLocaleDateString("en-KE", { day: "numeric", month: "short", year: "numeric" });
+
+export default function Blog() {
+  const [featured, ...rest] = blogPosts;
+
+  return (
+    <>
+      <SEO
+        title="Guides & Tips for Kenyan Businesses | Topaz Digital"
+        description="Simple, practical guides on KRA PIN renewal, eCitizen passports, TSC applications, website costs in Kenya, domains and hosting."
+        keywords="KRA PIN renewal, eCitizen guide, TSC number application, website cost Kenya, .co.ke domain"
+      />
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            name: "Topaz Digital Guides",
+            url: "https://topazdigital.co.ke/blog",
+            blogPost: blogPosts.map((p) => ({
+              "@type": "BlogPosting",
+              headline: p.title,
+              url: `https://topazdigital.co.ke/blog/${p.slug}`,
+              datePublished: p.date,
+            })),
+          })}
+        </script>
+      </Helmet>
+
+      <PageHero
+        align="center"
+        eyebrow="Guides & Tips"
+        title={
+          <>
+            Helpful Guides for{" "}
+            <span className="relative inline-block whitespace-nowrap text-topaz-500">
+              Kenyan Businesses.
+              <Squiggle className="absolute -bottom-2 left-0 text-topaz-400" />
+            </span>
+          </>
+        }
+        description="Clear answers to common questions about government services, websites, domains and growing online. Written in plain English, no jargon."
+      />
+
+      <section className="section bg-white">
+        <div className="container-x">
+          {featured && (
+            <Link
+              to={`/blog/${featured.slug}`}
+              className="group grid overflow-hidden rounded-[2.25rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-soft lg:grid-cols-[1.05fr_0.95fr]"
+            >
+              <div className="relative min-h-[15rem] overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900">
+                {featured.image ? (
+                  <img src={featured.image} alt={featured.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                ) : (
+                  <div className="flex h-full items-center justify-center p-10 text-white"><BookOpen size={64} className="opacity-80" /></div>
+                )}
+                <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-brand-700 shadow-sm">
+                  {featured.category}
+                </span>
+              </div>
+              <div className="flex flex-col justify-center p-7 sm:p-10">
+                <div className="flex flex-wrap items-center gap-3 text-[11px] font-bold text-navy-500">
+                  <span>{formatDate(featured.date)}</span>
+                  <span className="h-1 w-1 rounded-full bg-navy-300" />
+                  <span className="inline-flex items-center gap-1"><Clock3 size={12} /> {featured.readTime}</span>
+                </div>
+                <h2 className="mt-3 font-display text-2xl font-extrabold leading-tight tracking-tight text-navy-950 transition group-hover:text-brand-700 sm:text-3xl">
+                  {featured.title}
+                </h2>
+                <p className="mt-3 text-sm leading-relaxed text-navy-600 sm:text-base">{featured.excerpt}</p>
+                <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-extrabold text-brand-600">
+                  Read the guide <ArrowRight size={16} className="transition group-hover:translate-x-1" />
+                </span>
+              </div>
+            </Link>
+          )}
+
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {rest.map((p) => (
+              <Link key={p.slug} to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
+                <div className={`relative aspect-[16/10] overflow-hidden bg-gradient-to-br ${p.accent}`}>
+                  {p.image ? (
+                    <img src={p.image} alt={p.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                  ) : (
+                    <div className="flex h-full w-full items-center justify-center text-white/90"><BookOpen size={40} /></div>
+                  )}
+                  <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wide text-brand-700 shadow-sm">
+                    {p.category}
+                  </span>
+                </div>
+                <div className="flex flex-1 flex-col p-5">
+                  <div className="flex items-center gap-2 text-[10px] font-bold text-navy-500">
+                    <span>{formatDate(p.date)}</span>
+                    <span className="h-1 w-1 rounded-full bg-navy-300" />
+                    <span>{p.readTime}</span>
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{p.title}</h3>
+                  <p className="mt-2 line-clamp-3 flex-1 text-xs leading-relaxed text-navy-600">{p.excerpt}</p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-extrabold text-brand-600">
+                    Read guide <ArrowUpRight size={14} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBanner
+        title="Need Help With Something in These Guides?"
+        text="We handle KRA, eCitizen, TSC, NTSA, websites and more every day. Send us a message and we will take it from there."
+        primaryLabel="Ask Us on WhatsApp"
+      />
+    </>
+  );
+}

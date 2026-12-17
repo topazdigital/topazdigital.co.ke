@@ -3,7 +3,23 @@ import { useLocation } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { seoApi } from "@/lib/api";
 
-export default function SEO({ title, description, keywords, image }: { title?: string; description?: string; keywords?: string; image?: string }) {
+type JsonLd = Record<string, any> | Record<string, any>[];
+
+export default function SEO({
+  title,
+  description,
+  keywords,
+  image,
+  jsonLd,
+  noindex,
+}: {
+  title?: string;
+  description?: string;
+  keywords?: string;
+  image?: string;
+  jsonLd?: JsonLd;
+  noindex?: boolean;
+}) {
   const loc = useLocation();
   const [remote, setRemote] = useState<any>(null);
   useEffect(() => {
@@ -13,6 +29,7 @@ export default function SEO({ title, description, keywords, image }: { title?: s
   const d = remote?.description || description || "Topaz Digital - web design, development, SEO, hosting, domains and Kenyan cyber services.";
   const k = remote?.keywords || keywords;
   const img = remote?.og_image || image;
+  const canonical = `https://topazdigital.co.ke${loc.pathname}`;
   return (
     <Helmet>
       <title>{t}</title>
@@ -22,8 +39,10 @@ export default function SEO({ title, description, keywords, image }: { title?: s
       <meta property="og:description" content={d} />
       {img && <meta property="og:image" content={img} />}
       <meta property="og:type" content="website" />
+      <meta property="og:url" content={canonical} />
       <meta name="twitter:card" content="summary_large_image" />
-      <link rel="canonical" href={`https://topazdigital.co.ke${loc.pathname}`} />
+      {noindex ? <meta name="robots" content="noindex, nofollow" /> : <link rel="canonical" href={canonical} />}
+      {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
     </Helmet>
   );
 }

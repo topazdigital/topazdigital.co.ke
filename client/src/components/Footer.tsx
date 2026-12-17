@@ -1,12 +1,15 @@
 import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Facebook, Instagram, Linkedin, Twitter, MessageCircle, Clock3 } from "lucide-react";
 import Brand from "./Brand";
+import { SITE, waLink } from "@/lib/site";
 
 const quickLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About Us" },
   { to: "/services", label: "Services" },
   { to: "/cyber", label: "Cyber Services" },
+  { to: "/blog", label: "Guides & Tips" },
+  { to: "/reviews", label: "Client Reviews" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -16,6 +19,8 @@ const serviceLinks = [
   { to: "/shop", label: "Themes & Plugins" },
   { to: "/hosting", label: "Web Hosting" },
   { to: "/domains", label: "Domain Names" },
+  { to: "/quote", label: "Instant Estimate" },
+  { to: "/track", label: "Track Application" },
 ];
 
 export default function Footer() {
@@ -51,7 +56,7 @@ export default function Footer() {
               </a>
             ))}
             <a
-              href="https://wa.me/254723744915"
+              href={waLink("Hi Topaz Digital, I'd like some help.")}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -88,15 +93,15 @@ export default function Footer() {
           <h4 className="font-display text-sm font-extrabold uppercase tracking-wider text-white">Talk to Us</h4>
           <ul className="mt-4 space-y-3.5 text-sm">
             <li>
-              <a href="tel:+254723744915" className="flex items-start gap-3 text-navy-200 transition hover:text-topaz-400">
+              <a href={`tel:${SITE.phone}`} className="flex items-start gap-3 text-navy-200 transition hover:text-topaz-400">
                 <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/10 text-topaz-400"><Phone size={14} /></span>
-                <span>+254 723 744 915</span>
+                <span>{SITE.phoneDisplay}</span>
               </a>
             </li>
             <li>
-              <a href="mailto:info@topazdigital.co.ke" className="flex items-start gap-3 text-navy-200 transition hover:text-topaz-400">
+              <a href={`mailto:${SITE.email}`} className="flex items-start gap-3 text-navy-200 transition hover:text-topaz-400">
                 <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white/10 text-topaz-400"><Mail size={14} /></span>
-                <span>info@topazdigital.co.ke</span>
+                <span>{SITE.email}</span>
               </a>
             </li>
             <li className="flex items-start gap-3 text-navy-200">
@@ -112,11 +117,16 @@ export default function Footer() {
       </div>
 
       <div className="relative border-t border-white/10">
-        <div className="container-x flex flex-col items-center justify-between gap-2 py-5 text-center text-xs text-navy-300 sm:flex-row sm:text-left">
-          <p>© {new Date().getFullYear()} Topaz Digital. All rights reserved. topazdigital.co.ke</p>
-          <p className="flex items-center gap-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-topaz-400" /> Innovating Africa Digitally.
-          </p>
+        <div className="container-x flex flex-col items-center justify-between gap-3 py-5 text-center text-xs text-navy-300 sm:flex-row sm:text-left">
+          <p>© {new Date().getFullYear()} Topaz Digital. All rights reserved. {SITE.domain}</p>
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+            <Link to="/privacy" className="transition hover:text-topaz-400">Privacy Policy</Link>
+            <Link to="/terms" className="transition hover:text-topaz-400">Terms of Service</Link>
+            <Link to="/track" className="transition hover:text-topaz-400">Track Order</Link>
+            <span className="flex items-center gap-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-topaz-400" /> Innovating Africa Digitally.
+            </span>
+          </div>
         </div>
       </div>
     </footer>

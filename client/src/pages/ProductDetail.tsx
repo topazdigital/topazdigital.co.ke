@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Download, ExternalLink, LifeBuoy, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, Download, ExternalLink, LifeBuoy, MessageCircle, ShieldCheck, ShoppingCart } from "lucide-react";
 import { productsApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { fallbackProducts, getFallbackProduct } from "@/lib/fallback";
+import { useCart } from "@/lib/cart";
+import { waLink } from "@/lib/site";
 
 const included = [
   "Instant download after your purchase is confirmed",
@@ -23,6 +25,9 @@ const steps = [
 export default function ProductDetail() {
   const { slug } = useParams();
   const [p, setP] = useState<any>(() => getFallbackProduct(slug) || null);
+  const { add } = useCart();
+  const [qty, setQty] = useState(1);
+  const [added, setAdded] = useState(false);
 
   useEffect(() => {
     setP(getFallbackProduct(slug) || null);
@@ -44,6 +49,14 @@ export default function ProductDetail() {
 
   const related = fallbackProducts.filter((x) => x.slug !== p.slug && x.category === p.category && x.image_url).slice(0, 4);
   const categoryLabel = String(p.category || "Digital product").replace("-", " ");
+
+  const addToCart = () => {
+    add({ id: p.id, slug: p.slug, title: p.title, price: Number(p.price), image_url: p.image_url }, qty);
+    setAdded(true);
+    setTimeout(() => setAdded(false), 2200);
+  };
+
+  const waQuestion = waLink(`Hi Topaz Digital! I have a question about "${String(p.title).slice(0, 80)}" in your shop.`);
 
   const productVisual = (
     <div className="relative mx-auto w-full max-w-lg">
@@ -83,7 +96,26 @@ export default function ProductDetail() {
 
   return (
     <>
-      <SEO title={`${p.title} | Topaz Digital Shop`} description={(p.description || p.title).slice(0, 160)} />
+      <SEO
+        title={`${p.title} | Topaz Digital Shop`}
+        description={(p.description || p.title).slice(0, 160)}
+        image={p.image_url || undefined}
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Product",
+          name: p.title,
+          description: (p.description || p.title || "").slice(0, 300),
+          category: categoryLabel,
+          ...(p.image_url ? { image: [p.image_url] } : {}),
+          offers: {
+            "@type": "Offer",
+            priceCurrency: "USD",
+            price: Number(p.price),
+            availability: "https://schema.org/InStock",
+            url: `https://topazdigital.co.ke/shop/${p.slug}`,
+          },
+        }}
+      />
 
       <PageHero
         eyebrow="Topaz Shop"
@@ -93,12 +125,11 @@ export default function ProductDetail() {
         description="A ready-made digital product you can download and use today. Secure checkout, instant delivery and local support if you get stuck."
         visual={productVisual}
       >
-        {p.source_url ? (
-          <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary">Buy Now — ${p.price} <ExternalLink size={16} /></a>
-        ) : (
-          <Link to="/contact" className="btn-primary">Ask to Buy <ArrowRight size={17} /></Link>
-        )}
-        <Link to="/contact" className="btn-secondary">Need Help? Contact Us</Link>
+        <button type="button" onClick={addToCart} className="btn-primary">
+          {added ? <><Check size={17} /> Added to Cart</> : <><ShoppingCart size={17} /> Add to Cart — ${p.price}</>}
+        </button>
+        <a href={waQuestion} target="_blank" rel="noopener noreferrer" className="btn-secondary"><MessageCircle size={16} /> Ask on WhatsApp</a>
+        {added && <Link to="/cart" className="btn-ghost">View cart <ArrowRight size={15} /></Link>}
       </PageHero>
 
       <section className="section bg-white">
@@ -164,18 +195,28 @@ export default function ProductDetail() {
                 </div>
               </div>
               <div className="p-6">
-                {p.source_url ? (
-                  <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-primary w-full">Buy Now <ExternalLink size={16} /></a>
-                ) : (
-                  <Link to="/contact" className="btn-primary w-full">Ask to Buy <ArrowRight size={16} /></Link>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="text-xs font-extrabold text-navy-700">Quantity</span>
+                  <div className="inline-flex items-center rounded-full border border-navy-200">
+                    <button type="button" onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity" className="flex h-8 w-8 items-center justify-center text-navy-700 hover:text-brand-700">−</button>
+                    <span className="w-8 text-center text-sm font-extrabold text-navy-950">{qty}</span>
+                    <button type="button" onClick={() => setQty((q) => Math.min(20, q + 1))} aria-label="Increase quantity" className="flex h-8 w-8 items-center justify-center text-navy-700 hover:text-brand-700">+</button>
+                  </div>
+                </div>
+                <button type="button" onClick={addToCart} className="btn-primary mt-4 w-full">
+                  {added ? <><Check size={16} /> Added to Cart</> : <><ShoppingCart size={16} /> Add to Cart</>}
+                </button>
+                {p.source_url && (
+                  <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full">Buy from Partner <ExternalLink size={15} /></a>
                 )}
-                <Link to="/contact" className="btn-secondary mt-3 w-full"><LifeBuoy size={16} /> Ask a Question</Link>
+                <a href={waQuestion} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full"><MessageCircle size={15} /> Ask on WhatsApp</a>
+                <Link to="/cart" className="btn-ghost mt-3 w-full !justify-center !text-xs">View cart <ArrowRight size={14} /></Link>
                 <ul className="mt-5 space-y-2.5 text-xs font-medium text-navy-600">
                   <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> One-time payment</li>
                   <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> Instant download</li>
                   <li className="flex items-center gap-2"><CheckCircle2 size={14} className="text-topaz-500" /> Lifetime updates</li>
                 </ul>
-                <p className="mt-4 text-center text-[11px] text-navy-500">Checkout opens on the product’s secure partner page.</p>
+                <p className="mt-4 text-center text-[11px] text-navy-500">Secure checkout on our cart page. Files are delivered once payment is confirmed.</p>
               </div>
             </div>
           </aside>

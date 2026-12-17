@@ -7,6 +7,8 @@ import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
 import { fallbackHosting, parseFeatures } from "@/lib/fallback";
+import { hostingFaqs } from "@/lib/content";
+import { Helmet } from "react-helmet-async";
 
 const perks = [
   { icon: Zap, title: "Fast SSD storage", desc: "Your pages load quickly, even at busy times." },
@@ -17,18 +19,26 @@ const perks = [
   { icon: LockKeyhole, title: "cPanel control", desc: "Easy email, files and database management." },
 ];
 
-const faqs = [
-  { q: "Can you move my existing website to Topaz hosting?", a: "Yes. We migrate your files, database and email, then check everything works before switching. Basic migration is free on the Business plan and above." },
-  { q: "Do I need a domain name as well?", a: "Yes. If you do not have one, we can register it for you from KES 1,000 a year. If you already own a domain, we will help you connect it." },
-  { q: "What is the difference between shared hosting and VPS?", a: "Shared hosting is perfect for most websites and small online stores. VPS gives you more power, memory and root access for busy sites or custom applications." },
-  { q: "How do I pay?", a: "Pay by M-Pesa or bank transfer. We accept monthly and annual payments. Annual plans save you money." },
-  { q: "Do you help set up my website?", a: "Yes. We can install WordPress, set up your email and build your site for you. Ask for a quote." },
-];
+const faqLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: hostingFaqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a },
+  })),
+};
 
 function HostingVisual() {
   return (
     <div className="relative mx-auto w-full max-w-md">
       <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
+      <div className="relative mb-4 overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-soft">
+        <img src="/images/skyline.jpg" alt="Nairobi skyline at sunset, home of our hosting support team" className="h-36 w-full object-cover" loading="lazy" width={1400} height={766} />
+        <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-navy-950/85 px-3 py-1.5 text-[10px] font-extrabold text-white backdrop-blur">
+          <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> Proudly hosted & supported from Nairobi
+        </span>
+      </div>
       <div className="relative rounded-[2rem] border border-navy-100 bg-white p-5 shadow-soft sm:p-6">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
@@ -215,6 +225,9 @@ export default function Hosting() {
       </section>
 
       <section className="section bg-white">
+        <Helmet>
+          <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
+        </Helmet>
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
           <div>
             <span className="eyebrow">Hosting FAQs</span>
@@ -227,7 +240,7 @@ export default function Hosting() {
           </div>
 
           <div className="space-y-3">
-            {faqs.map((f, i) => (
+            {hostingFaqs.map((f, i) => (
               <details key={f.q} open={i === 0} className="group rounded-2xl border border-navy-100 bg-white p-5 shadow-card transition open:border-brand-200 sm:p-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-display text-sm font-extrabold text-navy-950 sm:text-base">
                   {f.q}

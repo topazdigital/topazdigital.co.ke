@@ -1,11 +1,27 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import React from "react";
-import { LayoutDashboard, Package, Briefcase, Landmark, Mail, Search, Settings, LogOut, ShieldCheck, ExternalLink } from "lucide-react";
+import { Helmet } from "react-helmet-async";
+import {
+  LayoutDashboard,
+  Package,
+  Briefcase,
+  Landmark,
+  Mail,
+  Search,
+  Settings,
+  LogOut,
+  ShieldCheck,
+  ExternalLink,
+  ShoppingCart,
+  ClipboardList,
+} from "lucide-react";
 import Brand from "./Brand";
 import { setToken } from "@/lib/api";
 
 const items = [
   { to: "/admin", label: "Dashboard", icon: LayoutDashboard },
+  { to: "/admin/orders", label: "Orders", icon: ShoppingCart },
+  { to: "/admin/applications", label: "Applications", icon: ClipboardList },
   { to: "/admin/products", label: "Products", icon: Package },
   { to: "/admin/services", label: "Services", icon: Briefcase },
   { to: "/admin/cyber", label: "Cyber", icon: Landmark },
@@ -24,6 +40,11 @@ export default function AdminLayout({ children }: { children?: React.ReactNode }
 
   return (
     <div className="flex min-h-screen bg-[#f4f7fc]">
+      <Helmet>
+        <meta name="robots" content="noindex, nofollow" />
+        <title>Admin Panel | Topaz Digital</title>
+      </Helmet>
+
       <aside className="relative hidden w-64 shrink-0 flex-col overflow-hidden bg-navy-950 p-5 text-white md:flex">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-brand-600/35 blur-3xl" />

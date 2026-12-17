@@ -6,8 +6,10 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
+import FaqSection from "@/components/FaqSection";
 import { Squiggle } from "@/components/Brand";
 import { fallbackServices } from "@/lib/fallback";
+import { servicesFaqs } from "@/lib/content";
 
 function ServicesVisual() {
   return (
@@ -103,7 +105,7 @@ export default function Services() {
         visual={<ServicesVisual />}
       >
         <Link to="/contact" className="btn-primary">Get a Free Quote <ArrowRight size={17} /></Link>
-        <Link to="/cyber" className="btn-secondary">Explore Cyber Services</Link>
+        <Link to="/quote" className="btn-secondary">Instant Estimate</Link>
       </PageHero>
 
       <section className="section bg-white">
@@ -178,6 +180,8 @@ export default function Services() {
           </div>
         </div>
       </section>
+
+      <FaqSection items={servicesFaqs} eyebrow="Services FAQs" title="Questions? We have answers." />
 
       <CtaBanner
         title="Have a Project in Mind? Let’s Make It Extraordinary?"

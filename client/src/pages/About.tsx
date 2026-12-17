@@ -3,7 +3,10 @@ import { ArrowRight, CheckCircle2, HeartHandshake, Lightbulb, Phone, Quote, Rock
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
+import Reveal from "@/components/Reveal";
+import TeamAvatar from "@/components/TeamAvatar";
 import { Squiggle } from "@/components/Brand";
+import { team } from "@/lib/site";
 
 const stats = [
   { value: "500+", label: "Projects delivered", desc: "Websites, brands and digital tools." },
@@ -161,6 +164,52 @@ export default function About() {
                 <p className="mt-2 text-sm leading-relaxed text-navy-600">{v.desc}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────────────────────── TEAM ───────────────────────── */}
+      <section className="section bg-white">
+        <div className="container-x">
+          <div className="mx-auto max-w-2xl text-center">
+            <span className="eyebrow justify-center">Meet the Team</span>
+            <h2 className="section-title mt-3">
+              The People Behind{" "}
+              <span className="text-topaz-500">Your Growth.</span>
+            </h2>
+            <p className="lead mt-4">
+              A small, focused team of designers, developers, marketers and cyber-service specialists. You work with real people who care about your result.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {team.map((m, i) => (
+              <Reveal key={m.role} delay={i * 80} className="h-full">
+                <div className="card card-hover group flex h-full flex-col overflow-hidden">
+                  <div className="relative aspect-[4/3.4] overflow-hidden bg-brand-50">
+                    <TeamAvatar variant={m.avatar} className="h-full w-full transition-transform duration-500 group-hover:scale-105" />
+                    <span className="absolute left-3 top-3 inline-flex rounded-full bg-white/95 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-brand-700 shadow-sm backdrop-blur">
+                      {m.tag}
+                    </span>
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${m.tone}`}>
+                      <Star size={18} fill="currentColor" />
+                    </span>
+                    <h3 className="mt-4 font-display text-lg font-extrabold text-navy-950">{m.role}</h3>
+                    <p className="mt-2 flex-1 text-sm leading-relaxed text-navy-600">{m.desc}</p>
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+
+          <div className="mt-9 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-6 text-center sm:flex-row sm:text-left">
+            <div>
+              <p className="font-display text-base font-extrabold text-navy-950">Want to join the team or work with us?</p>
+              <p className="mt-0.5 text-sm text-navy-600">We are always happy to hear from talented people and ambitious businesses.</p>
+            </div>
+            <Link to="/contact" className="btn-primary shrink-0">Get in Touch <ArrowRight size={16} /></Link>
           </div>
         </div>
       </section>

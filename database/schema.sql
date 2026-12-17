@@ -115,11 +115,39 @@ CREATE TABLE IF NOT EXISTS seo_pages (
 
 CREATE TABLE IF NOT EXISTS orders (
   id INT AUTO_INCREMENT PRIMARY KEY,
+  ref VARCHAR(40) NULL UNIQUE,
   customer_name VARCHAR(191),
   customer_email VARCHAR(191),
+  customer_phone VARCHAR(50),
   product_id INT,
   amount DECIMAL(10,2),
   status VARCHAR(50) DEFAULT 'pending',
+  items_json LONGTEXT,
+  payment_method VARCHAR(50) DEFAULT 'mpesa',
+  payment_ref VARCHAR(100),
+  notes TEXT,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE SET NULL
+);
+
+CREATE TABLE IF NOT EXISTS applications (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  ref VARCHAR(40) NOT NULL UNIQUE,
+  service_slug VARCHAR(191),
+  service_title VARCHAR(255),
+  customer_name VARCHAR(191),
+  customer_phone VARCHAR(50),
+  status VARCHAR(50) DEFAULT 'received',
+  notes TEXT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS visits (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  path VARCHAR(255) NOT NULL,
+  referrer VARCHAR(255),
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_visits_created (created_at),
+  INDEX idx_visits_path (path)
 );

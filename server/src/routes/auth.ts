@@ -1,7 +1,7 @@
 import { Router } from "express";
 import bcrypt from "bcryptjs";
 import { query, run } from "../db.js";
-import { signToken } from "../middleware/auth.js";
+import { signToken, authMiddleware, AuthRequest } from "../middleware/auth.js";
 
 const router = Router();
 
@@ -32,10 +32,8 @@ router.post("/register", async (req, res) => {
   res.json({ token, admin: { id: r.insertId, email, name } });
 });
 
-router.get("/me", async (req, res) => {
-  const header = req.headers.authorization;
-  if (!header) return res.status(401).json({ error: "Unauthorized" });
-  res.json({ ok: true });
+router.get("/me", authMiddleware, async (req: AuthRequest, res) => {
+  res.json({ ok: true, admin: req.admin });
 });
 
 export default router;

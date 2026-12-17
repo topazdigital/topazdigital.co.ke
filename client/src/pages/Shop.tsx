@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Package, Search, ShoppingBag, Sparkles, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, Package, Search, ShoppingBag, ShoppingCart, Sparkles, X } from "lucide-react";
 import { productsApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
 import { fallbackProducts } from "@/lib/fallback";
+import { useCart } from "@/lib/cart";
+import { usdToKes } from "@/lib/site";
 
 const PAGE_SIZE = 12;
 
@@ -82,6 +84,14 @@ export default function Shop() {
   const [cat, setCat] = useState("");
   const [sub, setSub] = useState("");
   const [page, setPage] = useState(1);
+  const { add, count } = useCart();
+  const [added, setAdded] = useState("");
+
+  const addToCart = (p: any) => {
+    add({ id: p.id, slug: p.slug, title: p.title, price: Number(p.price), image_url: p.image_url });
+    setAdded(p.slug);
+    setTimeout(() => setAdded(""), 1500);
+  };
 
   useEffect(() => {
     productsApi.list({ limit: 100 }).then((d: any) => { if (d?.items?.length) setItems(d.items); }).catch(() => {});
@@ -186,9 +196,16 @@ export default function Shop() {
             <p className="text-sm font-semibold text-navy-600">
               Showing <span className="text-navy-950">{paged.length}</span> of {filtered.length} products
             </p>
-            <p className="flex items-center gap-1.5 text-xs font-semibold text-navy-500">
-              <CheckCircle2 size={15} className="text-topaz-500" /> Secure checkout · Instant download · Lifetime updates
-            </p>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+              {count > 0 && (
+                <Link to="/cart" className="inline-flex items-center gap-1.5 text-xs font-extrabold text-brand-700 hover:text-brand-800">
+                  <ShoppingCart size={15} /> View cart ({count})
+                </Link>
+              )}
+              <p className="flex items-center gap-1.5 text-xs font-semibold text-navy-500">
+                <CheckCircle2 size={15} className="text-topaz-500" /> Secure checkout · Instant download · Lifetime updates
+              </p>
+            </div>
           </div>
 
           {paged.length === 0 ? (
@@ -201,7 +218,8 @@ export default function Shop() {
           ) : (
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {paged.map((p) => (
-                <Link key={p.id || p.slug} to={`/shop/${p.slug}`} className="card card-hover group flex flex-col overflow-hidden">
+                <div key={p.id || p.slug} className="card card-hover group flex flex-col overflow-hidden">
+                  <Link to={`/shop/${p.slug}`} className="flex flex-1 flex-col">
                   <div className="relative aspect-[4/3] overflow-hidden bg-brand-50">
                     {p.image_url ? (
                       <img
@@ -222,7 +240,7 @@ export default function Shop() {
                       </span>
                     )}
                   </div>
-                  <div className="flex flex-1 flex-col p-4">
+                  <div className="flex flex-1 flex-col p-4 pb-2">
                     <h3 className="line-clamp-2 min-h-[2.5rem] text-sm font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{p.title}</h3>
                     <div className="mt-auto flex items-end justify-between gap-2 pt-4">
                       <div>
@@ -230,14 +248,25 @@ export default function Shop() {
                           <span className="font-display text-xl font-extrabold text-topaz-600">${p.price}</span>
                           {p.original_price > p.price && <span className="text-xs font-medium text-navy-400 line-through">${p.original_price}</span>}
                         </div>
-                        <p className="mt-0.5 text-[10px] font-semibold text-navy-500">One-time payment</p>
+                        <p className="mt-0.5 text-[10px] font-semibold text-navy-500">One-time · ≈ KES {usdToKes(Number(p.price)).toLocaleString()}</p>
                       </div>
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white">
                         <ArrowUpRight size={17} />
                       </span>
                     </div>
                   </div>
-                </Link>
+                  </Link>
+                  <div className="px-4 pb-4 pt-1">
+                    <button
+                      type="button"
+                      onClick={() => addToCart(p)}
+                      aria-label={`Add ${p.title} to cart`}
+                      className={`inline-flex w-full items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${added === p.slug ? "bg-emerald-500 text-white" : "bg-brand-600 text-white hover:bg-brand-700"}`}
+                    >
+                      {added === p.slug ? <><Check size={14} /> Added to cart</> : <><ShoppingCart size={14} /> Add to cart</>}
+                    </button>
+                  </div>
+                </div>
               ))}
             </div>
           )}

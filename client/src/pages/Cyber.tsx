@@ -6,8 +6,10 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon from "@/components/ServiceIcon";
+import FaqSection from "@/components/FaqSection";
 import { Squiggle } from "@/components/Brand";
 import { cyberCategoryNames, fallbackCyber } from "@/lib/fallback";
+import { cyberFaqs } from "@/lib/content";
 
 const categoryStyles: Record<string, { tone: string; icon: string }> = {
   KRA: { tone: "bg-brand-50 text-brand-600", icon: "finance" },
@@ -34,6 +36,9 @@ function CyberVisual() {
     <div className="relative mx-auto w-full max-w-md">
       <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-topaz-100 via-white to-brand-100" aria-hidden="true" />
       <div className="relative grid grid-cols-2 gap-3 sm:gap-4">
+        <div className="col-span-2 overflow-hidden rounded-[1.65rem] border-4 border-white bg-brand-100 shadow-card">
+          <img src="/images/hero-woman.jpg" alt="A smiling Kenyan businesswoman using her laptop in Nairobi" className="h-36 w-full object-cover object-[50%_22%]" loading="lazy" width={1024} height={1024} />
+        </div>
         {tiles.map((t, i) => (
           <div key={t.title} className={`rounded-[1.65rem] border border-navy-100 bg-white p-4 shadow-card sm:p-5 ${i % 2 ? "translate-y-4" : ""}`}>
             <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${t.tone}`}><ServiceIcon name={t.icon} size={21} /></span>
@@ -207,9 +212,12 @@ export default function Cyber() {
                 <p className="mt-1 max-w-xl text-sm leading-relaxed text-brand-100">Send us a message on WhatsApp with your question. We will tell you the exact requirements, price and turnaround before you commit.</p>
               </div>
             </div>
-            <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
-              Ask on WhatsApp <ArrowRight size={16} />
-            </a>
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <Link to="/track" className="btn-glass">Track an Application <ArrowRight size={16} /></Link>
+              <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-primary">
+                Ask on WhatsApp <ArrowRight size={16} />
+              </a>
+            </div>
           </div>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
@@ -229,6 +237,8 @@ export default function Cyber() {
           </div>
         </div>
       </section>
+
+      <FaqSection items={cyberFaqs} eyebrow="Cyber Services FAQs" title="Questions? We have answers." />
 
       <CtaBanner
         title="Need Help With a Government Service?"

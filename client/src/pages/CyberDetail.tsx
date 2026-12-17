@@ -1,12 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock3, FileText, MessageCircle, Phone, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Clock3, FileText, MessageCircle, Phone, ShieldCheck } from "lucide-react";
 import { cyberApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon from "@/components/ServiceIcon";
 import { fallbackCyber, getFallbackCyberService } from "@/lib/fallback";
+import { waLink } from "@/lib/site";
 
 const categoryIcon: Record<string, string> = {
   KRA: "finance",
@@ -58,7 +59,20 @@ export default function CyberDetail() {
 
   return (
     <>
-      <SEO title={`${c.title} | Cyber Services Kenya | Topaz Digital`} description={`${c.short_desc} Apply online with Topaz Digital. Price from KES ${c.price}, turnaround ${c.turnaround}.`} />
+      <SEO
+        title={`${c.title} | Cyber Services Kenya | Topaz Digital`}
+        description={`${c.short_desc} Apply online with Topaz Digital. Price from KES ${c.price}, turnaround ${c.turnaround}.`}
+        jsonLd={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: c.title,
+          description: c.short_desc,
+          serviceType: `${c.category} cyber service`,
+          areaServed: { "@type": "Country", name: "Kenya" },
+          provider: { "@type": "Organization", name: "Topaz Digital", url: "https://topazdigital.co.ke" },
+          offers: { "@type": "Offer", priceCurrency: "KES", price: Number(c.price), url: `https://topazdigital.co.ke/cyber/${c.slug}`, availability: "https://schema.org/InStock" },
+        }}
+      />
 
       <PageHero
         eyebrow={`${c.category} Service`}
@@ -67,7 +81,7 @@ export default function CyberDetail() {
         description={c.short_desc}
       >
         <Link to={`/contact?service=${encodeURIComponent(c.slug)}`} className="btn-primary">Request This Service <ArrowRight size={17} /></Link>
-        <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-secondary"><MessageCircle size={16} /> WhatsApp Us</a>
+        <Link to={`/track?service=${encodeURIComponent(c.slug)}`} className="btn-secondary"><ClipboardCheck size={16} /> Get a Tracking Reference</Link>
       </PageHero>
 
       <section className="section bg-white">
@@ -148,7 +162,9 @@ export default function CyberDetail() {
                   <div className="flex items-start justify-between gap-3"><span className="text-navy-500">Support</span><span className="font-bold text-navy-900">Phone & WhatsApp</span></div>
                 </div>
                 <Link to={`/contact?service=${encodeURIComponent(c.slug)}`} className="btn-primary mt-6 w-full">Request Service <ArrowRight size={16} /></Link>
-                <a href="tel:+254723744915" className="btn-secondary mt-3 w-full"><Phone size={15} /> +254 723 744 915</a>
+                <Link to={`/track?service=${encodeURIComponent(c.slug)}`} className="btn-secondary mt-3 w-full"><ClipboardCheck size={15} /> Get a Tracking Reference</Link>
+                <a href={waLink(`Hi Topaz Digital! I need help with ${c.title}.`)} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full"><MessageCircle size={15} /> Chat on WhatsApp</a>
+                <a href="tel:+254723744915" className="btn-ghost mt-3 w-full !justify-center !text-xs"><Phone size={14} /> +254 723 744 915</a>
                 <p className="mt-4 text-center text-[11px] font-medium text-navy-500">Government portal fees, where applicable, are paid separately and shown to you upfront.</p>
               </div>
             </div>

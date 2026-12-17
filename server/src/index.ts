@@ -18,6 +18,10 @@ import contactRoutes from "./routes/contact.js";
 import seoRoutes from "./routes/seo.js";
 import adminRoutes from "./routes/admin.js";
 import settingsRoutes from "./routes/settings.js";
+import ordersRoutes from "./routes/orders.js";
+import applicationsRoutes from "./routes/applications.js";
+import mpesaRoutes from "./routes/mpesa.js";
+import trackRoutes from "./routes/track.js";
 
 dotenv.config();
 
@@ -45,6 +49,16 @@ app.use("/api/contact", contactRoutes);
 app.use("/api/seo", seoRoutes);
 app.use("/api/admin", adminRoutes);
 app.use("/api/settings", settingsRoutes);
+app.use("/api/orders", ordersRoutes);
+app.use("/api/applications", applicationsRoutes);
+app.use("/api/mpesa", mpesaRoutes);
+app.use("/api/track", trackRoutes);
+
+// Keep admin pages out of search engines
+app.use(["/admin", "/admin/login"], (_req, res, next) => {
+  res.setHeader("X-Robots-Tag", "noindex, nofollow");
+  next();
+});
 
 // Serve uploaded files
 app.use("/uploads", express.static("uploads"));
