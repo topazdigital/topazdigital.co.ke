@@ -1,0 +1,17 @@
+{
+  "name": "topaz-digital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Topaz Digital - Kenyan digital agency web app",
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev",
+    "build": "npm --workspace server run build && npm --workspace client run build",
+    "start": "npm --workspace server run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

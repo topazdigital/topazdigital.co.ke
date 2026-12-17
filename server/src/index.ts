@@ -1,0 +1,68 @@
+import express from "express";
+import path from "path";
+import { fileURLToPath } from "url";
+import cors from "cors";
+import helmet from "helmet";
+import rateLimit from "express-rate-limit";
+import dotenv from "dotenv";
+import { pool } from "./db.js";
+
+import authRoutes from "./routes/auth.js";
+import servicesRoutes from "./routes/services.js";
+import cyberRoutes from "./routes/cyber.js";
+import productsRoutes from "./routes/products.js";
+import categoriesRoutes from "./routes/categories.js";
+import hostingRoutes from "./routes/hosting.js";
+import domainsRoutes from "./routes/domains.js";
+import contactRoutes from "./routes/contact.js";
+import seoRoutes from "./routes/seo.js";
+import adminRoutes from "./routes/admin.js";
+import settingsRoutes from "./routes/settings.js";
+
+dotenv.config();
+
+const app = express();
+const PORT = Number(process.env.PORT || 4000);
+
+app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
+app.use(cors({ origin: process.env.CLIENT_ORIGIN || "*", credentials: true }));
+app.use(express.json({ limit: "10mb" }));
+app.use(express.urlencoded({ extended: true }));
+
+const limiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 300 });
+app.use("/api", limiter);
+
+app.get("/api/health", (_req, res) => res.json({ ok: true, service: "topaz-digital" }));
+
+app.use("/api/auth", authRoutes);
+app.use("/api/services", servicesRoutes);
+app.use("/api/cyber", cyberRoutes);
+app.use("/api/products", productsRoutes);
+app.use("/api/categories", categoriesRoutes);
+app.use("/api/hosting", hostingRoutes);
+app.use("/api/domains", domainsRoutes);
+app.use("/api/contact", contactRoutes);
+app.use("/api/seo", seoRoutes);
+app.use("/api/admin", adminRoutes);
+app.use("/api/settings", settingsRoutes);
+
+// Serve uploaded files
+app.use("/uploads", express.static("uploads"));
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const clientDist = path.resolve(__dirname, "..", "..", "client", "dist");
+app.use(express.static(clientDist));
+app.get("*", (req, res, next) => {
+  if (req.path.startsWith("/api") || req.path.startsWith("/uploads")) return next();
+  res.sendFile(path.join(clientDist, "index.html"), (err) => { if (err) next(); });
+});
+
+app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
+  console.error(err);
+  res.status(err.status || 500).json({ error: err.message || "Server error" });
+});
+
+app.listen(PORT, () => {
+  console.log(`Topaz Digital API running on port ${PORT}`);
+});
+
+export default app;

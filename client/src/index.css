@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: "Inter", system-ui, sans-serif; }
+}
+
+@layer components {
+  .container-x { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-white bg-gradient-to-r from-topaz-500 to-topaz-600 shadow-glow hover:from-topaz-400 hover:to-topaz-500 transition-all duration-300; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-navy-900 bg-white border border-navy-100 hover:border-topaz-400 transition-all duration-300; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg font-medium text-navy-800 hover:bg-navy-50 transition; }
+  .card { @apply bg-white rounded-2xl border border-navy-100 shadow-card hover:shadow-glow transition-all duration-300; }
+  .section { @apply py-16 sm:py-20; }
+  .heading { @apply font-display font-bold tracking-tight; }
+  .gradient-text { @apply bg-clip-text text-transparent bg-gradient-to-r from-topaz-500 via-topaz-400 to-cyan-500; }
+  .glass { @apply bg-white/10 backdrop-blur-xl border border-white/20; }
+}
+
+@layer utilities {
+  .bg-grid { background-image: radial-gradient(circle, rgba(245,166,35,0.15) 1px, transparent 1px); background-size: 24px 24px; }
+  .bg-mesh { background: radial-gradient(at 20% 20%, rgba(245,166,35,0.25) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(6,182,212,0.2) 0px, transparent 50%), radial-gradient(at 0% 100%, rgba(11,18,32,0.4) 0px, transparent 50%); }
+}

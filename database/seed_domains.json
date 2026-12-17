@@ -1,0 +1,12 @@
+[
+  {"tld":".co.ke","price":1200,"renewal":1200,"popular":1},
+  {"tld":".com","price":1500,"renewal":1800,"popular":1},
+  {"tld":".org","price":1400,"renewal":1600,"popular":0},
+  {"tld":".net","price":1600,"renewal":1900,"popular":0},
+  {"tld":".africa","price":2500,"renewal":2800,"popular":0},
+  {"tld":".ke","price":1000,"renewal":1000,"popular":1},
+  {"tld":".or.ke","price":1000,"renewal":1000,"popular":0},
+  {"tld":".sc.ke","price":1000,"renewal":1000,"popular":0},
+  {"tld":".info","price":1300,"renewal":1500,"popular":0},
+  {"tld":".biz","price":1400,"renewal":1600,"popular":0}
+]
