@@ -138,14 +138,14 @@ export default function Hosting() {
             <p className="lead mt-4">No hidden fees. No long contracts. Upgrade, downgrade or cancel whenever you need.</p>
           </div>
 
-          <div className="mt-12 grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <div className="mt-8 flex snap-x gap-4 overflow-x-auto px-1 pb-3 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 xl:grid-cols-4">
             {plans.map((h) => {
               const features = parseFeatures(h.features);
               const popular = Boolean(h.popular);
               return (
                 <div
                   key={h.id || h.slug}
-                  className={`relative flex flex-col rounded-[2rem] p-6 transition-all duration-300 hover:-translate-y-1.5 sm:p-7 ${
+                  className={`relative flex w-[84%] shrink-0 snap-start flex-col rounded-[2rem] p-5 transition-all duration-300 hover:-translate-y-1.5 sm:w-auto sm:p-7 ${
                     popular
                       ? "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-blue"
                       : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
@@ -204,12 +204,12 @@ export default function Hosting() {
 
       <section className="pb-4">
         <div className="container-x">
-          <div className="rounded-[2.25rem] border border-navy-100 bg-[#f8faff] p-6 sm:p-9">
+          <div className="rounded-[2rem] border border-navy-100 bg-[#f8faff] p-4 sm:rounded-[2.25rem] sm:p-9">
             <div className="mx-auto max-w-2xl text-center">
               <span className="eyebrow justify-center">Every Plan Includes</span>
               <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">The essentials, taken care of.</h2>
             </div>
-            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-5 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
               {perks.map((p) => (
                 <div key={p.title} className="flex items-start gap-3.5 rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-brand-600"><p.icon size={20} /></span>
@@ -228,7 +228,7 @@ export default function Hosting() {
         <Helmet>
           <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
         </Helmet>
-        <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
+        <div className="container-x grid gap-6 sm:gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
           <div>
             <span className="eyebrow">Hosting FAQs</span>
             <h2 className="section-title mt-3">Questions? We have answers.</h2>
@@ -241,7 +241,7 @@ export default function Hosting() {
 
           <div className="space-y-3">
             {hostingFaqs.map((f, i) => (
-              <details key={f.q} open={i === 0} className="group rounded-2xl border border-navy-100 bg-white p-5 shadow-card transition open:border-brand-200 sm:p-6">
+              <details key={f.q} open={i === 0} className="group rounded-2xl border border-navy-100 bg-white p-4 shadow-card transition open:border-brand-200 sm:p-6">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-display text-sm font-extrabold text-navy-950 sm:text-base">
                   {f.q}
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-open:rotate-45 group-open:bg-topaz-500 group-open:text-white">

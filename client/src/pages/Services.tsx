@@ -74,6 +74,8 @@ function ServicesVisual() {
 export default function Services() {
   const [items, setItems] = useState<any[]>(fallbackServices);
   const [cat, setCat] = useState("All");
+  const initialLimit = () => (typeof window !== "undefined" && window.innerWidth < 640 ? 4 : 9);
+  const [limit, setLimit] = useState(initialLimit);
 
   useEffect(() => {
     servicesApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setItems(d); }).catch(() => {});
@@ -81,6 +83,9 @@ export default function Services() {
 
   const cats = useMemo(() => ["All", ...Array.from(new Set(items.map((i) => i.category).filter(Boolean)))], [items]);
   const filtered = cat === "All" ? items : items.filter((i) => i.category === cat);
+  const shown = filtered.slice(0, limit);
+
+  useEffect(() => { setLimit(initialLimit()); }, [cat]);
 
   return (
     <>
@@ -136,25 +141,25 @@ export default function Services() {
             Showing <span className="text-navy-950">{filtered.length}</span> of {items.length} services
           </p>
 
-          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {filtered.map((s, i) => (
-              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="card card-hover group flex flex-col p-6">
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+            {shown.map((s, i) => (
+              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="card card-hover group flex flex-col p-4 sm:p-6">
                 <div className="flex items-center justify-between gap-3">
-                  <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
+                  <span className={`flex h-10 w-10 items-center justify-center rounded-2xl sm:h-12 sm:w-12 ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
                     <ServiceIcon name={s.icon} size={22} />
                   </span>
                   <span className="rounded-full bg-[#f5f8ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-navy-500">
                     {s.category}
                   </span>
                 </div>
-                <h3 className="mt-5 font-display text-lg font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{s.title}</h3>
-                <p className="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-navy-600">{s.short_desc}</p>
-                <div className="mt-5 flex items-end justify-between gap-3 border-t border-dashed border-navy-100 pt-4">
+                <h3 className="mt-3 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:mt-5 sm:text-lg">{s.title}</h3>
+                <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:line-clamp-3 sm:text-sm">{s.short_desc}</p>
+                <div className="mt-3 flex items-end justify-between gap-3 border-t border-dashed border-navy-100 pt-3 sm:mt-5 sm:pt-4">
                   <div>
                     {s.price_from > 0 ? (
                       <>
                         <p className="text-[10px] font-bold uppercase tracking-wider text-navy-400">From</p>
-                        <p className="font-display text-lg font-extrabold text-navy-950">KES {Number(s.price_from).toLocaleString()}</p>
+                        <p className="font-display text-base font-extrabold text-navy-950 sm:text-lg">KES {Number(s.price_from).toLocaleString()}</p>
                       </>
                     ) : (
                       <p className="text-sm font-extrabold text-navy-950">Custom quote</p>
@@ -168,7 +173,15 @@ export default function Services() {
             ))}
           </div>
 
-          <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-6 text-center sm:flex-row sm:text-left">
+          {filtered.length > limit && (
+            <div className="mt-6 flex justify-center">
+              <button type="button" onClick={() => setLimit((n) => n + 9)} className="btn-blue">
+                Show more services ({shown.length} of {filtered.length})
+              </button>
+            </div>
+          )}
+
+          <div className="mt-8 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-5 text-center sm:flex-row sm:p-6 sm:text-left">
             <div className="flex items-center gap-4">
               <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white text-topaz-500 shadow-card sm:flex"><Star size={22} fill="currentColor" /></span>
               <div>

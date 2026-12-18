@@ -87,7 +87,7 @@ export default function Blog() {
               to={`/blog/${featured.slug}`}
               className="group grid overflow-hidden rounded-[2.25rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-soft lg:grid-cols-[1.05fr_0.95fr]"
             >
-              <div className="relative min-h-[15rem] overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900">
+              <div className="relative min-h-[10rem] overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 sm:min-h-[15rem]">
                 {featured.image ? (
                   <img src={featured.image} alt={featured.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                 ) : (
@@ -97,24 +97,24 @@ export default function Blog() {
                   {featured.category}
                 </span>
               </div>
-              <div className="flex flex-col justify-center p-7 sm:p-10">
+              <div className="flex flex-col justify-center p-5 sm:p-10">
                 <div className="flex flex-wrap items-center gap-3 text-[11px] font-bold text-navy-500">
                   <span>{formatDate(featured.date)}</span>
                   <span className="h-1 w-1 rounded-full bg-navy-300" />
                   <span className="inline-flex items-center gap-1"><Clock3 size={12} /> {featured.readTime}</span>
                 </div>
-                <h2 className="mt-3 font-display text-2xl font-extrabold leading-tight tracking-tight text-navy-950 transition group-hover:text-brand-700 sm:text-3xl">
+                <h2 className="mt-2 font-display text-xl font-extrabold leading-tight tracking-tight text-navy-950 transition group-hover:text-brand-700 sm:mt-3 sm:text-3xl">
                   {featured.title}
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-navy-600 sm:text-base">{featured.excerpt}</p>
-                <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-extrabold text-brand-600">
+                <p className="mt-2 text-xs leading-relaxed text-navy-600 sm:mt-3 sm:text-base">{featured.excerpt}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-extrabold text-brand-600 sm:mt-6">
                   Read the guide <ArrowRight size={16} className="transition group-hover:translate-x-1" />
                 </span>
               </div>
             </Link>
           )}
 
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-6 lg:grid-cols-4">
             {rest.map((p) => (
               <Link key={p.slug} to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
                 <div className={`relative aspect-[16/10] overflow-hidden bg-gradient-to-br ${p.accent}`}>
@@ -127,15 +127,15 @@ export default function Blog() {
                     {p.category}
                   </span>
                 </div>
-                <div className="flex flex-1 flex-col p-5">
+                <div className="flex flex-1 flex-col p-3 sm:p-5">
                   <div className="flex items-center gap-2 text-[10px] font-bold text-navy-500">
                     <span>{formatDate(p.date)}</span>
                     <span className="h-1 w-1 rounded-full bg-navy-300" />
                     <span>{p.readTime}</span>
                   </div>
-                  <h3 className="mt-2 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{p.title}</h3>
-                  <p className="mt-2 line-clamp-3 flex-1 text-xs leading-relaxed text-navy-600">{p.excerpt}</p>
-                  <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-extrabold text-brand-600">
+                  <h3 className="mt-1.5 font-display text-[13px] font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:mt-2 sm:text-base">{p.title}</h3>
+                  <p className="mt-2 hidden flex-1 text-xs leading-relaxed text-navy-600 sm:line-clamp-3 sm:block">{p.excerpt}</p>
+                  <span className="mt-2.5 inline-flex items-center gap-1.5 text-[11px] font-extrabold text-brand-600 sm:mt-4 sm:text-xs">
                     Read guide <ArrowUpRight size={14} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
                 </div>

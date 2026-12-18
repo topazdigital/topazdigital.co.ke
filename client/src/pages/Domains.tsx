@@ -135,13 +135,13 @@ export default function Domains() {
       <section id="domain-search" className="section scroll-mt-24 bg-white">
         <div className="container-x">
           <div className="mx-auto max-w-4xl">
-            <div className="rounded-[2.25rem] border border-navy-100 bg-[#f8faff] p-5 shadow-card sm:p-8">
+            <div className="rounded-[2rem] border border-navy-100 bg-[#f8faff] p-4 shadow-card sm:rounded-[2.25rem] sm:p-8">
               <div className="text-center">
                 <span className="eyebrow justify-center">Check Availability</span>
-                <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">Is your name still free?</h2>
+                <h2 className="mt-2 font-display text-xl font-extrabold tracking-tight text-navy-950 sm:mt-3 sm:text-3xl">Is your name still free?</h2>
               </div>
 
-              <form onSubmit={check} className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <form onSubmit={check} className="mt-4 flex flex-col gap-3 sm:mt-6 sm:flex-row">
                 <div className="relative flex-1">
                   <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-brand-500" size={19} />
                   <input
@@ -150,18 +150,18 @@ export default function Domains() {
                     placeholder="yourbrand"
                     aria-label="Domain name"
                     autoComplete="off"
-                    className="input-base !py-4 !pl-12 !text-base"
+                    className="input-base !py-3 !pl-12 !text-base sm:!py-4"
                   />
                 </div>
                 <select
                   value={tld}
                   onChange={(e) => { setTld(e.target.value); setResult(null); setError(""); }}
                   aria-label="Domain ending"
-                  className="input-base !w-full !py-4 font-extrabold sm:!w-36"
+                  className="input-base !w-full !py-3 font-extrabold sm:!w-36 sm:!py-4"
                 >
                   {tlds.map((t) => <option key={t.id || t.tld} value={t.tld}>{t.tld}</option>)}
                 </select>
-                <button type="submit" disabled={checking} className="btn-blue !py-4 sm:min-w-[8.5rem]">
+                <button type="submit" disabled={checking} className="btn-blue !py-3 sm:!py-4 sm:min-w-[8.5rem]">
                   {checking ? "Checking…" : "Check Domain"}
                 </button>
               </form>
@@ -199,7 +199,7 @@ export default function Domains() {
             </div>
           </div>
 
-          <div className="mx-auto mt-14 max-w-5xl">
+          <div className="mx-auto mt-8 max-w-5xl sm:mt-14">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <span className="eyebrow">Popular Endings</span>
@@ -208,25 +208,25 @@ export default function Domains() {
               <p className="text-xs font-semibold text-navy-500">Yearly price in Kenyan Shillings</p>
             </div>
 
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-4 lg:grid-cols-3">
               {tlds.map((t) => (
                 <button
                   key={t.id || t.tld}
                   onClick={() => { setTld(t.tld); setResult(null); setError(""); document.getElementById("domain-search")?.scrollIntoView({ behavior: "smooth" }); }}
-                  className="group relative flex items-center justify-between gap-3 rounded-2xl border border-navy-100 bg-white p-5 text-left shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft"
+                  className="group relative flex items-center justify-between gap-2 rounded-2xl border border-navy-100 bg-white p-3 text-left shadow-card transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-soft sm:gap-3 sm:p-5"
                 >
-                  <div className="flex items-center gap-3">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white">
+                  <div className="flex min-w-0 items-center gap-2 sm:gap-3">
+                    <span className="hidden h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white sm:flex">
                       <Globe2 size={20} />
                     </span>
-                    <div>
-                      <p className="font-display text-lg font-extrabold text-navy-950">{t.tld}</p>
-                      <p className="text-[11px] font-semibold text-navy-500">Renews at KES {Number(t.renewal || t.price).toLocaleString()}/yr</p>
+                    <div className="min-w-0">
+                      <p className="font-display text-base font-extrabold text-navy-950 sm:text-lg">{t.tld}</p>
+                      <p className="text-[10px] font-semibold text-navy-500 sm:text-[11px]">Renews at KES {Number(t.renewal || t.price).toLocaleString()}/yr</p>
                     </div>
                   </div>
-                  <div className="text-right">
+                  <div className="shrink-0 text-right">
                     <p className="text-[10px] font-bold uppercase tracking-wider text-navy-400">From</p>
-                    <p className="font-display text-base font-extrabold text-topaz-600">KES {Number(t.price).toLocaleString()}</p>
+                    <p className="font-display text-sm font-extrabold text-topaz-600 sm:text-base">KES {Number(t.price).toLocaleString()}</p>
                   </div>
                   {Boolean(t.popular) && (
                     <span className="absolute -top-2.5 right-4 rounded-full bg-topaz-500 px-2.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-white shadow-orange">Popular</span>
@@ -236,14 +236,14 @@ export default function Domains() {
             </div>
           </div>
 
-          <div className="mt-16 grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
+          <div className="mt-10 grid gap-6 sm:mt-16 sm:gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12">
             <div>
               <span className="eyebrow">Included With Every Domain</span>
               <h2 className="section-title mt-3">More than just a name.</h2>
               <p className="lead mt-4">We help you register, connect and manage your domain without the technical headache.</p>
-              <div className="mt-7 grid gap-4 sm:grid-cols-2">
+              <div className="mt-5 grid gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4">
                 {included.map((x) => (
-                  <div key={x.title} className="rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
+                  <div key={x.title} className="rounded-2xl border border-navy-100 bg-white p-4 shadow-card sm:p-5">
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-topaz-50 text-topaz-600"><x.icon size={19} /></span>
                     <h3 className="mt-3 text-sm font-extrabold text-navy-950">{x.title}</h3>
                     <p className="mt-1 text-xs leading-relaxed text-navy-600">{x.desc}</p>
@@ -252,10 +252,10 @@ export default function Domains() {
               </div>
             </div>
 
-            <div className="rounded-[2.25rem] bg-navy-950 p-7 text-white sm:p-9">
+            <div className="rounded-[2rem] bg-navy-950 p-5 text-white sm:rounded-[2.25rem] sm:p-9">
               <span className="eyebrow !text-topaz-400">How It Works</span>
               <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">Your brand online in three steps.</h2>
-              <div className="mt-7 space-y-6">
+              <div className="mt-5 space-y-4 sm:mt-7 sm:space-y-6">
                 {steps.map((s) => (
                   <div key={s.no} className="flex gap-4">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/10 font-display text-sm font-extrabold text-topaz-400">{s.no}</span>
@@ -266,7 +266,7 @@ export default function Domains() {
                   </div>
                 ))}
               </div>
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
                 <Link to="/hosting" className="btn-primary">Pair It With Hosting <ArrowRight size={16} /></Link>
                 <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-glass">WhatsApp Us</a>
               </div>

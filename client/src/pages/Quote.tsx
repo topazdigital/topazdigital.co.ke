@@ -152,10 +152,10 @@ export default function Quote() {
       />
 
       <section className="section bg-white !pt-10">
-        <div className="container-x grid items-start gap-8 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="container-x grid items-start gap-5 sm:gap-8 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="space-y-6">
             {/* Step 1: project type */}
-            <div className="card p-5 sm:p-7">
+            <div className="card p-4 sm:p-7">
               <div className="flex items-center gap-3">
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-600 text-xs font-extrabold text-white">1</span>
                 <h2 className="font-display text-lg font-extrabold text-navy-950">What do you need?</h2>
@@ -190,7 +190,7 @@ export default function Quote() {
             </div>
 
             {/* Step 2: pages + features */}
-            <div className="card p-5 sm:p-7">
+            <div className="card p-4 sm:p-7">
               <div className="flex items-center gap-3">
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-topaz-500 text-xs font-extrabold text-white">2</span>
                 <h2 className="font-display text-lg font-extrabold text-navy-950">Size and features</h2>
@@ -250,7 +250,7 @@ export default function Quote() {
             </div>
 
             {/* Step 3: add-ons */}
-            <div className="card p-5 sm:p-7">
+            <div className="card p-4 sm:p-7">
               <div className="flex items-center gap-3">
                 <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600 text-xs font-extrabold text-white">3</span>
                 <h2 className="font-display text-lg font-extrabold text-navy-950">Add-ons and delivery</h2>
@@ -305,7 +305,7 @@ export default function Quote() {
           {/* Estimate card */}
           <aside className="lg:sticky lg:top-28">
             <div className="overflow-hidden rounded-[2.25rem] border border-navy-100 bg-white shadow-soft">
-              <div className="relative overflow-hidden bg-navy-950 p-6 text-white sm:p-7">
+              <div className="relative overflow-hidden bg-navy-950 p-4 text-white sm:p-7">
                 <div className="pointer-events-none absolute inset-0" aria-hidden="true">
                   <div className="absolute -right-14 -top-16 h-44 w-44 rounded-full bg-brand-600/40 blur-3xl" />
                   <div className="absolute -bottom-16 -left-10 h-40 w-40 rounded-full bg-topaz-500/25 blur-3xl" />
@@ -333,7 +333,7 @@ export default function Quote() {
                 )}
               </div>
 
-              <div className="p-6 sm:p-7">
+              <div className="p-4 sm:p-7">
                 <ul className="space-y-2.5 text-sm">
                   {calc.lines.map((l, i) => (
                     <li key={l.label + i} className="flex items-start justify-between gap-3">

@@ -155,7 +155,7 @@ export default function Shop() {
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Search themes, plugins, apps and scripts…"
                 aria-label="Search products"
-                className="input-base !py-4 !pl-12 !pr-12"
+                className="input-base !py-3 !pl-12 !pr-12 sm:!py-4"
               />
               {q && (
                 <button onClick={() => setQ("")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1 text-navy-400 transition hover:bg-navy-100 hover:text-navy-700">
@@ -216,7 +216,7 @@ export default function Shop() {
               <button onClick={() => { setQ(""); setCat(""); setSub(""); }} className="btn-blue mt-6">Show All Products</button>
             </div>
           ) : (
-            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
               {paged.map((p) => (
                 <div key={p.id || p.slug} className="card card-hover group flex flex-col overflow-hidden">
                   <Link to={`/shop/${p.slug}`} className="flex flex-1 flex-col">
@@ -231,37 +231,37 @@ export default function Shop() {
                     ) : (
                       <div className="flex h-full w-full items-center justify-center text-brand-300"><Package size={40} /></div>
                     )}
-                    <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wide text-brand-700 shadow-sm backdrop-blur">
+                    <span className="absolute left-2 top-2 rounded-full bg-white/95 px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-wide text-brand-700 shadow-sm backdrop-blur sm:left-3 sm:top-3 sm:px-2.5 sm:py-1 sm:text-[10px]">
                       {String(p.category || "product").replace("-", " ")}{p.subcategory ? ` · ${p.subcategory}` : ""}
                     </span>
                     {p.original_price > p.price && (
-                      <span className="absolute right-3 top-3 rounded-full bg-topaz-500 px-2.5 py-1 text-[10px] font-extrabold text-white shadow-orange">
+                      <span className="absolute right-2 top-2 rounded-full bg-topaz-500 px-2 py-0.5 text-[9px] font-extrabold text-white shadow-orange sm:right-3 sm:top-3 sm:px-2.5 sm:py-1 sm:text-[10px]">
                         Save {Math.round((1 - p.price / p.original_price) * 100)}%
                       </span>
                     )}
                   </div>
-                  <div className="flex flex-1 flex-col p-4 pb-2">
-                    <h3 className="line-clamp-2 min-h-[2.5rem] text-sm font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{p.title}</h3>
-                    <div className="mt-auto flex items-end justify-between gap-2 pt-4">
+                  <div className="flex flex-1 flex-col p-3 pb-1.5 sm:p-4 sm:pb-2">
+                    <h3 className="line-clamp-2 min-h-[2.25rem] text-[13px] font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:min-h-[2.5rem] sm:text-sm">{p.title}</h3>
+                    <div className="mt-auto flex items-end justify-between gap-2 pt-2.5 sm:pt-4">
                       <div>
                         <div className="flex items-baseline gap-2">
-                          <span className="font-display text-xl font-extrabold text-topaz-600">${p.price}</span>
+                          <span className="font-display text-base font-extrabold text-topaz-600 sm:text-xl">${p.price}</span>
                           {p.original_price > p.price && <span className="text-xs font-medium text-navy-400 line-through">${p.original_price}</span>}
                         </div>
-                        <p className="mt-0.5 text-[10px] font-semibold text-navy-500">One-time · ≈ KES {usdToKes(Number(p.price)).toLocaleString()}</p>
+                        <p className="mt-0.5 hidden text-[10px] font-semibold text-navy-500 sm:block">One-time · ≈ KES {usdToKes(Number(p.price)).toLocaleString()}</p>
                       </div>
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white">
+                      <span className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white sm:flex">
                         <ArrowUpRight size={17} />
                       </span>
                     </div>
                   </div>
                   </Link>
-                  <div className="px-4 pb-4 pt-1">
+                  <div className="px-3 pb-3 pt-1 sm:px-4 sm:pb-4">
                     <button
                       type="button"
                       onClick={() => addToCart(p)}
                       aria-label={`Add ${p.title} to cart`}
-                      className={`inline-flex w-full items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${added === p.slug ? "bg-emerald-500 text-white" : "bg-brand-600 text-white hover:bg-brand-700"}`}
+                      className={`inline-flex w-full items-center justify-center gap-1.5 rounded-full px-2 py-2 text-[11px] font-extrabold transition sm:px-4 sm:py-2.5 sm:text-xs ${added === p.slug ? "bg-emerald-500 text-white" : "bg-brand-600 text-white hover:bg-brand-700"}`}
                     >
                       {added === p.slug ? <><Check size={14} /> Added to cart</> : <><ShoppingCart size={14} /> Add to cart</>}
                     </button>
@@ -272,7 +272,7 @@ export default function Shop() {
           )}
 
           {totalPages > 1 && (
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-2">
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:mt-10">
               <button
                 onClick={() => setPage((p) => Math.max(1, p - 1))}
                 disabled={safePage === 1}

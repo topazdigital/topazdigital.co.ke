@@ -34,7 +34,7 @@ export function RatingSummary({ average, count }: { average: number; count: numb
 
 function ReviewCard({ review }: { review: Review }) {
   return (
-    <article className="flex h-full flex-col rounded-3xl border border-navy-100 bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-soft">
+    <article className="flex h-full w-[86%] shrink-0 snap-center flex-col rounded-3xl border border-navy-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-soft sm:w-auto sm:p-6">
       <div className="flex items-center justify-between gap-3">
         <Stars rating={review.rating} size={14} />
         {review.user ? (
@@ -185,14 +185,14 @@ export default function ReviewsSection({ compact = false }: { compact?: boolean 
   return (
     <section className={`section relative overflow-hidden ${compact ? "bg-white" : "bg-brand-50/70"}`} id="reviews">
       <div className="container-x relative">
-        <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
+        <div className="flex flex-col items-start justify-between gap-4 sm:gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <span className="eyebrow">{compact ? "Client Reviews" : "Reviews"}</span>
             <h2 className="section-title mt-3">
               Clients Love Working{" "}
               <span className="text-topaz-500">With Us.</span>
             </h2>
-            <p className="lead mt-4">
+            <p className="lead mt-2 sm:mt-4">
               Real words from businesses and individuals we have helped to grow online and get things done.
             </p>
           </div>
@@ -202,7 +202,7 @@ export default function ReviewsSection({ compact = false }: { compact?: boolean 
         </div>
 
         {!compact && (
-          <div className="mt-10 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+          <div className="mt-6 grid gap-5 sm:mt-10 sm:gap-6 lg:grid-cols-[1.05fr_0.95fr]">
             <ReviewForm />
             <div className="rounded-[2rem] bg-navy-950 p-7 text-white sm:p-8">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-topaz-500 text-white shadow-orange"><Star size={22} fill="currentColor" /></span>
@@ -222,14 +222,14 @@ export default function ReviewsSection({ compact = false }: { compact?: boolean 
           </div>
         )}
 
-        <div className={`${compact ? "mt-10" : "mt-8"} grid gap-5 sm:grid-cols-2 lg:grid-cols-3`}>
+        <div className={`${compact ? "mt-6 sm:mt-10" : "mt-6 sm:mt-8"} flex snap-x gap-4 overflow-x-auto px-1 pb-3 sm:grid sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 sm:grid-cols-2 lg:grid-cols-3`}>
           {shown.map((r) => (
             <ReviewCard key={r.id} review={r} />
           ))}
         </div>
 
         {compact && (
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-3 sm:mt-8">
             <Link to="/reviews" className="btn-blue">Read All Reviews <ArrowRight size={16} /></Link>
             <Link to="/reviews#write-review" className="btn-secondary"><PenLine size={16} /> Write a Review</Link>
           </div>

@@ -349,12 +349,12 @@ export default function Home() {
               </Link>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:col-span-8 xl:grid-cols-4">
+            <div className="flex snap-x gap-3 overflow-x-auto px-1 pb-2 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0 lg:col-span-8 xl:grid-cols-4">
               {tiles.map((s, i) => (
                 <Link
                   key={s.slug + i}
                   to={s.slug === "cyber-cafe-services" ? "/cyber" : `/services/${s.slug}`}
-                  className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:bg-white hover:shadow-card sm:p-4"
+                  className="group w-[46%] shrink-0 snap-start rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:bg-white hover:shadow-card sm:w-auto sm:p-4"
                 >
                   <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
                     <ServiceIcon name={s.icon} size={20} />
@@ -365,7 +365,7 @@ export default function Home() {
                   </span>
                 </Link>
               ))}
-              <Link to="/services" className="group flex flex-col justify-between rounded-2xl bg-navy-950 p-4 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-800">
+              <Link to="/services" className="group flex w-[46%] shrink-0 snap-start flex-col justify-between rounded-2xl bg-navy-950 p-4 text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-800 sm:w-auto">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-topaz-400"><Zap size={19} /></span>
                 <div>
                   <p className="mt-3 text-[13px] font-extrabold leading-snug">See all 16 services</p>
@@ -380,7 +380,7 @@ export default function Home() {
       {/* ───────────────────────── ADVANTAGE ───────────────────────── */}
       <section className="section relative overflow-hidden bg-white">
         <div className="container-x grid items-center gap-8 sm:gap-12 lg:grid-cols-2 lg:gap-16">
-          <Reveal className="relative mx-auto w-full max-w-[32rem] lg:max-w-none">
+          <Reveal className="relative mx-auto hidden w-full max-w-[32rem] lg:block lg:max-w-none">
             <div className="absolute -left-6 top-4 h-[88%] w-[86%] rounded-[3rem] rounded-br-[7rem] bg-navy-950" aria-hidden="true" />
             <div className="absolute -bottom-5 -left-3 h-28 w-28 rounded-full bg-topaz-500" aria-hidden="true" />
             <div className="absolute -right-3 -top-5 hidden h-24 w-24 rounded-full border-[12px] border-brand-200 sm:block" aria-hidden="true" />
@@ -390,7 +390,7 @@ export default function Home() {
               <img
                 src="/images/workspace.jpg"
                 alt="A modern workspace with a laptop showing a blue and orange brand design"
-                className="aspect-[4/3] w-full object-cover"
+                className="aspect-[16/10] w-full object-cover sm:aspect-[4/3]"
                 loading="lazy"
                 width={1184}
                 height={880}
@@ -402,7 +402,7 @@ export default function Home() {
               <span className="hidden text-[10px] font-bold leading-tight text-navy-500 sm:block">Built to<br />perform</span>
             </div>
 
-            <div className="absolute -bottom-6 right-4 flex items-center gap-3 rounded-3xl bg-white p-4 pr-5 shadow-soft sm:right-8">
+            <div className="absolute -bottom-6 right-4 hidden items-center gap-3 rounded-3xl bg-white p-4 pr-5 shadow-soft sm:right-8 sm:flex">
               <div className="flex h-14 w-14 flex-col items-center justify-center rounded-2xl bg-topaz-500 text-white">
                 <span className="font-display text-xl font-extrabold leading-none">5+</span>
                 <span className="text-[8px] font-bold uppercase tracking-wide">Years</span>
@@ -427,9 +427,9 @@ export default function Home() {
               We combine creative design, solid engineering and local market know-how. The result is a digital presence that looks great, works hard and brings you real customers.
             </p>
 
-            <div className="mt-7 grid gap-4 sm:grid-cols-2">
+            <div className="mt-5 grid gap-3 sm:mt-7 sm:grid-cols-2 sm:gap-4">
               {advantages.map((a) => (
-                <div key={a.title} className="flex gap-3 rounded-2xl border border-navy-100 bg-[#f9fbff] p-4 transition hover:border-brand-200 hover:bg-white hover:shadow-card">
+                <div key={a.title} className="flex gap-3 rounded-2xl border border-navy-100 bg-[#f9fbff] p-3.5 transition hover:border-brand-200 hover:bg-white hover:shadow-card sm:p-4">
                   <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-topaz-500 text-white">
                     <CheckCircle2 size={15} />
                   </span>
@@ -471,9 +471,9 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-8 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+          <div className="mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pb-3 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
             {works.map((w, i) => (
-              <Reveal key={w.href} delay={(i % 3) * 80} className="h-full">
+              <Reveal key={w.href} delay={(i % 3) * 80} className="h-full w-[84%] shrink-0 snap-center sm:w-auto">
                 <WorkCard w={w} />
               </Reveal>
             ))}
@@ -506,7 +506,7 @@ export default function Home() {
 
           <div className="relative mt-8 sm:mt-14">
             <div className="absolute left-[12%] right-[12%] top-10 hidden border-t-2 border-dashed border-brand-200 lg:block" aria-hidden="true" />
-            <div className="relative grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 lg:gap-6">
+            <div className="relative grid grid-cols-2 gap-x-3 gap-y-5 sm:gap-8 lg:grid-cols-4 lg:gap-6">
               {steps.map((s, i) => (
                 <Reveal key={s.no} delay={i * 90}>
                   <div className="group text-center">
@@ -526,7 +526,7 @@ export default function Home() {
                       )}
                     </div>
                     <h3 className="mt-3 font-display text-base font-extrabold text-navy-950 sm:mt-5 sm:text-lg">{s.title}</h3>
-                    <p className="mx-auto mt-2 max-w-[16rem] text-sm leading-relaxed text-navy-600">{s.desc}</p>
+                    <p className="mx-auto mt-2 max-w-[16rem] text-xs leading-relaxed text-navy-600 sm:text-sm">{s.desc}</p>
                   </div>
                 </Reveal>
               ))}
@@ -629,7 +629,7 @@ export default function Home() {
           </div>
 
           <div className="relative">
-            <div className="relative mb-3 overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-card sm:mb-5 sm:rounded-[2.25rem]">
+            <div className="relative mb-3 hidden overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-card sm:mb-5 sm:block sm:rounded-[2.25rem]">
               <img
                 src="/images/hero-woman.jpg"
                 alt="A smiling Kenyan businesswoman using a laptop in Nairobi, ready to help with cyber services"
@@ -653,12 +653,12 @@ export default function Home() {
                 </div>
                 <span className="hidden rounded-full bg-brand-50 px-3 py-1.5 text-[11px] font-extrabold text-brand-700 sm:inline-flex">{cyber.length || 60}+ services</span>
               </div>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <div className="flex snap-x gap-3 overflow-x-auto px-1 pb-2 sm:grid sm:grid-cols-4 sm:gap-3 sm:overflow-visible sm:px-0 sm:pb-0">
                 {cyberTiles.map((c) => (
                   <Link
                     key={c.title}
                     to={c.category === "All" ? "/cyber" : `/cyber?category=${encodeURIComponent(c.category)}`}
-                    className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-white hover:shadow-card sm:p-4"
+                    className="group w-[46%] shrink-0 snap-start rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-white hover:shadow-card sm:w-auto sm:p-4"
                   >
                     <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${c.tone} transition-transform duration-300 group-hover:scale-110`}>
                       <ServiceIcon name={c.icon} size={19} />
@@ -702,12 +702,12 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-7 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-4 lg:grid-cols-4 lg:gap-5">
+          <div className="mt-6 flex snap-x gap-3 overflow-x-auto px-1 pb-2 sm:mt-10 sm:grid sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-4 lg:gap-5">
             {visibleProducts.map((p) => (
               <Link
                 key={p.id || p.slug}
                 to={`/shop/${p.slug}`}
-                className="group overflow-hidden rounded-[1.65rem] border border-white/10 bg-white/[0.06] transition-all duration-300 hover:-translate-y-1.5 hover:border-topaz-400/60 hover:bg-white/[0.1]"
+                className="group w-[62%] shrink-0 snap-start overflow-hidden rounded-[1.65rem] border border-white/10 bg-white/[0.06] transition-all duration-300 hover:-translate-y-1.5 hover:border-topaz-400/60 hover:bg-white/[0.1] sm:w-auto"
               >
                 <div className="relative aspect-[16/11] overflow-hidden bg-navy-800">
                   <img
@@ -802,14 +802,14 @@ export default function Home() {
             </div>
 
             {/* Hosting plans */}
-            <div className="grid gap-3 sm:grid-cols-3 sm:gap-4">
+            <div className="flex snap-x gap-3 overflow-x-auto px-1 pb-2 sm:grid sm:grid-cols-3 sm:gap-4 sm:overflow-visible sm:px-0 sm:pb-0">
               {plans.map((h) => {
                 const features = parseFeatures(h.features).slice(0, 4);
                 const popular = Boolean(h.popular);
                 return (
                   <div
                     key={h.id || h.slug}
-                    className={`relative flex flex-col rounded-[1.85rem] p-4 transition-all duration-300 hover:-translate-y-1.5 sm:p-6 ${
+                    className={`relative flex w-[82%] shrink-0 snap-start flex-col rounded-[1.85rem] p-4 transition-all duration-300 hover:-translate-y-1.5 sm:w-auto sm:p-6 ${
                       popular
                         ? "bg-navy-950 text-white shadow-soft"
                         : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
@@ -871,9 +871,9 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-7 grid gap-5 sm:mt-10 sm:gap-6 md:grid-cols-3">
+          <div className="mt-6 flex snap-x gap-4 overflow-x-auto px-1 pb-3 sm:mt-10 sm:grid sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 md:grid-cols-3">
             {latestPosts.map((p, i) => (
-              <Reveal key={p.slug} delay={i * 80} className="h-full">
+              <Reveal key={p.slug} delay={i * 80} className="h-full w-[84%] shrink-0 snap-center sm:w-auto">
                 <Link to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
                   <div className={`relative aspect-[16/9] overflow-hidden bg-gradient-to-br ${p.accent}`}>
                     {p.image ? (

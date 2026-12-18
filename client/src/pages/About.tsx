@@ -90,7 +90,7 @@ export default function About() {
       </PageHero>
 
       <section className="section bg-white">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+        <div className="container-x grid items-center gap-7 sm:gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
           <div>
             <span className="eyebrow">Who We Are</span>
             <h2 className="section-title mt-3">
@@ -104,14 +104,14 @@ export default function About() {
               From a single landing page to a full online store, from a KRA return to a complete brand identity, we bring the same care, clarity and commitment to every job.
             </p>
 
-            <div className="mt-7 rounded-2xl border-l-4 border-topaz-500 bg-topaz-50/70 p-5">
+            <div className="mt-5 rounded-2xl border-l-4 border-topaz-500 bg-topaz-50/70 p-4 sm:mt-7 sm:p-5">
               <p className="flex items-start gap-3 text-sm leading-relaxed text-navy-800">
                 <Quote size={18} className="mt-0.5 shrink-0 text-topaz-600" />
                 <span><strong className="font-extrabold">Our mission:</strong> to empower Kenyan businesses with world-class digital tools and services at fair prices, backed by local support you can trust.</span>
               </p>
             </div>
 
-            <ul className="mt-7 grid gap-3 sm:grid-cols-2">
+            <ul className="mt-5 grid gap-2.5 sm:mt-7 sm:grid-cols-2 sm:gap-3">
               {[
                 "Transparent pricing, no hidden fees",
                 "Local team, local support",
@@ -125,7 +125,7 @@ export default function About() {
             </ul>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5">
             {[
               { icon: Target, title: "Our Vision", desc: "To be East Africa’s most trusted digital partner for growing businesses.", tone: "bg-brand-50 text-brand-600" },
               { icon: Rocket, title: "What We Do", desc: "Design, build, market, host and support — everything your business needs online.", tone: "bg-topaz-50 text-topaz-600" },
@@ -133,10 +133,10 @@ export default function About() {
               { icon: ShieldCheck, title: "Our Promise", desc: "Honest advice, fair prices and digital work we are proud to put our name on.", tone: "bg-violet-50 text-violet-600" },
             ].map((c) => (
               <div key={c.title} className={`${c.title === "What We Do" ? "sm:translate-y-6" : ""}`}>
-                <div className="card card-hover h-full p-6">
-                  <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${c.tone}`}><c.icon size={22} /></span>
-                  <h3 className="mt-4 font-display text-lg font-extrabold text-navy-950">{c.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-navy-600">{c.desc}</p>
+                <div className="card card-hover h-full p-4 sm:p-6">
+                  <span className={`flex h-10 w-10 items-center justify-center rounded-2xl sm:h-12 sm:w-12 ${c.tone}`}><c.icon size={21} /></span>
+                  <h3 className="mt-3 font-display text-base font-extrabold text-navy-950 sm:mt-4 sm:text-lg">{c.title}</h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{c.desc}</p>
                 </div>
               </div>
             ))}
@@ -155,13 +155,13 @@ export default function About() {
             <h2 className="section-title mt-3">Values we work by, every day.</h2>
             <p className="lead mt-4">They are simple, and we take them seriously.</p>
           </div>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-7 grid gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {values.map((v, i) => (
-              <div key={v.title} className="card card-hover relative overflow-hidden p-6">
+              <div key={v.title} className="card card-hover relative overflow-hidden p-4 sm:p-6">
                 <span className={`absolute inset-x-0 top-0 h-1 ${["bg-brand-600", "bg-topaz-500", "bg-emerald-500", "bg-violet-600"][i]}`} aria-hidden="true" />
-                <span className={`flex h-12 w-12 items-center justify-center rounded-2xl ${v.tone}`}><v.icon size={22} /></span>
-                <h3 className="mt-4 font-display text-lg font-extrabold text-navy-950">{v.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy-600">{v.desc}</p>
+                <span className={`flex h-10 w-10 items-center justify-center rounded-2xl sm:h-12 sm:w-12 ${v.tone}`}><v.icon size={21} /></span>
+                <h3 className="mt-3 font-display text-base font-extrabold text-navy-950 sm:mt-4 sm:text-lg">{v.title}</h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{v.desc}</p>
               </div>
             ))}
           </div>
@@ -182,29 +182,29 @@ export default function About() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-7 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-4">
             {team.map((m, i) => (
               <Reveal key={m.role} delay={i * 80} className="h-full">
                 <div className="card card-hover group flex h-full flex-col overflow-hidden">
                   <div className="relative aspect-[4/3.4] overflow-hidden bg-brand-50">
                     <TeamAvatar variant={m.avatar} className="h-full w-full transition-transform duration-500 group-hover:scale-105" />
-                    <span className="absolute left-3 top-3 inline-flex rounded-full bg-white/95 px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider text-brand-700 shadow-sm backdrop-blur">
+                    <span className="absolute left-2 top-2 inline-flex rounded-full bg-white/95 px-2 py-0.5 text-[9px] font-extrabold uppercase tracking-wider text-brand-700 shadow-sm backdrop-blur sm:left-3 sm:top-3 sm:px-3 sm:py-1 sm:text-[10px]">
                       {m.tag}
                     </span>
                   </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${m.tone}`}>
-                      <Star size={18} fill="currentColor" />
+                  <div className="flex flex-1 flex-col p-3 sm:p-5">
+                    <span className={`inline-flex h-8 w-8 items-center justify-center rounded-xl sm:h-10 sm:w-10 ${m.tone}`}>
+                      <Star size={15} fill="currentColor" />
                     </span>
-                    <h3 className="mt-4 font-display text-lg font-extrabold text-navy-950">{m.role}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-navy-600">{m.desc}</p>
+                    <h3 className="mt-2 font-display text-sm font-extrabold text-navy-950 sm:mt-4 sm:text-lg">{m.role}</h3>
+                    <p className="mt-1.5 line-clamp-3 flex-1 text-[11px] leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{m.desc}</p>
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
 
-          <div className="mt-9 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-6 text-center sm:flex-row sm:text-left">
+          <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-[2rem] border border-brand-100 bg-brand-50/70 p-4 text-center sm:mt-9 sm:flex-row sm:p-6 sm:text-left">
             <div>
               <p className="font-display text-base font-extrabold text-navy-950">Want to join the team or work with us?</p>
               <p className="mt-0.5 text-sm text-navy-600">We are always happy to hear from talented people and ambitious businesses.</p>
@@ -216,13 +216,13 @@ export default function About() {
 
       <section className="pb-4">
         <div className="container-x">
-          <div className="relative overflow-hidden rounded-[2.25rem] bg-navy-950 px-6 py-10 text-white sm:px-10 lg:px-12">
+          <div className="relative overflow-hidden rounded-[2rem] bg-navy-950 px-5 py-7 text-white sm:rounded-[2.25rem] sm:px-10 sm:py-10 lg:px-12">
             <div className="pointer-events-none absolute inset-0" aria-hidden="true">
               <div className="absolute -right-20 -top-24 h-72 w-72 rounded-full bg-brand-600/40 blur-3xl" />
               <div className="absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-topaz-500/20 blur-3xl" />
               <div className="bg-dots absolute left-8 top-8 h-24 w-24 opacity-20" />
             </div>
-            <div className="relative grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+            <div className="relative grid gap-5 sm:gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
               <div>
                 <span className="eyebrow !text-topaz-400">By the Numbers</span>
                 <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">Results that keep clients coming back.</h2>
@@ -233,8 +233,8 @@ export default function About() {
               </div>
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
                 {stats.map((s) => (
-                  <div key={s.label} className="rounded-2xl border border-white/10 bg-white/[0.06] p-4 backdrop-blur sm:p-5">
-                    <p className="font-display text-3xl font-extrabold text-topaz-400">{s.value}</p>
+                  <div key={s.label} className="rounded-2xl border border-white/10 bg-white/[0.06] p-3 backdrop-blur sm:p-5">
+                    <p className="font-display text-2xl font-extrabold text-topaz-400 sm:text-3xl">{s.value}</p>
                     <p className="mt-1 text-xs font-extrabold text-white">{s.label}</p>
                     <p className="mt-1 text-[10px] leading-relaxed text-navy-300">{s.desc}</p>
                   </div>

@@ -127,7 +127,7 @@ export default function Work() {
       {/* Stats strip */}
       <section className="relative -mt-6 pb-2">
         <div className="container-x">
-          <div className="grid grid-cols-2 gap-4 rounded-[2rem] border border-navy-100 bg-white p-6 shadow-soft sm:grid-cols-4 sm:p-8">
+          <div className="grid grid-cols-2 gap-3 rounded-[2rem] border border-navy-100 bg-white p-4 shadow-soft sm:grid-cols-4 sm:gap-4 sm:p-8">
             {[
               { value: "500+", label: "Projects delivered", icon: Briefcase, tone: "bg-brand-50 text-brand-600" },
               { value: "150+", label: "Happy clients", icon: Star, tone: "bg-topaz-50 text-topaz-600" },
@@ -135,11 +135,11 @@ export default function Work() {
               { value: "5+", label: "Years of experience", icon: TrendingUp, tone: "bg-emerald-50 text-emerald-600" },
             ].map((s) => (
               <div key={s.label} className="flex items-center gap-3">
-                <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl ${s.tone}`}>
+                <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl sm:h-12 sm:w-12 ${s.tone}`}>
                   <s.icon size={21} />
                 </span>
                 <div>
-                  <p className="font-display text-2xl font-extrabold leading-none text-navy-950">{s.value}</p>
+                  <p className="font-display text-xl font-extrabold leading-none text-navy-950 sm:text-2xl">{s.value}</p>
                   <p className="mt-1 text-xs font-semibold text-navy-500">{s.label}</p>
                 </div>
               </div>
@@ -161,10 +161,10 @@ export default function Work() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 lg:grid-cols-[0.82fr_1.18fr] lg:gap-8">
+          <div className="mt-7 grid gap-4 sm:mt-12 sm:gap-6 lg:grid-cols-[0.82fr_1.18fr] lg:gap-8">
             {/* Profile card */}
             <Reveal className="h-full">
-              <aside className="relative flex h-full flex-col overflow-hidden rounded-[2.25rem] bg-navy-950 p-7 text-white shadow-soft sm:p-8">
+              <aside className="relative flex h-full flex-col overflow-hidden rounded-[2rem] bg-navy-950 p-5 text-white shadow-soft sm:rounded-[2.25rem] sm:p-8">
                 <div className="pointer-events-none absolute inset-0" aria-hidden="true">
                   <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-600/40 blur-3xl" />
                   <div className="absolute -bottom-16 -left-10 h-48 w-48 rounded-full bg-topaz-500/25 blur-3xl" />
@@ -172,14 +172,14 @@ export default function Work() {
                 </div>
                 <div className="relative">
                   <Brand light />
-                  <span className="mt-5 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-topaz-300">
+                  <span className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-topaz-300 sm:mt-5">
                     <Sparkles size={12} /> Full-service digital agency
                   </span>
-                  <p className="mt-5 text-sm leading-relaxed text-navy-200">
+                  <p className="mt-3 text-sm leading-relaxed text-navy-200 sm:mt-5">
                     A Kenyan team of designers, developers and marketers. We help businesses look sharp online, reach more customers and get everyday digital tasks done.
                   </p>
 
-                  <dl className="mt-6 space-y-3 border-t border-white/10 pt-5">
+                  <dl className="mt-4 space-y-2 border-t border-white/10 pt-4 sm:mt-6 sm:space-y-3 sm:pt-5">
                     {facts.map((f) => (
                       <div key={f.label} className="flex items-start justify-between gap-4 text-sm">
                         <dt className="font-semibold text-navy-300">{f.label}</dt>
@@ -188,7 +188,7 @@ export default function Work() {
                     ))}
                   </dl>
 
-                  <div className="mt-6 flex flex-wrap gap-2.5 border-t border-white/10 pt-5">
+                  <div className="mt-4 flex flex-wrap gap-2.5 border-t border-white/10 pt-4 sm:mt-6 sm:pt-5">
                     <a href={`tel:${SITE.phone}`} className="btn-primary !px-4 !py-2.5 !text-xs">
                       <Phone size={14} /> Call us
                     </a>
@@ -206,9 +206,9 @@ export default function Work() {
             </Reveal>
 
             {/* Summary, skills, experience */}
-            <div className="grid gap-6">
+            <div className="grid gap-4 sm:gap-6">
               <Reveal>
-                <div className="card p-6 sm:p-8">
+                <div className="card p-4 sm:p-8">
                   <span className="eyebrow">Professional Summary</span>
                   <h3 className="mt-3 font-display text-xl font-extrabold text-navy-950 sm:text-2xl">
                     We design, build and grow digital products that work for Kenyan businesses.
@@ -216,7 +216,7 @@ export default function Work() {
                   <p className="mt-3 text-sm leading-relaxed text-navy-600">
                     From a simple landing page to a full eCommerce store, a brand identity or a government service, we bring the same care and clarity to every job. We handle the design, the code, the hosting and the support, so you have one team to call.
                   </p>
-                  <ul className="mt-5 grid gap-2.5 sm:grid-cols-2">
+                  <ul className="mt-4 grid gap-2 sm:mt-5 sm:grid-cols-2 sm:gap-2.5">
                     {strengths.map((t) => (
                       <li key={t} className="flex items-start gap-2.5 text-sm font-semibold text-navy-700">
                         <CheckCircle2 size={17} className="mt-0.5 shrink-0 text-topaz-500" /> {t}
@@ -227,14 +227,14 @@ export default function Work() {
               </Reveal>
 
               <Reveal delay={80}>
-                <div className="card p-6 sm:p-8">
+                <div className="card p-4 sm:p-8">
                   <div className="flex items-center justify-between gap-3">
                     <span className="eyebrow">Core Skills</span>
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-50 px-3 py-1.5 text-[11px] font-extrabold text-brand-700">
                       <ShieldCheck size={13} /> Verified experience
                     </span>
                   </div>
-                  <div className="mt-5 space-y-4">
+                  <div className="mt-4 space-y-3 sm:mt-5 sm:space-y-4">
                     {skills.map((s) => (
                       <div key={s.name}>
                         <div className="flex items-center justify-between gap-3 text-sm">
@@ -254,11 +254,11 @@ export default function Work() {
               </Reveal>
 
               <Reveal delay={140}>
-                <div className="card p-6 sm:p-8">
+                <div className="card p-4 sm:p-8">
                   <span className="eyebrow">Experience Highlights</span>
-                  <div className="mt-5 space-y-5">
+                  <div className="mt-4 space-y-4 sm:mt-5 sm:space-y-5">
                     {works.slice(0, 4).map((w, i) => (
-                      <div key={w.domain} className="relative flex gap-4 border-b border-dashed border-navy-100 pb-5 last:border-0 last:pb-0">
+                      <div key={w.domain} className="relative flex gap-3 border-b border-dashed border-navy-100 pb-4 last:border-0 last:pb-0 sm:gap-4 sm:pb-5">
                         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-brand-50 text-brand-600">
                           <Layers size={19} />
                         </span>
@@ -305,9 +305,9 @@ export default function Work() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pb-3 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
             {works.map((w, i) => (
-              <Reveal key={w.href} delay={(i % 3) * 70} className="h-full">
+              <Reveal key={w.href} delay={(i % 3) * 70} className="h-full w-[86%] shrink-0 snap-center sm:w-auto">
                 <article className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-500 hover:-translate-y-2 hover:border-brand-200 hover:shadow-soft">
                   {/* browser bar */}
                   <div className="flex items-center gap-1.5 border-b border-navy-100 bg-[#f8faff] px-4 py-2.5">
@@ -387,7 +387,7 @@ export default function Work() {
             ))}
           </div>
 
-          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:mt-10 sm:flex-row">
             <Link to="/contact" className="btn-blue">
               Start a Project Like These <ArrowRight size={17} />
             </Link>

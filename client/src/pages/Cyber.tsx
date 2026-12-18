@@ -65,6 +65,8 @@ export default function Cyber() {
   const [items, setItems] = useState<any[]>(fallbackCyber);
   const [q, setQ] = useState("");
   const [cat, setCat] = useState(initialCat && cyberCategoryNames.includes(initialCat) ? initialCat : "All");
+  const initialLimit = () => (typeof window !== "undefined" && window.innerWidth < 640 ? 4 : 6);
+  const [limit, setLimit] = useState(initialLimit);
 
   useEffect(() => {
     const c = searchParams.get("category");
@@ -89,6 +91,10 @@ export default function Cyber() {
       return inCat && inQuery;
     });
   }, [items, q, cat]);
+
+  const shown = useMemo(() => filtered.slice(0, limit), [filtered, limit]);
+
+  useEffect(() => { setLimit(initialLimit()); }, [q, cat]);
 
   const chooseCat = (c: string) => {
     setCat(c);
@@ -134,7 +140,7 @@ export default function Cyber() {
                 onChange={(e) => setQ(e.target.value)}
                 placeholder="Search services: KRA, passport, TSC, driving licence…"
                 aria-label="Search cyber services"
-                className="input-base !py-4 !pl-12 !pr-12"
+                className="input-base !py-3 !pl-12 !pr-12 sm:!py-4"
               />
               {q && (
                 <button onClick={() => setQ("")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1 text-navy-400 transition hover:bg-navy-100 hover:text-navy-700">
@@ -174,11 +180,11 @@ export default function Cyber() {
               <button onClick={() => { setQ(""); chooseCat("All"); }} className="btn-blue mt-6">Show All Services</button>
             </div>
           ) : (
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {filtered.map((c) => {
+            <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+              {shown.map((c) => {
                 const style = categoryStyles[c.category] || categoryStyles.Other;
                 return (
-                  <Link key={c.id || c.slug} to={`/cyber/${c.slug}`} className="card card-hover group flex flex-col p-5">
+                  <Link key={c.id || c.slug} to={`/cyber/${c.slug}`} className="card card-hover group flex flex-col p-4 sm:p-5">
                     <div className="flex items-start justify-between gap-3">
                       <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${style.tone} transition-transform duration-300 group-hover:scale-110`}>
                         <ServiceIcon name={style.icon} size={21} />
@@ -187,10 +193,10 @@ export default function Cyber() {
                         KES {Number(c.price).toLocaleString()}
                       </span>
                     </div>
-                    <p className="mt-4 text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600">{c.category}</p>
-                    <h3 className="mt-1 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700">{c.title}</h3>
-                    <p className="mt-2 line-clamp-2 flex-1 text-sm leading-relaxed text-navy-600">{c.short_desc}</p>
-                    <div className="mt-4 flex items-center justify-between gap-3 border-t border-dashed border-navy-100 pt-3.5">
+                    <p className="mt-3 text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600 sm:mt-4">{c.category}</p>
+                    <h3 className="mt-1 font-display text-[15px] font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:text-base">{c.title}</h3>
+                    <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{c.short_desc}</p>
+                    <div className="mt-3 flex items-center justify-between gap-3 border-t border-dashed border-navy-100 pt-2.5 sm:mt-4 sm:pt-3.5">
                       <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy-500">
                         <Clock3 size={13} className="text-brand-500" /> {c.turnaround || "Fast"}
                       </span>
@@ -204,7 +210,15 @@ export default function Cyber() {
             </div>
           )}
 
-          <div className="mt-12 flex flex-col items-center justify-between gap-5 rounded-[2rem] bg-gradient-to-r from-brand-700 to-brand-600 p-6 text-white sm:flex-row sm:p-8">
+          {filtered.length > limit && (
+            <div className="mt-6 flex justify-center">
+              <button type="button" onClick={() => setLimit((n) => n + 12)} className="btn-blue">
+                Show more services ({shown.length} of {filtered.length})
+              </button>
+            </div>
+          )}
+
+          <div className="mt-8 flex flex-col items-center justify-between gap-5 rounded-[2rem] bg-gradient-to-r from-brand-700 to-brand-600 p-5 text-white sm:flex-row sm:p-8">
             <div className="flex items-start gap-4">
               <span className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/15 sm:flex"><MessageCircle size={22} /></span>
               <div>
@@ -226,7 +240,7 @@ export default function Cyber() {
               { title: "Fast turnaround", desc: "Many services are completed the same day." },
               { title: "Private & secure", desc: "Your personal documents are handled with care." },
             ].map((x) => (
-              <div key={x.title} className="flex items-start gap-3 rounded-2xl border border-navy-100 bg-white p-5 shadow-card">
+              <div key={x.title} className="flex items-start gap-3 rounded-2xl border border-navy-100 bg-white p-4 shadow-card sm:p-5">
                 <CheckCircle2 size={19} className="mt-0.5 shrink-0 text-topaz-500" />
                 <div>
                   <h3 className="text-sm font-extrabold text-navy-950">{x.title}</h3>
