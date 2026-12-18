@@ -4,6 +4,7 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
+import { BlogArt } from "@/components/Graphics";
 import { useState, useEffect } from "react";
 import { blogPosts } from "@/lib/content";
 import { blogApi } from "@/lib/api";
@@ -78,6 +79,7 @@ export default function Blog() {
           </>
         }
         description="Clear answers to common questions about government services, websites, domains and growing online. Written in plain English, no jargon."
+        visual={<BlogArt />}
       />
 
       <section className="section bg-white">

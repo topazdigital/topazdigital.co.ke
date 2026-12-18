@@ -44,7 +44,7 @@ import Brand, { Squiggle } from "@/components/Brand";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
 import CtaBanner from "@/components/CtaBanner";
 import Reveal from "@/components/Reveal";
-import { BrowserChartArt, GridPattern, Sparkle } from "@/components/Graphics";
+import { BrowserChartArt, DoodleArrow, GridPattern, Sparkle } from "@/components/Graphics";
 import CountUp from "@/components/CountUp";
 import ReviewsSection from "@/components/ReviewsSection";
 import { works, type Work } from "@/lib/site";
@@ -506,6 +506,8 @@ export default function Home() {
 
           <div className="relative mt-8 sm:mt-14">
             <div className="absolute left-[12%] right-[12%] top-10 hidden border-t-2 border-dashed border-brand-200 lg:block" aria-hidden="true" />
+            <DoodleArrow className="absolute -top-8 left-1/2 hidden h-12 w-16 -translate-x-1/2 -scale-x-100 text-topaz-400 lg:block" />
+            <Sparkle className="absolute -top-2 right-[22%] hidden h-5 w-5 text-brand-400/70 lg:block" />
             <div className="relative grid grid-cols-2 gap-x-3 gap-y-5 sm:gap-8 lg:grid-cols-4 lg:gap-6">
               {steps.map((s, i) => (
                 <Reveal key={s.no} delay={i * 90}>
@@ -689,6 +691,7 @@ export default function Home() {
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
               <span className="eyebrow !text-topaz-400">Topaz Shop</span>
+              <Sparkle className="absolute right-10 top-0 hidden h-6 w-6 text-topaz-400/60 lg:block" />
               <h2 className="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-[2.65rem]">
                 Premium Themes, Plugins &{" "}
                 <span className="text-topaz-400">Ready-Made Scripts.</span>
@@ -755,7 +758,8 @@ export default function Home() {
             <p className="lead mt-4">Secure hosting and a memorable domain — the foundations of every great website.</p>
           </div>
 
-          <div className="mt-8 grid items-stretch gap-5 sm:mt-12 sm:gap-6 lg:grid-cols-[0.82fr_1.18fr]">
+          <div className="relative mt-8 grid items-stretch gap-5 sm:mt-12 sm:gap-6 lg:grid-cols-[0.82fr_1.18fr]">
+            <Sparkle className="absolute -top-6 left-[38%] hidden h-5 w-5 text-topaz-400/60 sm:block" />
             {/* Domain card with real Nairobi skyline */}
             <div className="relative flex flex-col overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 p-5 text-white shadow-blue sm:rounded-[2.25rem] sm:p-9">
               <img

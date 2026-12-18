@@ -3,6 +3,7 @@ import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import ReviewsSection from "@/components/ReviewsSection";
 import { Squiggle } from "@/components/Brand";
+import { ReviewsArt } from "@/components/Graphics";
 import { Helmet } from "react-helmet-async";
 
 export default function Reviews() {
@@ -38,6 +39,7 @@ export default function Reviews() {
           </>
         }
         description="We measure success by what our clients say and by the results they get. Read their words below, then tell us about your own experience."
+        visual={<ReviewsArt />}
       />
 
       <ReviewsSection />

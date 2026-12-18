@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock3, MessageCircl
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
+import { BlogArt } from "@/components/Graphics";
 import { blogPosts, getBlogPost } from "@/lib/content";
 import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
@@ -89,6 +90,7 @@ export default function BlogPost() {
         title={post.title}
         description={post.excerpt}
         align="center"
+        visual={<BlogArt />}
       >
         <span className="inline-flex items-center gap-2 text-xs font-bold text-navy-500"><Clock3 size={14} /> {post.readTime}</span>
         <span className="h-1 w-1 rounded-full bg-navy-300" />

@@ -1,6 +1,7 @@
 import { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Phone } from "lucide-react";
+import { GridPattern, Sparkle } from "./Graphics";
 
 type Props = {
   title?: string;
@@ -53,6 +54,9 @@ export default function CtaBanner({
           <div className="absolute -right-16 -top-24 h-72 w-72 rounded-full bg-topaz-500/40 blur-3xl" aria-hidden="true" />
           <div className="absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-brand-500/40 blur-3xl" aria-hidden="true" />
           <div className="bg-dots absolute right-8 top-8 h-24 w-24 rounded-2xl opacity-30" aria-hidden="true" />
+          <GridPattern className="absolute -bottom-6 right-6 hidden h-40 w-40 text-white/15 sm:block" />
+          <Sparkle className="absolute right-1/3 top-6 h-5 w-5 text-topaz-300/70" />
+          <Sparkle className="absolute bottom-8 left-1/2 hidden h-3.5 w-3.5 text-white/50 sm:block" />
 
           <div className="relative grid items-center gap-5 sm:gap-8 lg:grid-cols-[1.25fr_0.75fr]">
             <div>

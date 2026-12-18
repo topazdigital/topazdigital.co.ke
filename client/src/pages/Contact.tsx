@@ -6,6 +6,7 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import { fallbackCyber, fallbackHosting, fallbackServices, getFallbackCyberService, getFallbackProduct, getFallbackService } from "@/lib/fallback";
 import { Squiggle } from "@/components/Brand";
+import { ContactArt } from "@/components/Graphics";
 
 const emptyForm = { name: "", email: "", phone: "", subject: "", message: "" };
 
@@ -85,6 +86,7 @@ export default function Contact() {
           </>
         }
         description="Have a project in mind or need help with a service? Tell us what you need. We usually reply within one business day — often much faster."
+        visual={<ContactArt />}
       >
         <a href="tel:+254723744915" className="btn-primary"><Phone size={17} /> Call +254 723 744 915</a>
         <a href="https://wa.me/254723744915" target="_blank" rel="noopener noreferrer" className="btn-secondary"><MessageCircle size={17} /> WhatsApp Us</a>
