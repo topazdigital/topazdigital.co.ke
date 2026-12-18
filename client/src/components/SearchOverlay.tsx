@@ -8,7 +8,7 @@ type Hit = { title: string; sub: string; to: string; group: string; icon: any };
 
 const pages: Hit[] = [
   { title: "Instant Estimate", sub: "Estimate your project cost in seconds", to: "/quote", group: "Pages", icon: Compass },
-  { title: "Our Work", sub: "Websites we have built for real clients", to: "/#our-work", group: "Pages", icon: Briefcase },
+  { title: "Our Work", sub: "Proof of work: live websites we built", to: "/work", group: "Pages", icon: Briefcase },
   { title: "Reviews", sub: "What clients say about Topaz Digital", to: "/reviews", group: "Pages", icon: Compass },
   { title: "Hosting", sub: "Fast, secure hosting plans in Kenya", to: "/hosting", group: "Pages", icon: Compass },
   { title: "Domains", sub: "Find and register your domain name", to: "/domains", group: "Pages", icon: Compass },

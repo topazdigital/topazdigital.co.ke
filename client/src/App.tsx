@@ -11,6 +11,7 @@ import ProductDetail from "./pages/ProductDetail";
 import Hosting from "./pages/Hosting";
 import Domains from "./pages/Domains";
 import About from "./pages/About";
+import Work from "./pages/Work";
 import Contact from "./pages/Contact";
 import Quote from "./pages/Quote";
 import Reviews from "./pages/Reviews";
@@ -47,6 +48,7 @@ export default function App() {
         <Route path="/shop/:slug" element={<ProductDetail />} />
         <Route path="/hosting" element={<Hosting />} />
         <Route path="/domains" element={<Domains />} />
+        <Route path="/work" element={<Work />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/quote" element={<Quote />} />

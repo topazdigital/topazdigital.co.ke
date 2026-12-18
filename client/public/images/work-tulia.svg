@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 740" width="1184" height="740" role="img" aria-label="Tulia Real Estate website preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffe4c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1184" height="740" fill="url(#bg)"/>
+  <circle cx="1020" cy="140" r="190" fill="#fb923c" opacity="0.18"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="72" y="72" font-size="26" font-weight="700" fill="#7c2d12">Tulia</text>
+    <text x="132" y="72" font-size="13" font-family="Arial" font-weight="600" fill="#b45309" letter-spacing="2">REAL ESTATE</text>
+    <g font-family="Arial" font-size="14" font-weight="600" fill="#7c2d12">
+      <text x="640" y="70">Listings</text>
+      <text x="726" y="70">Land</text>
+      <text x="784" y="70">Rentals</text>
+      <text x="852" y="70">Contact</text>
+    </g>
+    <rect x="966" y="46" width="150" height="40" rx="20" fill="#7c2d12"/>
+    <text x="1041" y="71" font-size="14" font-family="Arial" font-weight="700" fill="#fff7ed" text-anchor="middle">Book a viewing</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="72" y="238" font-size="66" font-weight="700" fill="#431407">A calm place</text>
+    <text x="72" y="310" font-size="66" font-weight="700" fill="#c2410c">to call home.</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="360" font-size="19" fill="#7c2d12">Homes, land and rentals with clear listings</text>
+    <text x="72" y="388" font-size="19" fill="#7c2d12">and honest advice from a team you can trust.</text>
+    <rect x="72" y="426" width="182" height="54" rx="27" fill="#c2410c"/>
+    <text x="163" y="459" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Browse homes</text>
+    <rect x="272" y="426" width="160" height="54" rx="27" fill="none" stroke="#c2410c" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="352" y="459" font-size="17" font-weight="700" fill="#7c2d12" text-anchor="middle">Talk to us</text>
+  </g>
+  <!-- house card -->
+  <g>
+    <rect x="760" y="160" width="360" height="410" rx="28" fill="#ffffff" stroke="#fde7cf" stroke-width="2"/>
+    <rect x="784" y="184" width="312" height="210" rx="18" fill="#fed7aa"/>
+    <path d="M800 394 L 880 290 L 946 356 L 1000 300 L 1080 394 Z" fill="#fb923c" opacity="0.65"/>
+    <circle cx="1030" cy="238" r="24" fill="#fff7ed" opacity="0.85"/>
+    <text x="784" y="438" font-family="Arial" font-size="19" font-weight="800" fill="#431407">4 Bedroom Garden Villa</text>
+    <text x="784" y="462" font-family="Arial" font-size="13" fill="#9a6b4f">Karen, Nairobi · 0.5 acres</text>
+    <text x="784" y="500" font-family="Arial" font-size="24" font-weight="800" fill="#c2410c">KES 24,500,000</text>
+    <rect x="784" y="520" width="122" height="34" rx="17" fill="#fff7ed"/>
+    <text x="845" y="542" font-family="Arial" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle">For sale</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 740" width="1184" height="740" role="img" aria-label="Linkups Adventures Kenya website preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c3b2e"/>
+      <stop offset="1" stop-color="#1c7c58"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c343"/>
+      <stop offset="1" stop-color="#e08a1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1184" height="740" fill="url(#bg)"/>
+  <circle cx="980" cy="150" r="210" fill="#ffd166" opacity="0.18"/>
+  <circle cx="980" cy="150" r="130" fill="#ffd166" opacity="0.22"/>
+  <path d="M0 560 C 220 470 360 600 560 540 C 760 480 960 560 1184 500 V740 H0Z" fill="url(#dune)" opacity="0.92"/>
+  <path d="M0 640 C 260 580 520 660 760 620 C 940 590 1060 640 1184 610 V740 H0Z" fill="#0a2a21" opacity="0.55"/>
+  <!-- nav -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">
+    <circle cx="72" cy="62" r="18" fill="#ffffff"/>
+    <text x="70" y="68" font-size="18" fill="#1c7c58" text-anchor="middle">L</text>
+    <text x="100" y="69" font-size="21" letter-spacing="1">LINKUPS KENYA</text>
+    <g font-size="14" font-weight="600" opacity="0.9">
+      <text x="640" y="68">Safaris</text>
+      <text x="722" y="68">Holidays</text>
+      <text x="806" y="68">About</text>
+      <text x="866" y="68">Contact</text>
+    </g>
+    <rect x="978" y="44" width="140" height="40" rx="20" fill="#f6c343"/>
+    <text x="1048" y="69" font-size="14" fill="#0c3b2e" text-anchor="middle">Book a Safari</text>
+  </g>
+  <!-- hero -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="150" width="150" height="30" rx="15" fill="#ffffff" opacity="0.16"/>
+    <text x="147" y="170" font-size="12" font-weight="700" fill="#ffe9b0" text-anchor="middle" letter-spacing="1">CURATED KENYAN SAFARIS</text>
+    <text x="72" y="270" font-size="76" font-weight="800" fill="#ffffff">Kenya,</text>
+    <text x="72" y="350" font-size="76" font-weight="800" fill="#ffd166">up close.</text>
+    <text x="72" y="404" font-size="20" fill="#e6f4ee">Wildlife, beaches and hidden gems —</text>
+    <text x="72" y="434" font-size="20" fill="#e6f4ee">planned by people who live here.</text>
+    <rect x="72" y="472" width="196" height="54" rx="27" fill="#f6c343"/>
+    <text x="170" y="505" font-size="17" font-weight="700" fill="#0c3b2e" text-anchor="middle">Explore packages</text>
+    <rect x="284" y="472" width="164" height="54" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+    <text x="366" y="505" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Plan my trip</text>
+  </g>
+  <!-- stat chips -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="820" y="438" width="132" height="78" rx="18" fill="#ffffff" opacity="0.95"/>
+    <text x="886" y="478" font-size="24" font-weight="800" fill="#0c3b2e" text-anchor="middle">4.9★</text>
+    <text x="886" y="500" font-size="12" font-weight="600" fill="#4b6b60" text-anchor="middle">Traveller rating</text>
+    <rect x="970" y="410" width="140" height="106" rx="18" fill="#ffd166"/>
+    <text x="1040" y="462" font-size="30" font-weight="800" fill="#0c3b2e" text-anchor="middle">24+</text>
+    <text x="1040" y="488" font-size="12" font-weight="700" fill="#0c3b2e" text-anchor="middle">Curated trips</text>
+  </g>
+</svg>

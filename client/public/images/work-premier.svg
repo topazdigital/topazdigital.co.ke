@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1184 740" width="1184" height="740" role="img" aria-label="Premier Agent website preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1222"/>
+      <stop offset="1" stop-color="#17316f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1184" height="740" fill="url(#bg)"/>
+  <circle cx="1010" cy="150" r="200" fill="#f59e0b" opacity="0.16"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#ffffff">
+    <text x="72" y="70" font-size="21">PREMIER <tspan fill="#fbbf24">AGENT</tspan></text>
+    <g font-size="14" font-weight="600" opacity="0.88">
+      <text x="640" y="70">Listings</text>
+      <text x="726" y="70">Areas</text>
+      <text x="790" y="70">Reviews</text>
+      <text x="864" y="70">Contact</text>
+    </g>
+    <rect x="966" y="46" width="150" height="40" rx="20" fill="#fbbf24"/>
+    <text x="1041" y="71" font-size="14" fill="#0b1222" text-anchor="middle">Book a call</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="72" y="160" width="180" height="30" rx="15" fill="#ffffff" opacity="0.1"/>
+    <text x="162" y="180" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle" letter-spacing="1">TRUSTED PROPERTY EXPERT</text>
+    <text x="72" y="286" font-size="70" font-weight="800" fill="#ffffff">The right home.</text>
+    <text x="72" y="364" font-size="70" font-weight="800" fill="#fbbf24">The right deal.</text>
+    <text x="72" y="416" font-size="20" fill="#dbeafe">Personal, honest property advice for buyers,</text>
+    <text x="72" y="446" font-size="20" fill="#dbeafe">sellers and investors across Nairobi.</text>
+    <rect x="72" y="486" width="180" height="54" rx="27" fill="#fbbf24"/>
+    <text x="162" y="519" font-size="17" font-weight="700" fill="#0b1222" text-anchor="middle">See listings</text>
+    <rect x="270" y="486" width="160" height="54" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/>
+    <text x="350" y="519" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Contact me</text>
+  </g>
+  <!-- agent card -->
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="836" y="150" width="284" height="440" rx="30" fill="#ffffff" opacity="0.97"/>
+    <circle cx="978" cy="278" r="62" fill="#dbeafe"/>
+    <circle cx="978" cy="262" r="26" fill="#17316f"/>
+    <path d="M936 322c6-26 22-38 42-38s36 12 42 38z" fill="#17316f"/>
+    <text x="978" y="392" font-size="20" font-weight="800" fill="#0b1222" text-anchor="middle">Daniel M.</text>
+    <text x="978" y="416" font-size="13" font-weight="600" fill="#64748b" text-anchor="middle">Lead Property Agent</text>
+    <rect x="878" y="444" width="200" height="2" fill="#e2e8f0"/>
+    <text x="886" y="482" font-size="26" font-weight="800" fill="#17316f">150+</text>
+    <text x="886" y="504" font-size="12" font-weight="600" fill="#64748b">Deals closed</text>
+    <text x="1000" y="482" font-size="26" font-weight="800" fill="#17316f">9 yrs</text>
+    <text x="1000" y="504" font-size="12" font-weight="600" fill="#64748b">Experience</text>
+    <rect x="878" y="530" width="200" height="40" rx="20" fill="#0b1222"/>
+    <text x="978" y="555" font-size="13" font-weight="700" fill="#fbbf24" text-anchor="middle">Let's find your next home</text>
+  </g>
+</svg>

@@ -9,15 +9,16 @@ import { SITE, waLink } from "@/lib/site";
 const links = [
   { to: "/", label: "Home" },
   { to: "/services", label: "Services" },
+  { to: "/work", label: "Work" },
   { to: "/cyber", label: "Cyber" },
   { to: "/shop", label: "Shop" },
   { to: "/hosting", label: "Hosting" },
-  { to: "/domains", label: "Domains" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ];
 
 const extraLinks = [
+  { to: "/domains", label: "Domains" },
   { to: "/quote", label: "Instant Estimate" },
   { to: "/track", label: "Track Application" },
   { to: "/blog", label: "Guides" },

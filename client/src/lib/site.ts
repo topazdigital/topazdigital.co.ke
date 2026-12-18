@@ -26,6 +26,9 @@ export type Work = {
   accent: string;
   icon: string;
   initials: string;
+  role?: string;
+  year?: string;
+  results?: string[];
 };
 
 /** Real client projects. Shown on the homepage work grid. */
@@ -40,6 +43,9 @@ export const works: Work[] = [
     accent: "from-brand-600 to-brand-800",
     icon: "compass",
     initials: "LA",
+    role: "Web Design & Development",
+    year: "2025",
+    results: ["Mobile-first safari listings", "Fast quote and booking flow", "Clean, search-friendly pages"],
   },
   {
     title: "Linkups Adventures Kenya",
@@ -47,9 +53,13 @@ export const works: Work[] = [
     href: "https://linkupsadventures.co.ke",
     tag: "Safaris & Holidays",
     desc: "The local home for curated Kenyan safaris, holiday packages and bookings.",
+    image: "/images/work-linkups-ke.svg",
     accent: "from-emerald-600 to-brand-800",
     icon: "map",
     initials: "LK",
+    role: "Website & Local SEO",
+    year: "2025",
+    results: ["Local safari packages in one place", "Clear trip enquiry buttons", "Built for Kenyan search traffic"],
   },
   {
     title: "Wild Bosses Adventures",
@@ -57,9 +67,13 @@ export const works: Work[] = [
     href: "https://wildbossesadventures.com",
     tag: "Adventure Travel",
     desc: "An outdoor adventures brand for hikes, road trips and group escapes.",
+    image: "/images/work-wild-bosses.svg",
     accent: "from-amber-500 to-orange-600",
     icon: "mountain",
     initials: "WB",
+    role: "Brand Identity & Website",
+    year: "2025",
+    results: ["Bold adventure brand look", "Upcoming trips and group sign-up", "Works well on phones outdoors"],
   },
   {
     title: "ChatModz",
@@ -67,9 +81,13 @@ export const works: Work[] = [
     href: "https://chatmodz.com",
     tag: "Tech & Digital",
     desc: "A modern tech brand for messaging tools, digital services and online growth.",
+    image: "/images/work-chatmodz.svg",
     accent: "from-navy-950 to-brand-700",
     icon: "message",
     initials: "CM",
+    role: "Brand & Web App Design",
+    year: "2025",
+    results: ["Simple tool and pricing pages", "Clear product story", "Fast sign-up calls to action"],
   },
   {
     title: "Property 254",
@@ -77,9 +95,13 @@ export const works: Work[] = [
     href: "https://property254.co.ke",
     tag: "Real Estate",
     desc: "A property listing website that helps buyers and tenants find homes across Kenya.",
+    image: "/images/work-property254.svg",
     accent: "from-teal-600 to-brand-800",
     icon: "building",
     initials: "P2",
+    role: "Property Portal Development",
+    year: "2024",
+    results: ["Search across towns and estates", "Structured listing cards", "Easy enquiries for agents"],
   },
   {
     title: "Tulia Real Estate",
@@ -87,9 +109,13 @@ export const works: Work[] = [
     href: "https://tuliarealestate.co.ke",
     tag: "Real Estate",
     desc: "A calm, elegant website for homes, land and rentals with clear listings.",
+    image: "/images/work-tulia.svg",
     accent: "from-topaz-500 to-brand-700",
     icon: "home",
     initials: "TR",
+    role: "Website & Branding",
+    year: "2024",
+    results: ["Warm, trustworthy look", "Clear sale and rental listings", "Viewing request flow"],
   },
   {
     title: "Betcheza",
@@ -101,6 +127,9 @@ export const works: Work[] = [
     accent: "from-emerald-600 to-brand-800",
     icon: "trophy",
     initials: "BZ",
+    role: "Sports Platform & Community",
+    year: "2025",
+    results: ["Live match-day content", "Fan community features", "Fast, mobile-first design"],
   },
   {
     title: "Lynnie Travis Adventures",
@@ -108,9 +137,13 @@ export const works: Work[] = [
     href: "https://lynnietravisadventures.com",
     tag: "Travel & Lifestyle",
     desc: "A lively travel blog and adventure brand with stories, tips and trips.",
+    image: "/images/work-lynnie.svg",
     accent: "from-rose-500 to-topaz-500",
     icon: "plane",
     initials: "LT",
+    role: "Travel Blog & Content SEO",
+    year: "2024",
+    results: ["Readable story layouts", "Organised destination guides", "Share-ready article pages"],
   },
   {
     title: "Premier Agent",
@@ -118,9 +151,13 @@ export const works: Work[] = [
     href: "https://premieragent.co.ke",
     tag: "Real Estate",
     desc: "A personal brand website for a top property agent, with listings and enquiries.",
+    image: "/images/work-premier.svg",
     accent: "from-navy-900 to-topaz-600",
     icon: "key",
     initials: "PA",
+    role: "Personal Brand & Listings",
+    year: "2024",
+    results: ["Trust-building agent profile", "Featured property listings", "Direct call and enquiry buttons"],
   },
 ];
 

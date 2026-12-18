@@ -474,6 +474,9 @@ export default function Home() {
             <Link to="/contact" className="btn-blue">
               Start a Project Like These <ArrowRight size={17} />
             </Link>
+            <Link to="/work" className="btn-secondary">
+              <Briefcase size={16} /> View Full Proof of Work
+            </Link>
             <Link to="/quote" className="btn-secondary">
               <Calculator size={16} /> Estimate Your Cost
             </Link>

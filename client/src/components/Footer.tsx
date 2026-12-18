@@ -6,6 +6,7 @@ import { SITE, waLink } from "@/lib/site";
 const quickLinks = [
   { to: "/", label: "Home" },
   { to: "/about", label: "About Us" },
+  { to: "/work", label: "Our Work" },
   { to: "/services", label: "Services" },
   { to: "/cyber", label: "Cyber Services" },
   { to: "/blog", label: "Guides & Tips" },
