@@ -219,7 +219,7 @@ export default function Home() {
           </svg>
         </div>
 
-        <div className="container-x relative grid items-center gap-12 pb-24 pt-12 sm:pt-16 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pb-28 lg:pt-20">
+        <div className="container-x relative grid items-center gap-8 pb-16 pt-6 sm:gap-10 sm:pb-20 sm:pt-14 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pb-28 lg:pt-20">
           <div className="relative z-10">
             <Sparkle className="absolute -left-8 top-24 hidden h-8 w-8 text-topaz-400/80 lg:block" />
             <span className="eyebrow-pill">
@@ -227,7 +227,7 @@ export default function Home() {
               Innovate <span className="text-navy-300">•</span> Create <span className="text-navy-300">•</span> Grow
             </span>
 
-            <h1 className="mt-6 font-display text-[2.55rem] font-extrabold leading-[1.06] tracking-tight text-navy-950 sm:text-6xl lg:text-[4.35rem]">
+            <h1 className="mt-4 font-display text-[2.05rem] font-extrabold leading-[1.08] tracking-tight text-navy-950 sm:mt-6 sm:text-5xl lg:text-[4.35rem]">
               We Build Digital Success{" "}
               <span className="relative inline-block whitespace-nowrap pb-3 text-topaz-500">
                 Together.
@@ -235,29 +235,29 @@ export default function Home() {
               </span>
             </h1>
 
-            <p className="lead mt-6 max-w-xl">
+            <p className="lead mt-4 max-w-xl sm:mt-6">
               From stunning websites and smart marketing to hosting, domains and every Kenyan cyber service — Topaz Digital helps ambitious businesses win online.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-8 sm:gap-4">
               <Link to="/contact" className="btn-blue">
                 Start Your Project <ArrowRight size={18} />
               </Link>
               <a href="#our-work" className="group inline-flex items-center gap-3 text-sm font-bold text-navy-900">
-                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-brand-200 bg-white text-brand-600 shadow-card transition group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-brand-200 bg-white text-brand-600 shadow-card transition group-hover:scale-105 group-hover:bg-brand-600 group-hover:text-white sm:h-12 sm:w-12">
                   <Play size={16} fill="currentColor" />
                 </span>
                 <span>See Our Work</span>
               </a>
             </div>
 
-            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+            <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 sm:mt-5">
               <Link to="/quote" className="btn-ghost !px-0">
                 <Calculator size={16} /> Get an instant cost estimate <ArrowRight size={15} />
               </Link>
             </div>
 
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+            <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 sm:mt-7">
               <div className="flex -space-x-2.5">
                 {["WM", "JK", "AO", "NM"].map((initials, i) => (
                   <span
@@ -281,7 +281,7 @@ export default function Home() {
           </div>
 
           {/* Hero visual */}
-          <div className="relative mx-auto w-full max-w-[30rem] lg:max-w-[34rem]">
+          <div className="relative mx-auto w-full max-w-[19rem] sm:max-w-[25rem] lg:max-w-[34rem]">
             <div className="absolute -inset-3 rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-300 via-white to-topaz-200" aria-hidden="true" />
             <div className="absolute -inset-3 -rotate-2 rounded-[2.75rem] border border-brand-200/70" aria-hidden="true" />
             <div className="relative overflow-hidden rounded-[2.5rem] rounded-tr-[5.5rem] border-[6px] border-white bg-brand-100 shadow-soft">
@@ -325,7 +325,7 @@ export default function Home() {
               <p className="text-[9px] font-bold uppercase tracking-wider">Years of impact</p>
             </div>
 
-            <div className="absolute -bottom-10 -right-2 w-44 rotate-3 drop-shadow-xl sm:-right-5 sm:w-52 lg:-right-8 lg:w-56">
+            <div className="absolute -bottom-8 -right-2 w-36 rotate-3 drop-shadow-xl sm:-bottom-10 sm:-right-5 sm:w-52 lg:-right-8 lg:w-56">
               <BrowserChartArt className="h-auto w-full" />
             </div>
           </div>
@@ -335,7 +335,7 @@ export default function Home() {
       {/* ───────────────────────── SERVICES STRIP ───────────────────────── */}
       <section className="relative -mt-6 pb-4">
         <div className="container-x">
-          <div className="grid gap-8 rounded-[2rem] border border-navy-100 bg-white p-6 shadow-soft sm:p-8 lg:grid-cols-12 lg:gap-10 lg:p-10">
+          <div className="grid gap-6 rounded-[2rem] border border-navy-100 bg-white p-4 shadow-soft sm:gap-8 sm:p-8 lg:grid-cols-12 lg:gap-10 lg:p-10">
             <div className="lg:col-span-4">
               <span className="eyebrow">Our Services</span>
               <h2 className="mt-3 font-display text-2xl font-extrabold leading-tight tracking-tight text-navy-950 sm:text-3xl">
@@ -354,7 +354,7 @@ export default function Home() {
                 <Link
                   key={s.slug + i}
                   to={s.slug === "cyber-cafe-services" ? "/cyber" : `/services/${s.slug}`}
-                  className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5 transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:bg-white hover:shadow-card sm:p-4"
+                  className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-200 hover:bg-white hover:shadow-card sm:p-4"
                 >
                   <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
                     <ServiceIcon name={s.icon} size={20} />
@@ -379,7 +379,7 @@ export default function Home() {
 
       {/* ───────────────────────── ADVANTAGE ───────────────────────── */}
       <section className="section relative overflow-hidden bg-white">
-        <div className="container-x grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+        <div className="container-x grid items-center gap-8 sm:gap-12 lg:grid-cols-2 lg:gap-16">
           <Reveal className="relative mx-auto w-full max-w-[32rem] lg:max-w-none">
             <div className="absolute -left-6 top-4 h-[88%] w-[86%] rounded-[3rem] rounded-br-[7rem] bg-navy-950" aria-hidden="true" />
             <div className="absolute -bottom-5 -left-3 h-28 w-28 rounded-full bg-topaz-500" aria-hidden="true" />
@@ -441,7 +441,7 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
               <Link to="/contact" className="btn-primary">
                 Get a Quote <ArrowRight size={17} />
               </Link>
@@ -471,7 +471,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid gap-5 sm:mt-12 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
             {works.map((w, i) => (
               <Reveal key={w.href} delay={(i % 3) * 80} className="h-full">
                 <WorkCard w={w} />
@@ -479,7 +479,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <div className="mt-7 flex flex-col items-center justify-center gap-2.5 sm:mt-10 sm:flex-row sm:gap-3">
             <Link to="/contact" className="btn-blue">
               Start a Project Like These <ArrowRight size={17} />
             </Link>
@@ -504,15 +504,15 @@ export default function Home() {
             <p className="lead mt-4">A simple, proven process that keeps you informed at every step.</p>
           </div>
 
-          <div className="relative mt-14">
+          <div className="relative mt-8 sm:mt-14">
             <div className="absolute left-[12%] right-[12%] top-10 hidden border-t-2 border-dashed border-brand-200 lg:block" aria-hidden="true" />
-            <div className="relative grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+            <div className="relative grid gap-5 sm:grid-cols-2 sm:gap-8 lg:grid-cols-4 lg:gap-6">
               {steps.map((s, i) => (
                 <Reveal key={s.no} delay={i * 90}>
                   <div className="group text-center">
                     <div className="relative mx-auto inline-flex">
-                      <span className={`flex h-20 w-20 items-center justify-center rounded-full border-[6px] border-white ${s.tone} shadow-card transition-transform duration-300 group-hover:-translate-y-1.5 group-hover:scale-105`}>
-                        <s.icon size={28} />
+                      <span className={`flex h-14 w-14 items-center justify-center rounded-full border-[5px] border-white sm:h-20 sm:w-20 sm:border-[6px] ${s.tone} shadow-card transition-transform duration-300 group-hover:-translate-y-1.5 group-hover:scale-105`}>
+                        <s.icon size={24} />
                       </span>
                       <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-navy-950 text-[10px] font-extrabold text-white ring-4 ring-white">
                         {s.no}
@@ -525,7 +525,7 @@ export default function Home() {
                         </span>
                       )}
                     </div>
-                    <h3 className="mt-5 font-display text-lg font-extrabold text-navy-950">{s.title}</h3>
+                    <h3 className="mt-3 font-display text-base font-extrabold text-navy-950 sm:mt-5 sm:text-lg">{s.title}</h3>
                     <p className="mx-auto mt-2 max-w-[16rem] text-sm leading-relaxed text-navy-600">{s.desc}</p>
                   </div>
                 </Reveal>
@@ -539,7 +539,7 @@ export default function Home() {
       <section className="section bg-brand-50/70">
         <div className="container-x grid gap-6 lg:grid-cols-[1.12fr_0.88fr]">
           <Reveal className="h-full">
-            <div className="relative flex h-full flex-col overflow-hidden rounded-[2.25rem] bg-navy-950 p-8 text-white sm:p-10 lg:p-12">
+            <div className="relative flex h-full flex-col overflow-hidden rounded-[2rem] bg-navy-950 p-5 text-white sm:p-10 lg:p-12">
               <div className="pointer-events-none absolute inset-0" aria-hidden="true">
                 <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-600/40 blur-3xl" />
                 <div className="absolute -bottom-16 -left-10 h-52 w-52 rounded-full bg-topaz-500/20 blur-3xl" />
@@ -555,11 +555,11 @@ export default function Home() {
                   </div>
                 </div>
 
-                <blockquote className="mt-7 font-display text-xl font-bold leading-relaxed text-white sm:text-2xl">
+                <blockquote className="mt-5 font-display text-lg font-bold leading-relaxed text-white sm:mt-7 sm:text-2xl">
                   “Topaz Digital made moving our business online simple. They listened, delivered on time and helped us win our first online customers within weeks.”
                 </blockquote>
 
-                <div className="mt-auto flex items-center gap-3 pt-8">
+                <div className="mt-auto flex items-center gap-3 pt-5 sm:pt-8">
                   <span className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-topaz-400 to-topaz-600 font-display text-sm font-extrabold text-white">
                     GW
                   </span>
@@ -577,12 +577,12 @@ export default function Home() {
 
           <div className="grid grid-cols-2 gap-4 sm:gap-5">
             {stats.map((s, i) => (
-              <div key={s.label} className="group relative overflow-hidden rounded-[1.75rem] border border-navy-100 bg-white p-5 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft sm:p-6">
+              <div key={s.label} className="group relative overflow-hidden rounded-[1.75rem] border border-navy-100 bg-white p-4 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft sm:p-6">
                 <span className={`absolute inset-x-0 top-0 h-1 ${["bg-brand-600", "bg-topaz-500", "bg-violet-600", "bg-emerald-500"][i]}`} aria-hidden="true" />
                 <span className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${tones[i]} transition-transform duration-300 group-hover:scale-110`}>
                   <s.icon size={19} />
                 </span>
-                <div className="mt-4 font-display text-3xl font-extrabold tracking-tight text-navy-950 sm:text-4xl">
+                <div className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:mt-4 sm:text-4xl">
                   <CountUp value={s.value} />
                 </div>
                 <div className="mt-1 text-xs font-semibold text-navy-500 sm:text-sm">{s.label}</div>
@@ -597,7 +597,7 @@ export default function Home() {
 
       {/* ───────────────────────── CYBER SERVICES ───────────────────────── */}
       <section className="section relative overflow-hidden bg-brand-50/70">
-        <div className="container-x grid items-center gap-12 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
+        <div className="container-x grid items-center gap-8 sm:gap-10 lg:grid-cols-[0.92fr_1.08fr] lg:gap-16">
           <div>
             <span className="eyebrow">Cyber Services</span>
             <h2 className="section-title mt-3">
@@ -618,7 +618,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
               <Link to="/cyber" className="btn-blue">
                 Browse Cyber Services <ArrowRight size={17} />
               </Link>
@@ -629,11 +629,11 @@ export default function Home() {
           </div>
 
           <div className="relative">
-            <div className="relative mb-5 overflow-hidden rounded-[2.25rem] border-[5px] border-white bg-brand-50 shadow-card">
+            <div className="relative mb-3 overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-card sm:mb-5 sm:rounded-[2.25rem]">
               <img
                 src="/images/hero-woman.jpg"
                 alt="A smiling Kenyan businesswoman using a laptop in Nairobi, ready to help with cyber services"
-                className="h-44 w-full object-cover object-[50%_22%] sm:h-52"
+                className="h-36 w-full object-cover object-[50%_22%] sm:h-52"
                 loading="lazy"
                 width={1024}
                 height={1024}
@@ -658,7 +658,7 @@ export default function Home() {
                   <Link
                     key={c.title}
                     to={c.category === "All" ? "/cyber" : `/cyber?category=${encodeURIComponent(c.category)}`}
-                    className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-white hover:shadow-card"
+                    className="group rounded-2xl border border-navy-100 bg-[#f8faff] p-3 transition-all duration-300 hover:-translate-y-1 hover:border-brand-300 hover:bg-white hover:shadow-card sm:p-4"
                   >
                     <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${c.tone} transition-transform duration-300 group-hover:scale-110`}>
                       <ServiceIcon name={c.icon} size={19} />
@@ -702,7 +702,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4 lg:gap-5">
+          <div className="mt-7 grid grid-cols-2 gap-3 sm:mt-10 sm:gap-4 lg:grid-cols-4 lg:gap-5">
             {visibleProducts.map((p) => (
               <Link
                 key={p.id || p.slug}
@@ -720,7 +720,7 @@ export default function Home() {
                     {String(p.category || "product").replace("-", " ")}
                   </span>
                 </div>
-                <div className="p-4">
+                <div className="p-3 sm:p-4">
                   <h3 className="line-clamp-2 min-h-[2.5rem] text-[13px] font-bold leading-snug text-white">{p.title}</h3>
                   <div className="mt-3 flex items-center justify-between gap-2">
                     <div className="flex items-baseline gap-1.5">
@@ -736,7 +736,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-navy-300">
+          <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-navy-300 sm:mt-7">
             <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Instant download</span>
             <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Lifetime updates</span>
             <span className="flex items-center gap-1.5"><CheckCircle2 size={14} className="text-topaz-400" /> Secure checkout</span>
@@ -755,9 +755,9 @@ export default function Home() {
             <p className="lead mt-4">Secure hosting and a memorable domain — the foundations of every great website.</p>
           </div>
 
-          <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-[0.82fr_1.18fr]">
+          <div className="mt-8 grid items-stretch gap-5 sm:mt-12 sm:gap-6 lg:grid-cols-[0.82fr_1.18fr]">
             {/* Domain card with real Nairobi skyline */}
-            <div className="relative flex flex-col overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 p-7 text-white shadow-blue sm:p-9">
+            <div className="relative flex flex-col overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 p-5 text-white shadow-blue sm:rounded-[2.25rem] sm:p-9">
               <img
                 src="/images/skyline.jpg"
                 alt="Nairobi skyline at sunset"
@@ -802,14 +802,14 @@ export default function Home() {
             </div>
 
             {/* Hosting plans */}
-            <div className="grid gap-4 sm:grid-cols-3">
+            <div className="grid gap-3 sm:grid-cols-3 sm:gap-4">
               {plans.map((h) => {
                 const features = parseFeatures(h.features).slice(0, 4);
                 const popular = Boolean(h.popular);
                 return (
                   <div
                     key={h.id || h.slug}
-                    className={`relative flex flex-col rounded-[1.85rem] p-5 transition-all duration-300 hover:-translate-y-1.5 sm:p-6 ${
+                    className={`relative flex flex-col rounded-[1.85rem] p-4 transition-all duration-300 hover:-translate-y-1.5 sm:p-6 ${
                       popular
                         ? "bg-navy-950 text-white shadow-soft"
                         : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
@@ -871,7 +871,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-7 grid gap-5 sm:mt-10 sm:gap-6 md:grid-cols-3">
             {latestPosts.map((p, i) => (
               <Reveal key={p.slug} delay={i * 80} className="h-full">
                 <Link to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">

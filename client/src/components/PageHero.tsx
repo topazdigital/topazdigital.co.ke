@@ -32,10 +32,10 @@ export default function PageHero({ eyebrow, title, description, crumbs, children
         </svg>
       </div>
 
-      <div className={`container-x relative pb-20 pt-12 sm:pt-16 lg:pb-24 lg:pt-20 ${visual ? "grid items-center gap-12 lg:grid-cols-[1.04fr_0.96fr] lg:gap-14" : "max-w-4xl"}`}>
+      <div className={`container-x relative pb-12 pt-6 sm:pb-16 sm:pt-14 lg:pb-24 lg:pt-20 ${visual ? "grid items-center gap-8 sm:gap-10 lg:grid-cols-[1.04fr_0.96fr] lg:gap-14" : "max-w-4xl"}`}>
         <div className={centered ? "text-center" : ""}>
           {crumbs && (
-            <nav aria-label="Breadcrumb" className={`mb-6 flex flex-wrap items-center gap-1.5 text-xs font-semibold text-navy-500 ${centered ? "justify-center" : ""}`}>
+            <nav aria-label="Breadcrumb" className={`mb-4 flex flex-wrap items-center gap-1.5 text-xs font-semibold text-navy-500 sm:mb-6 ${centered ? "justify-center" : ""}`}>
               <Link to="/" className="transition hover:text-brand-600">Home</Link>
               {crumbs.map((c) => (
                 <span key={c.label} className="flex items-center gap-1.5">
@@ -51,17 +51,17 @@ export default function PageHero({ eyebrow, title, description, crumbs, children
             {eyebrow}
           </span>
 
-          <h1 className={`page-title mt-5 ${centered ? "mx-auto max-w-3xl" : ""} ${titleClassName}`}>{title}</h1>
-          <div className={`lead mt-5 ${centered ? "mx-auto max-w-2xl" : "max-w-xl"}`}>{description}</div>
+          <h1 className={`page-title mt-4 sm:mt-5 ${centered ? "mx-auto max-w-3xl" : ""} ${titleClassName}`}>{title}</h1>
+          <div className={`lead mt-3.5 sm:mt-5 ${centered ? "mx-auto max-w-2xl" : "max-w-xl"}`}>{description}</div>
 
           {children && (
-            <div className={`mt-8 flex flex-wrap items-center gap-3 ${centered ? "justify-center" : ""}`}>
+            <div className={`mt-6 flex flex-wrap items-center gap-2.5 sm:mt-8 sm:gap-3 ${centered ? "justify-center" : ""}`}>
               {children}
             </div>
           )}
         </div>
 
-        {visual && <div className="relative">{visual}</div>}
+        {visual && <div className="relative hidden lg:block">{visual}</div>}
       </div>
     </section>
   );

@@ -39,9 +39,9 @@ export default function CtaBanner({
   primaryTo = "/contact",
 }: Props) {
   return (
-    <section className="pb-16 pt-4 sm:pb-20">
+    <section className="pb-10 pt-2 sm:pb-20 sm:pt-4">
       <div className="container-x">
-        <div className="relative overflow-hidden rounded-[2.25rem] bg-navy-950 px-6 py-12 sm:rounded-[2.75rem] sm:px-10 sm:py-14 lg:px-16 lg:py-16">
+        <div className="relative overflow-hidden rounded-[2rem] bg-navy-950 px-5 py-8 sm:rounded-[2.75rem] sm:px-10 sm:py-14 lg:px-16 lg:py-16">
           <img
             src="/images/skyline.jpg"
             alt=""
@@ -54,12 +54,12 @@ export default function CtaBanner({
           <div className="absolute -bottom-24 left-1/3 h-56 w-56 rounded-full bg-brand-500/40 blur-3xl" aria-hidden="true" />
           <div className="bg-dots absolute right-8 top-8 h-24 w-24 rounded-2xl opacity-30" aria-hidden="true" />
 
-          <div className="relative grid items-center gap-8 lg:grid-cols-[1.25fr_0.75fr]">
+          <div className="relative grid items-center gap-5 sm:gap-8 lg:grid-cols-[1.25fr_0.75fr]">
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.2em] text-topaz-300 backdrop-blur">
                 <span className="h-1.5 w-1.5 rounded-full bg-topaz-400" /> Let&apos;s build together
               </span>
-              <h2 className="mt-4 max-w-2xl font-display text-3xl font-extrabold leading-[1.14] tracking-tight text-white sm:text-4xl lg:text-[2.65rem]">
+              <h2 className="mt-3 max-w-2xl font-display text-2xl font-extrabold leading-[1.14] tracking-tight text-white sm:mt-4 sm:text-4xl lg:text-[2.65rem]">
                 {highlightTitle(title)}
               </h2>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-navy-200 sm:text-base">{text}</p>

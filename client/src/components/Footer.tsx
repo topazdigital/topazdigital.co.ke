@@ -34,10 +34,10 @@ export default function Footer() {
         <div className="bg-dots absolute left-1/3 top-8 h-24 w-24 opacity-20" />
       </div>
 
-      <div className="container-x relative grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-16">
-        <div className="lg:col-span-4">
+      <div className="container-x relative grid grid-cols-2 gap-7 py-8 sm:gap-10 sm:py-12 lg:grid-cols-12 lg:gap-8 lg:py-16">
+        <div className="col-span-2 lg:col-span-4">
           <Brand light />
-          <p className="mt-5 max-w-sm text-sm leading-relaxed text-navy-200">
+          <p className="mt-3 max-w-sm text-sm leading-relaxed text-navy-200 sm:mt-5">
             We build digital success together. Web design, marketing, hosting, domains, premium digital products and every Kenyan cyber service — under one roof.
           </p>
           <div className="mt-6 flex gap-2.5">
@@ -90,7 +90,7 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="lg:col-span-3">
+        <div className="col-span-2 lg:col-span-3">
           <h4 className="font-display text-sm font-extrabold uppercase tracking-wider text-white">Talk to Us</h4>
           <ul className="mt-4 space-y-3.5 text-sm">
             <li>
