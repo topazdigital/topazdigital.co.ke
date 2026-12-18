@@ -20,7 +20,7 @@ router.post("/", async (req, res) => {
   const prepared: any[] = [];
   for (const it of items) {
     const qty = Math.min(Math.max(Number(it.qty) || 1, 1), 20);
-    const rows = await query<any>(
+    const rows = await query(
       "SELECT id, title, price FROM products WHERE id = ? OR slug = ? LIMIT 1",
       [it.product_id ?? it.id ?? 0, String(it.slug || "")]
     );
@@ -43,7 +43,7 @@ router.post("/", async (req, res) => {
 
 // Public: track an order by its reference.
 router.get("/track/:ref", async (req, res) => {
-  const rows = await query<any>(
+  const rows = await query(
     "SELECT ref, status, amount, items_json, payment_method, created_at FROM orders WHERE ref = ?",
     [String(req.params.ref || "").trim().toUpperCase()]
   );

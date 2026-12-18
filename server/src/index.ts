@@ -11,6 +11,7 @@ import authRoutes from "./routes/auth.js";
 import servicesRoutes from "./routes/services.js";
 import cyberRoutes from "./routes/cyber.js";
 import productsRoutes from "./routes/products.js";
+import { scrapeListingUrl } from "./routes/products.js";
 import categoriesRoutes from "./routes/categories.js";
 import hostingRoutes from "./routes/hosting.js";
 import domainsRoutes from "./routes/domains.js";
@@ -22,6 +23,7 @@ import ordersRoutes from "./routes/orders.js";
 import applicationsRoutes from "./routes/applications.js";
 import mpesaRoutes from "./routes/mpesa.js";
 import trackRoutes from "./routes/track.js";
+import blogsRoutes from "./routes/blogs.js";
 
 dotenv.config();
 
@@ -53,6 +55,7 @@ app.use("/api/orders", ordersRoutes);
 app.use("/api/applications", applicationsRoutes);
 app.use("/api/mpesa", mpesaRoutes);
 app.use("/api/track", trackRoutes);
+app.use("/api/blogs", blogsRoutes);
 
 // Keep admin pages out of search engines
 app.use(["/admin", "/admin/login"], (_req, res, next) => {
@@ -77,6 +80,28 @@ app.use((err: any, _req: express.Request, res: express.Response, _next: express.
 
 app.listen(PORT, () => {
   console.log(`Topaz Digital API running on port ${PORT}`);
+  // Optional automatic product scraping (set AUTO_SCRAPE_URLS="url1,url2"; interval in minutes via AUTO_SCRAPE_INTERVAL_MIN, default 60)
+  const urls = (process.env.AUTO_SCRAPE_URLS || "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (urls.length) {
+    const intervalMin = Math.max(5, Number(process.env.AUTO_SCRAPE_INTERVAL_MIN || 60));
+    const run = async () => {
+      for (const u of urls) {
+        try {
+          const r = await scrapeListingUrl(u, 200, 100000);
+          console.log(`[auto-scrape] ${u} -> imported ${r.imported}/${r.total}`);
+        } catch (e: any) {
+          console.error("[auto-scrape] error", u, e?.message);
+        }
+      }
+    };
+    // run once shortly after startup, then on interval
+    setTimeout(run, 10000);
+    setInterval(run, intervalMin * 60 * 1000);
+    console.log(`[auto-scrape] scheduled ${urls.length} URL(s) every ${intervalMin} min`);
+  }
 });
+
+process.on("unhandledRejection", (err) => { console.error("Unhandled rejection:", err); });
+process.on("uncaughtException", (err) => { console.error("Uncaught exception:", err); });
 
 export default app;

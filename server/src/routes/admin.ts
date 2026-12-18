@@ -6,13 +6,13 @@ import { applicationStatuses } from "./applications.js";
 const router = Router();
 
 router.get("/dashboard", authMiddleware, async (_req: AuthRequest, res) => {
-  const [products] = await Promise.all([query<any>("SELECT COUNT(*) c FROM products")]);
-  const services = await query<any>("SELECT COUNT(*) c FROM services");
-  const cyber = await query<any>("SELECT COUNT(*) c FROM cyber_services");
-  const messages = await query<any>("SELECT COUNT(*) c FROM contact_messages");
-  const unread = await query<any>("SELECT COUNT(*) c FROM contact_messages WHERE read_flag = 0");
-  const orders = await query<any>("SELECT COUNT(*) c FROM orders");
-  const pendingOrders = await query<any>("SELECT COUNT(*) c FROM orders WHERE status = 'pending'");
+  const [products] = await Promise.all([query("SELECT COUNT(*) c FROM products")]);
+  const services = await query("SELECT COUNT(*) c FROM services");
+  const cyber = await query("SELECT COUNT(*) c FROM cyber_services");
+  const messages = await query("SELECT COUNT(*) c FROM contact_messages");
+  const unread = await query("SELECT COUNT(*) c FROM contact_messages WHERE read_flag = 0");
+  const orders = await query("SELECT COUNT(*) c FROM orders");
+  const pendingOrders = await query("SELECT COUNT(*) c FROM orders WHERE status = 'pending'");
   res.json({
     products: Number(products[0].c),
     services: Number(services[0].c),
@@ -25,11 +25,11 @@ router.get("/dashboard", authMiddleware, async (_req: AuthRequest, res) => {
 });
 
 router.get("/stats", authMiddleware, async (_req: AuthRequest, res) => {
-  const total = await query<any>("SELECT COUNT(*) c FROM visits");
-  const top = await query<any>(
+  const total = await query("SELECT COUNT(*) c FROM visits");
+  const top = await query(
     "SELECT path, COUNT(*) c FROM visits GROUP BY path ORDER BY c DESC LIMIT 8"
   );
-  const daily = await query<any>(
+  const daily = await query(
     "SELECT DATE(created_at) d, COUNT(*) c FROM visits WHERE created_at >= DATE_SUB(CURDATE(), INTERVAL 6 DAY) GROUP BY DATE(created_at) ORDER BY d ASC"
   );
   res.json({
@@ -46,7 +46,7 @@ router.get("/messages", authMiddleware, async (_req: AuthRequest, res) => {
 
 // ── Shop orders ──────────────────────────────────────────────
 router.get("/orders", authMiddleware, async (_req: AuthRequest, res) => {
-  const rows = await query<any>("SELECT * FROM orders ORDER BY created_at DESC LIMIT 300");
+  const rows = await query("SELECT * FROM orders ORDER BY created_at DESC LIMIT 300");
   res.json(
     rows.map((o: any) => {
       let items: any[] = [];

@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckCircle2, ClipboardCheck, Clock3, FileText, MessageCircle, Phone, ShieldCheck } from "lucide-react";
-import { cyberApi } from "@/lib/api";
+import { cyberApi, applicationsApi } from "@/lib/api";
+import { getCyberFormFields } from "@/lib/cyberForms";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
@@ -32,11 +33,69 @@ const steps = [
 export default function CyberDetail() {
   const { slug } = useParams();
   const [c, setC] = useState<any>(() => getFallbackCyberService(slug) || null);
+  const fields = c ? getCyberFormFields(c) : [];
+  const [values, setValues] = useState<Record<string, any>>({});
+  const [submitting, setSubmitting] = useState(false);
+  const [formError, setFormError] = useState("");
+  const [createdRef, setCreatedRef] = useState("");
 
   useEffect(() => {
     setC(getFallbackCyberService(slug) || null);
+    setValues({});
+    setCreatedRef("");
+    setFormError("");
     if (slug) cyberApi.get(slug).then((d) => { if (d) setC(d); }).catch(() => {});
   }, [slug]);
+
+  const setValue = (name: string, value: any) => setValues((v) => ({ ...v, [name]: value }));
+
+  const submitForm = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!c) return;
+    const name = String(values.full_name || values.name || "").trim();
+    const phone = String(values.phone || "").trim();
+    if (!name) return setFormError("Please enter your full name.");
+    if (phone.replace(/\D/g, "").length < 9) return setFormError("Please enter a valid phone number.");
+    // required fields
+    for (const f of fields) {
+      if (f.required && f.type !== "file") {
+        if (!String(values[f.name] ?? "").trim()) return setFormError(`Please fill in: ${f.label}.`);
+      }
+    }
+    for (const f of fields) {
+      if (f.required && f.type === "file") {
+        const v = values[f.name];
+        if (!v || (Array.isArray(v) ? v.length === 0 : !v)) return setFormError(`Please upload: ${f.label}.`);
+      }
+    }
+    setFormError("");
+    setSubmitting(true);
+    try {
+      const fd = new FormData();
+      fd.append("customer_name", name);
+      fd.append("customer_phone", phone);
+      fd.append("customer_email", String(values.email || ""));
+      fd.append("service_slug", c.slug);
+      fd.append("service_title", c.title);
+      for (const f of fields) {
+        if (f.type === "file") continue;
+        if (values[f.name] !== undefined && values[f.name] !== null) fd.append(f.name, String(values[f.name]));
+      }
+      for (const f of fields) {
+        if (f.type !== "file") continue;
+        const v = values[f.name];
+        if (!v) continue;
+        const list = Array.isArray(v) ? v : [v];
+        for (const file of list) fd.append(f.name, file);
+      }
+      const d: any = await applicationsApi.createForm(fd);
+      setCreatedRef(d.ref);
+    } catch (err: any) {
+      setFormError(err?.response?.data?.error || "Could not submit your application. Please try again or contact us on WhatsApp.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
 
   if (!c) {
     return (
@@ -62,6 +121,7 @@ export default function CyberDetail() {
       <SEO
         title={`${c.title} | Cyber Services Kenya | Topaz Digital`}
         description={`${c.short_desc} Apply online with Topaz Digital. Price from KES ${c.price}, turnaround ${c.turnaround}.`}
+        keywords={`${c.title}, ${c.category}, Kenya, cyber service, KRA, eCitizen, TSC, Topaz Digital`}
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",
@@ -169,6 +229,89 @@ export default function CyberDetail() {
               </div>
             </div>
           </aside>
+        </div>
+      </section>
+
+      <section className="section bg-[#f8faff]">
+        <div className="container-x max-w-3xl">
+          <div className="card p-6 sm:p-8">
+            <div className="flex items-start gap-3">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-topaz-50 text-topaz-600"><FileText size={21} /></span>
+              <div>
+                <span className="eyebrow">Apply for this service</span>
+                <h2 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-navy-950">Submit your details</h2>
+                <p className="mt-1.5 text-sm text-navy-600">Fill in the required details and upload your documents. We will give you a tracking reference.</p>
+              </div>
+            </div>
+
+            {createdRef ? (
+              <div className="mt-6">
+                <div className="rounded-2xl bg-navy-950 p-5 text-center text-white">
+                  <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-topaz-300">Your reference number</p>
+                  <p className="mt-2 font-display text-3xl font-extrabold tracking-wider">{createdRef}</p>
+                  <p className="mt-2 text-xs font-semibold text-navy-200">{c.title}</p>
+                </div>
+                <div className="mt-4 rounded-2xl border border-topaz-200 bg-topaz-50 p-4 text-xs leading-relaxed text-navy-700">
+                  <strong className="font-extrabold text-navy-950">What happens next:</strong> Send your reference and any remaining documents to us on WhatsApp so we can start processing.
+                </div>
+                <a href={waLink(`Hello Topaz Digital, I have submitted an application.\nReference: ${createdRef}\nService: ${c.title}\nName: ${String(values.full_name || "")}\nPhone: ${String(values.phone || "")}\n\nI will send my documents here.`)} target="_blank" rel="noopener noreferrer" className="btn-primary mt-4 w-full !py-3.5">
+                  <MessageCircle size={17} /> Send Documents on WhatsApp
+                </a>
+                <button onClick={() => { setCreatedRef(""); setValues({}); }} className="btn-secondary mt-3 w-full !py-3">Submit Another</button>
+              </div>
+            ) : (
+              <form onSubmit={submitForm} className="mt-6 space-y-4">
+                <div className="grid gap-4 sm:grid-cols-2">
+                  {fields.map((f) => {
+                    if (f.type === "textarea") {
+                      return (
+                        <div key={f.name} className="sm:col-span-2">
+                          <label className="mb-1.5 block text-xs font-extrabold text-navy-800">{f.label}{f.required ? " *" : ""}</label>
+                          <textarea className="input-base resize-y" rows={3} placeholder={f.placeholder} value={values[f.name] || ""} onChange={(e) => setValue(f.name, e.target.value)} />
+                          {f.help && <p className="mt-1 text-[11px] text-navy-500">{f.help}</p>}
+                        </div>
+                      );
+                    }
+                    if (f.type === "select") {
+                      return (
+                        <div key={f.name}>
+                          <label className="mb-1.5 block text-xs font-extrabold text-navy-800">{f.label}{f.required ? " *" : ""}</label>
+                          <select className="input-base" value={values[f.name] || ""} onChange={(e) => setValue(f.name, e.target.value)}>
+                            <option value="">Select…</option>
+                            {(f.options || []).map((o) => <option key={o} value={o}>{o}</option>)}
+                          </select>
+                        </div>
+                      );
+                    }
+                    if (f.type === "file") {
+                      return (
+                        <div key={f.name} className="sm:col-span-2">
+                          <label className="mb-1.5 block text-xs font-extrabold text-navy-800">{f.label}{f.required ? " *" : ""}</label>
+                          <input type="file" accept={f.accept} multiple={f.multiple} className="input-base" onChange={(e) => setValue(f.name, e.target.files ? Array.from(e.target.files) : null)} />
+                          {f.help && <p className="mt-1 text-[11px] text-navy-500">{f.help}</p>}
+                        </div>
+                      );
+                    }
+                    return (
+                      <div key={f.name}>
+                        <label className="mb-1.5 block text-xs font-extrabold text-navy-800">{f.label}{f.required ? " *" : ""}</label>
+                        <input type={f.type === "number" ? "number" : f.type === "date" ? "date" : f.type === "tel" ? "tel" : f.type === "email" ? "email" : "text"} className="input-base" placeholder={f.placeholder} value={values[f.name] || ""} onChange={(e) => setValue(f.name, e.target.value)} />
+                        {f.help && <p className="mt-1 text-[11px] text-navy-500">{f.help}</p>}
+                      </div>
+                    );
+                  })}
+                </div>
+                {formError && <p className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700">{formError}</p>}
+                <button type="submit" disabled={submitting} className="btn-primary w-full !py-3.5">
+                  {submitting ? "Submitting…" : "Submit Application"} <ArrowRight size={16} />
+                </button>
+                <p className="flex items-start gap-1.5 text-[11px] font-medium text-navy-500">
+                  <ShieldCheck size={14} className="mt-0.5 shrink-0 text-brand-500" />
+                  No payment is needed to submit. We confirm the price and requirements with you before work starts.
+                </p>
+              </form>
+            )}
+          </div>
         </div>
       </section>
 

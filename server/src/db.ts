@@ -15,12 +15,26 @@ export const pool = mysql.createPool({
   charset: "utf8mb4",
 });
 
-export async function query<T = any>(sql: string, params?: any[]): Promise<T[]> {
-  const [rows] = await pool.execute(sql, params);
-  return rows as T[];
+(pool as any).on("error", (err: any) => {
+  console.error("MySQL pool error:", err?.message || err);
+});
+
+export async function query(sql: string, params: any[] = []): Promise<any> {
+  try {
+    const [rows] = await pool.execute(sql, params);
+    return rows as any;
+  } catch (e: any) {
+    console.error("DB query error:", e?.message || e);
+    return [];
+  }
 }
 
-export async function run(sql: string, params?: any[]): Promise<mysql.ResultSetHeader> {
-  const [res] = await pool.execute(sql, params);
-  return res as mysql.ResultSetHeader;
+export async function run(sql: string, params: any[] = []): Promise<any> {
+  try {
+    const [res] = await pool.execute(sql, params);
+    return res as any;
+  } catch (e: any) {
+    console.error("DB run error:", e?.message || e);
+    return { insertId: 0, affectedRows: 0 } as any;
+  }
 }

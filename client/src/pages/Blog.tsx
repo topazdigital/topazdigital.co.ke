@@ -4,14 +4,42 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
+import { useState, useEffect } from "react";
 import { blogPosts } from "@/lib/content";
+import { blogApi } from "@/lib/api";
 import { Helmet } from "react-helmet-async";
+
+type Post = { slug: string; title: string; excerpt: string; category: string; date: string; readTime: string; image?: string; accent: string };
+
+function toPost(b: any): Post {
+  const date = b.published_at || b.created_at || new Date().toISOString();
+  const words = String(b.content || "").split(/\s+/).filter(Boolean).length;
+  const mins = Math.max(1, Math.round(words / 200));
+  return {
+    slug: b.slug,
+    title: b.title,
+    excerpt: b.excerpt || "",
+    category: b.category || "General",
+    date: String(date).slice(0, 10),
+    readTime: b.readTime || `${mins} min read`,
+    image: b.image_url || b.image || undefined,
+    accent: b.accent || "from-brand-600 to-brand-800",
+  };
+}
+
+const staticPosts: Post[] = blogPosts.map((p) => toPost({ ...p, image_url: p.image, published_at: p.date, content: p.sections?.flatMap((s: any) => s.paragraphs || []).join(" ") || "" }));
 
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString("en-KE", { day: "numeric", month: "short", year: "numeric" });
 
 export default function Blog() {
-  const [featured, ...rest] = blogPosts;
+  const [posts, setPosts] = useState<Post[]>(staticPosts);
+  useEffect(() => {
+    blogApi.list().then((d: any) => {
+      if (Array.isArray(d) && d.length) setPosts(d.map(toPost));
+    }).catch(() => {});
+  }, []);
+  const [featured, ...rest] = posts;
 
   return (
     <>
@@ -27,7 +55,7 @@ export default function Blog() {
             "@type": "Blog",
             name: "Topaz Digital Guides",
             url: "https://topazdigital.co.ke/blog",
-            blogPost: blogPosts.map((p) => ({
+            blogPost: posts.map((p) => ({
               "@type": "BlogPosting",
               headline: p.title,
               url: `https://topazdigital.co.ke/blog/${p.slug}`,

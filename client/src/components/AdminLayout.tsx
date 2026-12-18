@@ -14,6 +14,7 @@ import {
   ExternalLink,
   ShoppingCart,
   ClipboardList,
+  BookOpen,
 } from "lucide-react";
 import Brand from "./Brand";
 import { setToken } from "@/lib/api";
@@ -22,6 +23,7 @@ const items = [
   { to: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { to: "/admin/orders", label: "Orders", icon: ShoppingCart },
   { to: "/admin/applications", label: "Applications", icon: ClipboardList },
+  { to: "/admin/blogs", label: "Blogs", icon: BookOpen },
   { to: "/admin/products", label: "Products", icon: Package },
   { to: "/admin/services", label: "Services", icon: Briefcase },
   { to: "/admin/cyber", label: "Cyber", icon: Landmark },

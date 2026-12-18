@@ -9,6 +9,17 @@
   }
   body {
     @apply font-sans text-navy-900 bg-white antialiased;
+    overflow-x: hidden;
+  }
+  img, video, svg, canvas {
+    max-width: 100%;
+    height: auto;
+  }
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
   h1, h2, h3, h4, h5 {
     @apply font-display;

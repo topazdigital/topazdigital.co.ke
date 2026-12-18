@@ -77,6 +77,8 @@ Push to GitHub, then pull on your server and run `npm install && npm run build &
 Fresh installs only need the updated `database/schema.sql`. Existing databases need:
 ```
 mysql -u USER -p topaz_digital < database/migrations/001_orders_visits_apps.sql
+mysql -u USER -p topaz_digital < database/migrations/002_blogs.sql
+mysql -u USER -p topaz_digital < database/migrations/003_applications_details.sql
 ```
 
 ### Optional M-Pesa STK push (Daraja)
@@ -96,3 +98,12 @@ Without these values, checkout still works: the order is saved and the customer 
 ### Admin pages added
 - Orders (`/admin/orders`): see items, totals, and update order status (pending, paid, processing, delivered...).
 - Applications (`/admin/applications`): update cyber application status (received, in progress, ready, collected).
+- Blogs (`/admin/blogs`): add, edit, delete, scrape a single URL, or import an RSS/Atom feed. Imported posts are saved as drafts for review before publishing.
+
+### Database maintenance rule
+`database/schema.sql` is the full, always-up-to-date schema. Whenever code needs new tables or columns, update `schema.sql` and add a numbered migration under `database/migrations/` for existing databases. See `database/README.md`.
+
+### Blog scraping
+- `POST /api/blogs/scrape` fetches a URL, extracts title, description, image and content, and saves it as a draft.
+- `POST /api/blogs/import-rss` imports all items from an RSS/Atom feed URL as drafts.
+- Public blog pages read published posts from the API and fall back to the built-in guides if the API is unavailable.

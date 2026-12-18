@@ -24,6 +24,7 @@ import AdminLogin from "./pages/admin/Login";
 import AdminDashboard from "./pages/admin/Dashboard";
 import AdminOrders from "./pages/admin/Orders";
 import AdminApplications from "./pages/admin/Applications";
+import AdminBlogs from "./pages/admin/Blogs";
 import AdminProducts from "./pages/admin/Products";
 import AdminServices from "./pages/admin/Services";
 import AdminCyber from "./pages/admin/Cyber";
@@ -63,6 +64,7 @@ export default function App() {
       <Route path="/admin" element={guarded(<AdminDashboard />)} />
       <Route path="/admin/orders" element={guarded(<AdminOrders />)} />
       <Route path="/admin/applications" element={guarded(<AdminApplications />)} />
+      <Route path="/admin/blogs" element={guarded(<AdminBlogs />)} />
       <Route path="/admin/products" element={guarded(<AdminProducts />)} />
       <Route path="/admin/services" element={guarded(<AdminServices />)} />
       <Route path="/admin/cyber" element={guarded(<AdminCyber />)} />

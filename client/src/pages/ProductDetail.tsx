@@ -99,6 +99,7 @@ export default function ProductDetail() {
       <SEO
         title={`${p.title} | Topaz Digital Shop`}
         description={(p.description || p.title).slice(0, 160)}
+        keywords={`${p.title}, ${p.category}, WordPress, plugin, theme, script, Topaz Digital`}
         image={p.image_url || undefined}
         jsonLd={{
           "@context": "https://schema.org",

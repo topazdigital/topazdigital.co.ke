@@ -42,11 +42,14 @@ export const servicesApi = {
 export const cyberApi = {
   list: (params?: any) => api.get("/cyber", { params }).then((r) => r.data),
   get: (slug: string) => api.get(`/cyber/${slug}`).then((r) => r.data),
+  importEcitizen: (url?: string) => api.post("/cyber/import-ecitizen", { url }).then((r) => r.data),
 };
 
 export const productsApi = {
   list: (params?: any) => api.get("/products", { params }).then((r) => r.data),
   get: (slug: string) => api.get(`/products/${slug}`).then((r) => r.data),
+  bulk: (items: any[]) => api.post("/products/bulk", { items }).then((r) => r.data),
+  scrapeListing: (url: string, limit?: number) => api.post("/products/scrape-listing", { url, limit }).then((r) => r.data),
 };
 
 export const categoriesApi = {
@@ -73,6 +76,7 @@ export const ordersApi = {
 
 export const applicationsApi = {
   create: (data: any) => api.post("/applications", data).then((r) => r.data),
+  createForm: (data: FormData) => api.post("/applications", data).then((r) => r.data),
   track: (ref: string) => api.get(`/applications/${encodeURIComponent(ref)}`).then((r) => r.data),
 };
 
@@ -86,4 +90,14 @@ export const seoApi = {
 
 export const settingsApi = {
   all: () => api.get("/settings").then((r) => r.data),
+};
+
+export const blogApi = {
+  list: (params?: any) => api.get("/blogs", { params }).then((r) => r.data),
+  get: (slug: string) => api.get(`/blogs/slug/${slug}`).then((r) => r.data),
+  create: (data: any) => api.post("/blogs", data).then((r) => r.data),
+  update: (id: number, data: any) => api.put(`/blogs/${id}`, data).then((r) => r.data),
+  delete: (id: number) => api.delete(`/blogs/${id}`).then((r) => r.data),
+  scrape: (url: string) => api.post("/blogs/scrape", { url }).then((r) => r.data),
+  importRss: (url: string) => api.post("/blogs/import-rss", { url }).then((r) => r.data),
 };

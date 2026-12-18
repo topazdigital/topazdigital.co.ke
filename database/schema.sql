@@ -137,8 +137,11 @@ CREATE TABLE IF NOT EXISTS applications (
   service_title VARCHAR(255),
   customer_name VARCHAR(191),
   customer_phone VARCHAR(50),
+  customer_email VARCHAR(191),
   status VARCHAR(50) DEFAULT 'received',
   notes TEXT,
+  details LONGTEXT,
+  files LONGTEXT,
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
@@ -150,4 +153,22 @@ CREATE TABLE IF NOT EXISTS visits (
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   INDEX idx_visits_created (created_at),
   INDEX idx_visits_path (path)
+);
+
+CREATE TABLE IF NOT EXISTS blogs (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  slug VARCHAR(191) NOT NULL UNIQUE,
+  title VARCHAR(255) NOT NULL,
+  excerpt TEXT,
+  category VARCHAR(100) DEFAULT 'General',
+  author VARCHAR(191) DEFAULT 'Topaz Digital',
+  image_url VARCHAR(500),
+  content LONGTEXT,
+  source_url VARCHAR(500),
+  status VARCHAR(20) DEFAULT 'published',
+  published_at DATETIME,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_blogs_status (status),
+  INDEX idx_blogs_published (published_at)
 );

@@ -1,10 +1,11 @@
-import { useEffect } from "react";
+import { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock3, MessageCircle, Phone, Share2 } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { blogPosts, getBlogPost } from "@/lib/content";
+import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
 
 const formatDate = (date: string) =>
@@ -12,11 +13,41 @@ const formatDate = (date: string) =>
 
 export default function BlogPost() {
   const { slug } = useParams();
-  const post = getBlogPost(slug);
+  const staticPost = getBlogPost(slug);
+  const [post, setPost] = useState<any>(staticPost);
+  const [loading, setLoading] = useState(!staticPost);
+
+  useEffect(() => {
+    if (!slug) return;
+    setLoading(true);
+    blogApi.get(slug).then((d: any) => {
+      if (d) {
+        const date = d.published_at || d.created_at || new Date().toISOString();
+        const words = String(d.content || "").split(/\s+/).filter(Boolean).length;
+        const mins = Math.max(1, Math.round(words / 200));
+        const sections = d.content
+          ? [{ paragraphs: String(d.content).split(/\n\n+/).filter(Boolean) }]
+          : [];
+        setPost({
+          slug: d.slug,
+          title: d.title,
+          excerpt: d.excerpt || "",
+          category: d.category || "General",
+          date: String(date).slice(0, 10),
+          readTime: `${mins} min read`,
+          image: d.image_url || undefined,
+          accent: "from-brand-600 to-brand-800",
+          sections: sections.length ? sections : staticPost?.sections || [],
+        });
+      }
+    }).catch(() => {}).finally(() => setLoading(false));
+  }, [slug]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
+
+  if (loading) return null;
 
   if (!post) {
     return (
@@ -77,19 +108,19 @@ export default function BlogPost() {
       <section className="section bg-white !pt-12">
         <div className="container-x grid gap-10 lg:grid-cols-[1fr_19rem] lg:gap-14">
           <article className="mx-auto w-full max-w-3xl">
-            {post.sections.map((s, i) => (
+            {post.sections.map((s: any, i: number) => (
               <div key={i} className={i === 0 ? "" : "mt-9"}>
                 {s.heading && (
                   <h2 className="font-display text-xl font-extrabold tracking-tight text-navy-950 sm:text-2xl">
                     {s.heading}
                   </h2>
                 )}
-                {s.paragraphs?.map((p, j) => (
+                {s.paragraphs?.map((p: any, j: number) => (
                   <p key={j} className="mt-3 text-base leading-relaxed text-navy-700">{p}</p>
                 ))}
                 {s.list && (
                   <ul className="mt-4 space-y-2.5">
-                    {s.list.map((item) => (
+                    {s.list.map((item: any) => (
                       <li key={item} className="flex items-start gap-2.5 text-base leading-relaxed text-navy-700">
                         <CheckCircle2 size={18} className="mt-1 shrink-0 text-topaz-500" /> {item}
                       </li>

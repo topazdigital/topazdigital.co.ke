@@ -90,6 +90,7 @@ export default function ServiceDetail() {
       <SEO
         title={`${s.title} in Kenya | Topaz Digital`}
         description={s.short_desc}
+        keywords={`${s.title}, ${s.category}, Kenya, digital service, Topaz Digital`}
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Service",

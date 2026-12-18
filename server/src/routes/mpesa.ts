@@ -28,7 +28,7 @@ router.post("/stkpush", async (req, res) => {
     if (!order_ref || msisdn.length !== 12) {
       return res.status(400).json({ error: "A valid order and phone number are required" });
     }
-    const rows = await query<any>("SELECT * FROM orders WHERE ref = ?", [String(order_ref).trim().toUpperCase()]);
+    const rows = await query("SELECT * FROM orders WHERE ref = ?", [String(order_ref).trim().toUpperCase()]);
     if (!rows.length) return res.status(404).json({ error: "Order not found" });
     const order = rows[0];
     if (order.status === "paid") return res.status(400).json({ error: "Order is already paid" });
