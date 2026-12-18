@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Calculator, CheckCircle2, Clock3, MessageCircle, Phone, ShieldCheck, Sparkles } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { QuoteArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
 import { SITE, waLink } from "@/lib/site";
@@ -147,6 +148,7 @@ export default function Quote() {
           </>
         }
         description="Pick what you need and see a fair price range in seconds. This is a guide to help you plan. We confirm the final quote after a short chat about your project."
+        visual={<QuoteArt />}
       />
 
       <section className="section bg-white !pt-10">

@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { TrackArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
 import { fallbackCyber } from "@/lib/fallback";
 import {
@@ -158,6 +159,7 @@ export default function Track() {
           </>
         }
         description="Start a cyber service and get a reference number, or check the status of an existing application or shop order."
+        visual={<TrackArt />}
       />
 
       <section className="section bg-white !pt-10">

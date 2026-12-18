@@ -44,6 +44,7 @@ import Brand, { Squiggle } from "@/components/Brand";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
 import CtaBanner from "@/components/CtaBanner";
 import Reveal from "@/components/Reveal";
+import { BrowserChartArt, GridPattern, Sparkle } from "@/components/Graphics";
 import CountUp from "@/components/CountUp";
 import ReviewsSection from "@/components/ReviewsSection";
 import { works, type Work } from "@/lib/site";
@@ -210,6 +211,9 @@ export default function Home() {
           <div className="absolute right-0 top-0 h-[30rem] w-[30rem] rounded-full bg-brand-500/15 blur-3xl" />
           <div className="bg-dots absolute left-8 top-10 h-32 w-48 opacity-50" />
           <div className="absolute right-10 top-8 hidden h-28 w-28 rounded-full border-[14px] border-topaz-400/20 lg:block" />
+          <GridPattern className="absolute bottom-16 right-[38%] hidden h-44 w-44 text-brand-500/10 lg:block" />
+          <Sparkle className="absolute left-[46%] top-14 hidden h-6 w-6 text-topaz-400/70 lg:block" />
+          <Sparkle className="absolute right-[6%] top-[46%] hidden h-4 w-4 text-brand-400/60 lg:block" />
           <svg className="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 90" preserveAspectRatio="none">
             <path d="M0 52 C 260 96 480 6 780 42 C 1040 74 1240 30 1440 58 V90 H0Z" fill="currentColor" />
           </svg>
@@ -217,6 +221,7 @@ export default function Home() {
 
         <div className="container-x relative grid items-center gap-12 pb-24 pt-12 sm:pt-16 lg:grid-cols-[1.04fr_0.96fr] lg:gap-10 lg:pb-28 lg:pt-20">
           <div className="relative z-10">
+            <Sparkle className="absolute -left-8 top-24 hidden h-8 w-8 text-topaz-400/80 lg:block" />
             <span className="eyebrow-pill">
               <span className="flex h-2 w-2"><span className="absolute inline-flex h-2 w-2 animate-ping rounded-full bg-topaz-400 opacity-75" /><span className="relative inline-flex h-2 w-2 rounded-full bg-topaz-500" /></span>
               Innovate <span className="text-navy-300">•</span> Create <span className="text-navy-300">•</span> Grow
@@ -318,6 +323,10 @@ export default function Home() {
             <div className="absolute -right-1 -top-4 hidden rotate-3 rounded-2xl bg-topaz-500 px-4 py-2.5 text-center text-white shadow-orange sm:block">
               <p className="font-display text-xl font-extrabold leading-none">5+</p>
               <p className="text-[9px] font-bold uppercase tracking-wider">Years of impact</p>
+            </div>
+
+            <div className="absolute -bottom-10 -right-2 w-44 rotate-3 drop-shadow-xl sm:-right-5 sm:w-52 lg:-right-8 lg:w-56">
+              <BrowserChartArt className="h-auto w-full" />
             </div>
           </div>
         </div>

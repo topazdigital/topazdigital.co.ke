@@ -1,6 +1,7 @@
 import { CheckCircle2 } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { LegalArt } from "@/components/Graphics";
 import { privacySections } from "@/lib/content";
 
 export default function Privacy() {
@@ -16,6 +17,7 @@ export default function Privacy() {
         crumbs={[{ label: "Privacy Policy" }]}
         title="Privacy Policy"
         description="We respect your privacy. This page explains what information we collect, why we need it and how we keep it safe."
+        visual={<LegalArt />}
       />
       <section className="section bg-white !pt-12">
         <div className="container-x">

@@ -1,6 +1,7 @@
 import { CheckCircle2 } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { LegalArt } from "@/components/Graphics";
 import { termsSections } from "@/lib/content";
 
 export default function Terms() {
@@ -16,6 +17,7 @@ export default function Terms() {
         crumbs={[{ label: "Terms of Service" }]}
         title="Terms of Service"
         description="Clear, fair rules for working with Topaz Digital. Please read them before you order a service or buy a product."
+        visual={<LegalArt />}
       />
       <section className="section bg-white !pt-12">
         <div className="container-x">

@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, BadgeCheck, CheckCircle2, Clock3, MessageCircle,
 import { servicesApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { ServiceArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
 import { fallbackServices, getFallbackService } from "@/lib/fallback";
@@ -110,6 +111,7 @@ export default function ServiceDetail() {
         crumbs={[{ label: "Services", to: "/services" }, { label: s.title }]}
         title={s.title}
         description={s.short_desc}
+        visual={<ServiceArt />}
       >
         <Link to={`/contact?service=${encodeURIComponent(s.slug)}`} className="btn-primary">Request a Quote <ArrowRight size={17} /></Link>
         <a href="tel:+254723744915" className="btn-secondary"><Phone size={16} /> +254 723 744 915</a>

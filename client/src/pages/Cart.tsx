@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { CartArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
 import { useCart, saveLocalOrder, type LocalOrder } from "@/lib/cart";
 import { ordersApi, mpesaApi } from "@/lib/api";
@@ -229,6 +230,7 @@ export default function Cart() {
         crumbs={[{ label: "Shop", to: "/shop" }, { label: "Cart & Checkout" }]}
         title="Your Cart"
         description={count > 0 ? `You have ${count} item${count === 1 ? "" : "s"} in your cart. Review your order and check out below.` : "Your cart is waiting for something great."}
+        visual={<CartArt />}
       />
 
       <section className="section bg-white !pt-10">

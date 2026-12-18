@@ -5,6 +5,7 @@ import { cyberApi, applicationsApi } from "@/lib/api";
 import { getCyberFormFields } from "@/lib/cyberForms";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
+import { CyberArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
 import ServiceIcon from "@/components/ServiceIcon";
 import { fallbackCyber, getFallbackCyberService } from "@/lib/fallback";
@@ -139,6 +140,7 @@ export default function CyberDetail() {
         crumbs={[{ label: "Cyber Services", to: "/cyber" }, { label: c.category, to: `/cyber?category=${encodeURIComponent(c.category)}` }, { label: c.title }]}
         title={c.title}
         description={c.short_desc}
+        visual={<CyberArt />}
       >
         <Link to={`/contact?service=${encodeURIComponent(c.slug)}`} className="btn-primary">Request This Service <ArrowRight size={17} /></Link>
         <Link to={`/track?service=${encodeURIComponent(c.slug)}`} className="btn-secondary"><ClipboardCheck size={16} /> Get a Tracking Reference</Link>

@@ -1,5 +1,6 @@
 import { ReactNode } from "react";
 import { Link } from "react-router-dom";
+import { GridPattern, Sparkle } from "./Graphics";
 
 type Crumb = { label: string; to?: string };
 
@@ -23,6 +24,9 @@ export default function PageHero({ eyebrow, title, description, crumbs, children
         <div className="absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-topaz-400/15 blur-3xl" />
         <div className="absolute right-8 top-10 hidden h-40 w-40 rounded-full border-[18px] border-brand-500/10 lg:block" />
         <div className="bg-dots absolute left-6 top-10 h-28 w-28 opacity-50" />
+        <GridPattern className="absolute right-4 top-4 hidden h-52 w-52 text-brand-500/10 lg:block" />
+        <Sparkle className="absolute left-[12%] top-20 h-5 w-5 text-topaz-400/70" />
+        <Sparkle className="absolute right-[22%] top-14 h-3.5 w-3.5 text-brand-400/60" />
         <svg className="absolute bottom-0 left-0 w-full text-white" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
           <path d="M0 40 C 240 78 480 4 760 34 C 1040 64 1230 22 1440 46 V70 H0Z" fill="currentColor" />
         </svg>
