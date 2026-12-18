@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
+import ScrollManager from "./ScrollManager";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import SEO from "./SEO";
@@ -42,12 +43,7 @@ const siteLd = {
 };
 
 export default function Layout() {
-  const { pathname, hash } = useLocation();
-
-  useEffect(() => {
-    if (hash) return;
-    window.scrollTo(0, 0);
-  }, [pathname, hash]);
+  const { pathname } = useLocation();
 
   useEffect(() => {
     api
@@ -57,6 +53,7 @@ export default function Layout() {
 
   return (
     <div className="flex min-h-screen flex-col">
+      <ScrollManager />
       <RouteProgress />
       <SEO jsonLd={siteLd} />
       <Navbar />

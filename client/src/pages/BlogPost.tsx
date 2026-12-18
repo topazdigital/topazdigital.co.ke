@@ -44,10 +44,6 @@ export default function BlogPost() {
     }).catch(() => {}).finally(() => setLoading(false));
   }, [slug]);
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]);
-
   if (loading) return null;
 
   if (!post) {
