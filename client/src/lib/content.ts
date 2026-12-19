@@ -2116,6 +2116,810 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-apply-first-national-id-kenya",
+    title: "How to Apply for Your First National ID in Kenya",
+    excerpt: "Turning 18 means you can now apply for a national ID. Here is what to prepare and how the eCitizen process works.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Who can apply",
+        paragraphs: [
+          "Any Kenyan citizen who is at least 18 years old can apply for a first national ID. The card is issued by the National Registration Bureau under the Ministry of Interior. You must apply in your own name and use your own documents. Do not pay anyone to fast-track the application.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "Your original birth certificate or a birth notification.",
+          "Copies of your parents' national IDs or other proof of their citizenship.",
+          "A phone number registered in your own name.",
+          "Your parents or a guardian may be asked to confirm your details.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to your eCitizen account at ecitizen.go.ke.",
+          "Open the National Registration Bureau service and choose the first ID application.",
+          "Fill in your personal details exactly as they appear on your birth certificate.",
+          "Choose a registration office or Huduma Centre near you and book an appointment.",
+          "Pay the fee shown, if any, and download the appointment slip.",
+        ],
+      },
+      {
+        heading: "At the registration office",
+        paragraphs: [
+          "Carry your original documents and the appointment slip. Officers will take your fingerprints and photo and check your details. Keep the waiting slip they give you. You will get an SMS when the ID is ready, then you collect it at the office you chose with the waiting slip and your birth certificate.",
+        ],
+      },
+      {
+        heading: "If your details are wrong",
+        paragraphs: [
+          "Check the spelling of your name and your date of birth on the waiting slip before you leave. If something is wrong, tell the officer at once. Fixing an error later takes longer and may need a sworn affidavit. We help with eCitizen applications and affidavit drafting at our cyber desk.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-duplicate-birth-certificate-kenya",
+    title: "How to Replace a Lost or Damaged Birth Certificate in Kenya",
+    excerpt: "A lost birth certificate can block school admission, ID application and passport services. Here is how to get a duplicate.",
+    category: "eCitizen",
+    date: "2026-12-18",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "When to apply for a duplicate",
+        paragraphs: [
+          "The Civil Registration Services office issues birth certificates. Apply for a duplicate if your certificate is lost, stolen, torn or unreadable. If the birth was never registered at all, you need late registration instead, which needs more proof.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to your eCitizen account and open Civil Registration Services.",
+          "Choose the service for a duplicate or replacement birth certificate.",
+          "Enter the details of the person named on the certificate, including the entry number if you know it.",
+          "Pay the fee shown and book an appointment at a registrar or Huduma Centre.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "The appointment slip and proof of payment.",
+          "Your national ID, or the parent's ID if the certificate is for a child.",
+          "A police abstract if the certificate was stolen or lost.",
+          "Any old copy, photo or record that shows the entry number.",
+        ],
+      },
+      {
+        heading: "Late registration",
+        paragraphs: [
+          "If there is no record of the birth at all, the office will ask for proof such as a birth notification, a baptism card, school records, a clinic card or affidavits from relatives. Each case is reviewed before the birth is entered in the register. Start early because late registration can take time.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-dependants-sha",
+    title: "How to Add Dependants to Your SHA Account",
+    excerpt: "Your spouse and children need their own cover under the Social Health Authority. Here is how to declare them on SHA.",
+    category: "Health & SHA",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why dependants matter",
+        paragraphs: [
+          "The Social Health Authority (SHA) replaced NHIF. Your household is covered when you register and declare your dependants. A dependant who is not declared may be asked to pay or register separately when they visit a hospital.",
+        ],
+      },
+      {
+        heading: "Who you can declare",
+        list: [
+          "A spouse or spouses, as allowed under the law.",
+          "Children below 18 years.",
+          "Children above 18 who are in school or have a disability, with supporting documents.",
+          "Other dependants as allowed by SHA rules, with proof of dependency.",
+        ],
+      },
+      {
+        heading: "Steps to add a dependant",
+        list: [
+          "Log in to your SHA account at sha.go.ke or use the USSD service shown on the SHA website.",
+          "Open the dependants section and choose to add a dependant.",
+          "Enter the dependant's name, ID or birth certificate number and date of birth.",
+          "Upload the birth certificate or marriage certificate and any other proof asked for.",
+          "Submit and check later that the dependant shows as active.",
+        ],
+      },
+      {
+        heading: "Keep contributions current",
+        paragraphs: [
+          "Cover depends on your contributions being up to date. Employees pay through their employer. Self-employed and informal sector members pay through the SHA payment channels shown on the portal. Keep your payment receipts and check your statement if a hospital says your cover is not active.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-rental-income-tax-kenya",
+    title: "How to Declare Rental Income Tax on iTax",
+    excerpt: "Renting out a house or shop in Kenya is taxable income. Here is how landlords register and file rental income returns.",
+    category: "KRA & Tax",
+    date: "2026-12-16",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Who pays rental income tax",
+        paragraphs: [
+          "If you earn rent from a house, apartment, shop, office or land, you must declare that income to KRA. Residential rental income is taxed at a flat rate on the gross rent up to the yearly limit set by KRA. Rent above that limit and commercial rent are taxed as normal business income. Check the current rates on the KRA website before you file.",
+        ],
+      },
+      {
+        heading: "Register the rental income on iTax",
+        list: [
+          "Log in to iTax with your KRA PIN and password.",
+          "Add the rental income business activity under your PIN if it is not there.",
+          "Keep a simple record of rent received each month and the tenant's name.",
+          "Keep receipts for expenses you are allowed to claim, such as repairs and levies.",
+        ],
+      },
+      {
+        heading: "File and pay",
+        list: [
+          "Open the rental income return on iTax and select the correct period.",
+          "Enter the gross rent received and any allowed deductions.",
+          "Submit the return and generate the payment slip.",
+          "Pay through the iTax Paybill or the bank channel shown on the slip before the due date.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Do not confuse rental income with the nil return. If you earn rent, a nil return is wrong and can lead to penalties later. Keep the E-slips and payment receipts in a folder for at least five years. If you also have a salary or business, declare all your income sources in the same PIN.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-with-nssf-employer",
+    title: "How to Register as an Employer with NSSF and Remit Contributions",
+    excerpt: "If you employ staff in Kenya, NSSF registration is the law. Here is how to register your business and your employees.",
+    category: "Business",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Who must register",
+        paragraphs: [
+          "Every employer in Kenya must register with the National Social Security Fund (NSSF). This includes shops, salons, restaurants, schools, NGOs, companies and households that employ workers on a permanent basis. You register the business as an employer, then each employee is registered under your employer number.",
+        ],
+      },
+      {
+        heading: "Register the employer",
+        list: [
+          "Go to the NSSF website and create an employer account.",
+          "Fill in the business details and attach your certificate of registration or business permit.",
+          "Add your KRA PIN and contact details.",
+          "Submit and keep the employer number NSSF gives you.",
+        ],
+      },
+      {
+        heading: "Register your employees",
+        list: [
+          "Collect each employee's national ID, KRA PIN and phone number.",
+          "Add each employee to your NSSF employer portal.",
+          "Deduct the employee share from wages and add the employer share as set by the current NSSF rates.",
+          "File the monthly contribution schedule and pay through the NSSF payment channels by the due date.",
+        ],
+      },
+      {
+        heading: "Stay compliant",
+        paragraphs: [
+          "Late or missing NSSF payments attract penalties. Keep payslips and payment receipts, because KRA and NSSF may ask for them during audits. An employer who fails to register or remit can be prosecuted. If your staff numbers grow, update the records so every worker is covered.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-company-annual-returns-kenya",
+    title: "How to File Company Annual Returns in Kenya",
+    excerpt: "Every registered company must file annual returns with the Registrar of Companies. Here is the process on eCitizen.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What an annual return is",
+        paragraphs: [
+          "An annual return is a short update to the Registrar of Companies about the state of your company, such as directors, shareholders and share capital. It is not the same as a KRA tax return. Both are required, and missing annual returns can lead to penalties and problems when you apply for tenders or loans.",
+        ],
+      },
+      {
+        heading: "When to file",
+        paragraphs: [
+          "A private company files one return each year, within the period allowed after its incorporation anniversary. The exact due date is shown on the Business Registration Service portal. File early and keep the acknowledgement slip so you can prove compliance.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Choose the annual return service and select your company.",
+          "Check the directors, shareholders and share capital shown and correct anything that is out of date.",
+          "Submit the return and pay the fee shown.",
+          "Download the acknowledgement and the updated CR12 where available.",
+        ],
+      },
+      {
+        heading: "If changes happened during the year",
+        paragraphs: [
+          "If a director resigned, a new shareholder joined or the company moved, file the change of particulars first, then file the annual return with the new details. Asking someone to file on your behalf is fine, but keep your eCitizen login private and never share the OTP code.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-change-company-directors-kenya",
+    title: "How to Change Company Directors or Shareholders in Kenya",
+    excerpt: "Adding or removing a director is a formal process. Learn how to update your company records on the Business Registration Service.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "When you must file a change",
+        paragraphs: [
+          "Any change of directors, company secretary or shareholders must be reported to the Registrar of Companies. The company should file the change within the time allowed by law, which is usually 14 days after the change. Filing late can attract penalties and may delay bank or tender applications.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "The new director's national ID, KRA PIN and passport photo.",
+          "A signed consent letter from the new director to act.",
+          "Minutes of the board or members' meeting approving the change.",
+          "Updated share transfer documents if shares also changed hands.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Open the change of company particulars service for your company.",
+          "Select the change of directors or shareholders and fill in the new details.",
+          "Upload the supporting documents and pay the fee shown.",
+          "Download the updated CR12 and keep it with your company records.",
+        ],
+      },
+      {
+        heading: "Watch out for this",
+        paragraphs: [
+          "Share transfers may require stamp duty at KRA before they are accepted. Keep the updated register of members and the CR12 in the company file. Banks and county offices often ask for a CR12 that is less than six months old, so file changes right away instead of waiting.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-close-company-kenya",
+    title: "How to Close or Deregister a Company in Kenya",
+    excerpt: "A company that has stopped trading still has legal duties. Here is how to close it properly so penalties do not follow you.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Do not just walk away",
+        paragraphs: [
+          "A company exists in law until the Registrar removes it from the register. If you stop trading and do nothing, annual returns and tax filings keep piling up, and the directors can be listed for penalties. Closing properly protects the directors.",
+        ],
+      },
+      {
+        heading: "Conditions before you apply",
+        list: [
+          "The company has stopped trading and has no assets left to sell.",
+          "It has no debts, or the creditors have agreed in writing.",
+          "All KRA tax returns are filed and tax is paid or cleared.",
+          "The members have passed a resolution to close the company.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Choose the deregistration or strike-off service for your company.",
+          "Fill in the details and upload the resolution and supporting documents.",
+          "Pay the fee shown and follow the application status on eCitizen.",
+          "Respond quickly if the Registrar asks for more proof or a correction.",
+        ],
+      },
+      {
+        heading: "Wrap up your tax account",
+        paragraphs: [
+          "Tell KRA that the company has ceased business. Keep copies of final returns, receipts and the deregistration confirmation. If you have employees, pay final dues and NSSF contributions. Keep the records for at least five years in case KRA asks questions later.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-trademark-kenya",
+    title: "How to Register a Trademark in Kenya with KIPI",
+    excerpt: "Your brand name and logo can be protected by law. Here is how trademark registration works at the Kenya Industrial Property Institute.",
+    category: "Business",
+    date: "2026-12-11",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What a trademark protects",
+        paragraphs: [
+          "A trademark protects a sign that identifies your goods or services, such as a brand name, logo, slogan or label. Registration with the Kenya Industrial Property Institute (KIPI) gives you the right to stop others from using a similar mark for similar goods. The protection lasts ten years and can be renewed.",
+        ],
+      },
+      {
+        heading: "Search first",
+        paragraphs: [
+          "Before you print labels or signboards, search the KIPI records to check that no one already owns a similar mark. You can search at the KIPI offices in Nairobi or through the online filing system. Choose the correct class of goods or services, because similar names can exist in different classes.",
+        ],
+      },
+      {
+        heading: "Steps to file",
+        list: [
+          "Prepare a clear copy of your mark, and your name, ID or company registration and KRA PIN.",
+          "Open an account on the KIPI online filing system and fill in the application form.",
+          "Select the class or classes for your goods or services and list the items.",
+          "Pay the application fee shown and submit the form.",
+          "Answer any queries from the examiner, wait for the opposition period and then collect the registration certificate.",
+        ],
+      },
+      {
+        heading: "Practical tips",
+        paragraphs: [
+          "Do not use a name that only describes the product, such as best shoes, because such marks are hard to protect. Keep your logo files, receipts and first-use dates safe. A registered trademark adds value to your business and is useful if you want to sell online or supply supermarkets.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-copyright-kenya",
+    title: "How to Register Copyright for Your Work in Kenya",
+    excerpt: "Writers, musicians, artists and developers can register their original work with KECOBO. Here is how the process works.",
+    category: "Business",
+    date: "2026-12-10",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Your work is protected from creation",
+        paragraphs: [
+          "Copyright protects original works such as books, songs, photos, paintings, films, software and website content. The right starts the moment you create and record the work. Registration with the Kenya Copyright Board (KECOBO) is not compulsory, but it gives you strong proof of ownership if someone copies your work.",
+        ],
+      },
+      {
+        heading: "What you can register",
+        list: [
+          "Books, articles, poems and training manuals.",
+          "Music recordings and sound recordings.",
+          "Photos, artwork and graphic designs.",
+          "Films, videos and audiovisual works.",
+          "Computer programs and website content.",
+        ],
+      },
+      {
+        heading: "Steps to register",
+        list: [
+          "Get the application form from KECOBO offices or its website.",
+          "Fill in your details, the title of the work and the date it was created.",
+          "Attach copies of the work in the format KECOBO asks for.",
+          "Pay the registration fee shown and submit the form.",
+          "Keep the certificate and the original files, drafts and dates in a safe place.",
+        ],
+      },
+      {
+        heading: "If someone copies your work",
+        paragraphs: [
+          "Collect proof such as screenshots, links and dates of first use. Send the copier a notice asking them to stop and take down the content. If they refuse, KECOBO can help with a complaint, and you can seek legal advice. Registration makes it easier to defend your rights.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-replace-lost-kcse-certificate",
+    title: "How to Replace a Lost or Damaged KCSE Certificate",
+    excerpt: "A lost KCSE certificate can be replaced by KNEC. Here is what to prepare and how to apply for a duplicate.",
+    category: "Education & Funding",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "KNEC issues duplicates",
+        paragraphs: [
+          "The Kenya National Examinations Council (KNEC) can issue a replacement certificate if your KCSE certificate is lost, stolen or damaged. The duplicate looks different from the original and shows it is a replacement, but employers, colleges and loan offices accept it.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "A written application letter to the Chief Executive Officer of KNEC explaining what happened.",
+          "A police abstract if the certificate was lost or stolen.",
+          "A copy of your national ID or birth certificate.",
+          "Your index number, year of exam and school details, if you remember them.",
+          "The damaged certificate, if you still have it.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Visit the KNEC offices or use the KNEC online services portal shown on knec.ac.ke.",
+          "Fill in the request for a duplicate certificate and attach your documents.",
+          "Pay the fee shown and keep the receipt.",
+          "Keep the acknowledgement slip so you can follow up on the application.",
+        ],
+      },
+      {
+        heading: "Avoid shortcuts",
+        paragraphs: [
+          "Do not pay people who promise a fake certificate. KNEC checks every application against its records. Start the process early, because the replacement can take weeks or months and many colleges and jobs need the certificate.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-helb-loan-balance",
+    title: "How to Check Your HELB Loan Balance and Status Online",
+    excerpt: "Need to know how much HELB you have received or how much you owe? Here is how to check your loan on the HELB portal.",
+    category: "Education & Funding",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Create or open your portal account",
+        paragraphs: [
+          "The Higher Education Loans Board (HELB) keeps your loan records on its student portal at helb.co.ke. Use your national ID number and your registered phone number. If you never created an account, register with your ID, phone number and email address. New funding applications are now handled through the Higher Education Financing portal on eCitizen.",
+        ],
+      },
+      {
+        heading: "Check your balance",
+        list: [
+          "Log in to the HELB student portal or open the HELB mobile app.",
+          "Open the loan status or statement section.",
+          "Check the amount disbursed, the current balance and any outstanding loan.",
+          "Download or screenshot the statement for your records.",
+        ],
+      },
+      {
+        heading: "If you forgot your password",
+        paragraphs: [
+          "Use the forgot password link on the portal. The reset code goes to the phone number or email on your HELB record. If you changed your number, visit a HELB office or contact HELB support with your ID to update it. Do not share your portal password with anyone.",
+        ],
+      },
+      {
+        heading: "Repaying your loan",
+        paragraphs: [
+          "Once you are employed or earning income, you should repay through the HELB repayment channels, including the HELB portal, bank or mobile money. Check your balance after each payment. If you are not sure about your record, request a statement from HELB and keep the acknowledgement.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-mpesa-balance",
+    title: "How to Check Your M-Pesa Balance",
+    excerpt: "Checking your M-Pesa balance is free and takes a few seconds. Here are the simple ways to do it.",
+    category: "M-Pesa & Money",
+    date: "2026-12-07",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Using the SIM menu",
+        list: [
+          "Dial *334# on your Safaricom line.",
+          "Choose the M-Pesa menu and enter your M-Pesa PIN.",
+          "Select Check Balance.",
+          "Read the SMS that shows your balance.",
+        ],
+      },
+      {
+        heading: "Using the app",
+        paragraphs: [
+          "Open the M-Pesa app on your phone, log in with your number, and tap the balance button. The app shows your balance and lets you see recent transactions. Never let anyone else use your app or see your PIN.",
+        ],
+      },
+      {
+        heading: "If you suspect a wrong balance",
+        paragraphs: [
+          "Compare the balance with your SMS transaction history. If a transaction is missing or wrong, do not share your PIN with anyone who calls you. Call Safaricom customer care on 100 or visit a Safaricom shop with your ID and the affected records.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-reverse-wrong-mpesa-transfer",
+    title: "Sent M-Pesa to the Wrong Number? Here Is What to Do",
+    excerpt: "M-Pesa sends cannot be cancelled from your phone. Here are the right steps to try to get your money back.",
+    category: "M-Pesa & Money",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "There is no cancel button",
+        paragraphs: [
+          "Once you enter your PIN and confirm an M-Pesa send, the money goes straight to the other line. You cannot cancel it from your phone. Act fast and stay polite, because the receiver must agree to send the money back.",
+        ],
+      },
+      {
+        heading: "Call the receiver first",
+        list: [
+          "Call the wrong number and explain what happened.",
+          "Ask the receiver to send the money back and give your name and number.",
+          "Do not send more money or a fee to get your money back.",
+          "Keep the SMS and a screenshot of the transaction.",
+        ],
+      },
+      {
+        heading: "Report to Safaricom",
+        paragraphs: [
+          "If the receiver refuses or cannot be reached, call Safaricom customer care on 100. Give the transaction code, amount, date and the two phone numbers. Safaricom can contact the other line, but it cannot force someone to return money.",
+        ],
+      },
+      {
+        heading: "When it is a scam",
+        paragraphs: [
+          "If the number belongs to a seller who disappeared, report the case at your nearest police station or DCI office and get a police abstract. You can also report to the Communications Authority and Safaricom fraud desk. In future, confirm the number and name on the screen before you enter your PIN.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-mpesa-buy-goods",
+    title: "How to Pay a Till Number with M-Pesa Buy Goods",
+    excerpt: "Most shops, clinics and online sellers take M-Pesa through a till number. Here is how to pay with Buy Goods safely.",
+    category: "M-Pesa & Money",
+    date: "2026-12-05",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What Buy Goods means",
+        paragraphs: [
+          "Buy Goods is the M-Pesa option for paying a till number or a store, such as a supermarket, chemist, restaurant or online shop. Do not use Send Money if the seller gave you a till number, because Send Money goes to a person instead of the business.",
+        ],
+      },
+      {
+        heading: "Steps to pay",
+        list: [
+          "Dial *334# on your Safaricom line.",
+          "Choose M-Pesa and enter your PIN.",
+          "Select Lipa na M-Pesa, then Buy Goods and Services.",
+          "Enter the till number and the amount the seller gave you.",
+          "Check the business name on the screen, then confirm with your PIN.",
+          "Wait for the SMS and show the receipt to the seller.",
+        ],
+      },
+      {
+        heading: "Check before you confirm",
+        paragraphs: [
+          "Always read the business name shown before you enter your PIN. If the name does not match the shop or seller, stop and check the till number. Online sellers should give you the till number on their website or official page, not just in a private message from a new account.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-for-mpesa",
+    title: "How to Register for M-Pesa on Your Safaricom Line",
+    excerpt: "New line or new to M-Pesa? Here is how to activate M-Pesa and keep your account in your own name.",
+    category: "M-Pesa & Money",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "A Safaricom SIM card registered in your own name.",
+          "Your original national ID or passport.",
+          "The phone where the SIM is inserted.",
+        ],
+      },
+      {
+        heading: "How to activate",
+        paragraphs: [
+          "Visit a Safaricom shop or an authorised M-Pesa agent with your ID and phone. The staff will confirm that the line is registered in your name, activate M-Pesa and help you set your PIN. You can also check your line status from the Safaricom app. Choose a PIN that is hard to guess, and never write it where others can see it.",
+        ],
+      },
+      {
+        heading: "If the line is in someone else's name",
+        paragraphs: [
+          "M-Pesa must be in your own name for your safety. If the line was registered by a relative or an agent, visit a Safaricom shop with your ID to change the registration to your name. Avoid buying already-registered lines from strangers, because the original owner may be able to recover it.",
+        ],
+      },
+      {
+        heading: "Stay safe",
+        paragraphs: [
+          "Safaricom staff will never ask for your M-Pesa PIN. Do not share your PIN, OTP code or SIM card with anyone. If your phone is lost, call Safaricom on 100 at once to block the line and your M-Pesa account.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-whatsapp-business",
+    title: "How to Set Up WhatsApp Business for Your Shop",
+    excerpt: "Most Kenyan customers order on WhatsApp. Use the free WhatsApp Business app to look professional and reply faster.",
+    category: "Web & Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why use WhatsApp Business",
+        paragraphs: [
+          "WhatsApp Business is a free app from WhatsApp for businesses. It lets you show your business name, address, opening hours and catalog on your profile. It also gives you quick replies and labels, so you can answer many customers without retyping the same message.",
+        ],
+      },
+      {
+        heading: "Set up your profile",
+        list: [
+          "Download WhatsApp Business from the Google Play Store or App Store.",
+          "Register with a phone number you use for business, and verify the code.",
+          "Enter your business name, category, address, opening hours and a short description.",
+          "Add a clear profile photo or logo and a link to your website.",
+        ],
+      },
+      {
+        heading: "Add your catalog and replies",
+        paragraphs: [
+          "Add your main products with clear photos and prices in the catalog. Set a greeting message and an away message for hours when you are closed. Create quick replies for common questions like price, delivery and location. Use labels to mark new orders, paid orders and delivered orders.",
+        ],
+      },
+      {
+        heading: "Grow with it",
+        paragraphs: [
+          "Put your WhatsApp link on your website, Google Business Profile, Facebook and Instagram. Keep the phone that holds the business number in a safe place, and back up your chats. If you need a website or online shop that connects to your WhatsApp orders, talk to us for a quote.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-create-professional-business-email",
+    title: "How to Create a Professional Business Email (you@yourbusiness.co.ke)",
+    excerpt: "Using a Gmail address for business looks small. Here is how to set up a branded email on your own domain.",
+    category: "Web & Business",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why a branded email matters",
+        paragraphs: [
+          "An address like info@yourbusiness.co.ke shows customers that you are serious and helps them trust your invoices and quotes. Free email addresses get blocked more often and are easier for scammers to copy. You need a domain name and an email service to create branded addresses.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "A domain name, for example yourbusiness.co.ke.",
+          "A mailbox plan from your web host, or a service like Google Workspace or Microsoft 365.",
+          "Access to your domain DNS settings from your registrar or host.",
+        ],
+      },
+      {
+        heading: "Set it up",
+        list: [
+          "Create the mailbox in your hosting or email control panel, for example info@yourbusiness.co.ke.",
+          "Add the DNS records your email provider gives you, such as MX, SPF and DKIM, so mail is delivered and not marked as spam.",
+          "Set a strong password and turn on two-factor authentication.",
+          "Add the account to your phone and computer using the incoming and outgoing server details from your provider.",
+          "Send a test email to a Gmail address and reply to check that both directions work.",
+        ],
+      },
+      {
+        heading: "Use it well",
+        paragraphs: [
+          "Use one address for the owner and shared addresses like info@ and sales@ for the team. Include your phone number, website and physical address in your signature. Check your email daily during working hours so customers get quick replies.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-secure-wordpress-website",
+    title: "How to Secure Your WordPress Website from Hackers",
+    excerpt: "Small business websites are hacked every day. These simple WordPress settings and habits keep your site and customers safe.",
+    category: "Web & Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Keep everything updated",
+        paragraphs: [
+          "Most hacked WordPress sites fall behind on updates. Update WordPress core, your theme and every plugin when a new version is released. Remove plugins and themes you no longer use, because old code is a common way in. Before big updates, take a full backup.",
+        ],
+      },
+      {
+        heading: "Use strong logins",
+        list: [
+          "Use long, unique passwords for every admin account, not your name or 1234.",
+          "Turn on two-factor login for all administrators.",
+          "Delete old or unused user accounts and give the lowest role that each person needs.",
+          "Limit the number of failed login attempts with a security plugin.",
+        ],
+      },
+      {
+        heading: "Protect the site and data",
+        list: [
+          "Install an SSL certificate and keep the site on https.",
+          "Keep automatic daily backups, with one copy off the server.",
+          "Use a reputable host that keeps PHP and the server updated.",
+          "Change default settings and remove the sample page and unused theme files.",
+        ],
+      },
+      {
+        heading: "Watch for trouble",
+        paragraphs: [
+          "Ask your host to set up uptime and malware monitoring. If Google shows a warning on your site, or visitors say it redirects to strange pages, act at once: scan for malware, change all passwords and restore a clean backup. We offer website care plans that handle updates, backups and monitoring for busy owners.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-online-shop-kenya",
+    title: "How to Start an Online Shop in Kenya (Step by Step)",
+    excerpt: "You do not need a big budget to sell online in Kenya. Here are the key steps from product photos to collecting M-Pesa payments.",
+    category: "Web & Business",
+    date: "2026-11-30",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Choose what you will sell",
+        paragraphs: [
+          "Start with a small range of products that you know well and can restock easily. Check the prices your competitors charge, including delivery. Decide early whether you will hold stock or order from suppliers after a customer pays. Pick a name for the shop and check that the name and domain are free.",
+        ],
+      },
+      {
+        heading: "Register the business",
+        paragraphs: [
+          "For most small shops, register a business name with the Business Registration Service on eCitizen and get a KRA PIN. Add a county single business permit from your county office. If you employ staff, register with NSSF and SHA. A registered business helps you open M-Pesa till accounts and take orders from bigger customers.",
+        ],
+      },
+      {
+        heading: "Build the shop",
+        list: [
+          "Register a domain and choose hosting, or use a hosted e-commerce platform.",
+          "Use a platform that supports M-Pesa, such as WooCommerce with an M-Pesa plugin, or another shop builder with mobile money support.",
+          "Take clear, well-lit photos of each product and write short descriptions with the price and sizes or colours.",
+          "Write simple pages for delivery, returns, privacy and contact details.",
+          "Connect your shop to a Paybill or till account so customers get a payment prompt.",
+        ],
+      },
+      {
+        heading: "Delivery and payment",
+        paragraphs: [
+          "Choose a delivery method, such as your own rider in town and a parcel service for other towns. State the delivery fee before the customer pays. For payments, most Kenyan buyers use M-Pesa. Confirm orders by WhatsApp or SMS and send updates when the item is shipped. Protect yourself by checking payment before releasing goods.",
+        ],
+      },
+      {
+        heading: "Get your first customers",
+        paragraphs: [
+          "Create a Google Business Profile and a WhatsApp Business account. Post your products on Facebook, Instagram and TikTok, and ask happy customers for reviews. Keep your stock records simple so you know what to reorder. We build online shops with M-Pesa payments and can help you launch yours.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
