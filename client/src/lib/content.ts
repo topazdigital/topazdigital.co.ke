@@ -9481,6 +9481,916 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-convert-business-name-to-company",
+    title: "How to Convert a Business Name to a Limited Company in Kenya",
+    excerpt: "Growing past a sole proprietorship? You can convert your registered business name into a limited company. Here is how the process works.",
+    category: "Business",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why convert",
+        paragraphs: [
+          "A business name is owned by one person and has no separate legal personality. A limited company is separate from its owners and its shareholders, which makes it easier to bring in partners, open a company bank account, win tenders and limit personal liability. Convert when you want to grow, not only because someone tells you to.",
+        ],
+      },
+      {
+        heading: "Check the name and prepare details",
+        list: [
+          "Do a company name search on the Business Registration Service portal to confirm your preferred name is free.",
+          "Prepare the proposed shareholders, directors, share capital and registered address.",
+          "Have your KRA PIN and the KRA PINs of each director.",
+          "Decide whether you will keep the same business name or register a new one.",
+        ],
+      },
+      {
+        heading: "Apply on eCitizen",
+        paragraphs: [
+          "Log in to [eCitizen](https://www.ecitizen.go.ke), open the Business Registration Service and choose company registration. Fill in the name reservation, company type and director details, then download and sign the forms where required. Upload the signed documents and pay the fee shown. Keep the receipts and the certificate of incorporation safe.",
+        ],
+      },
+      {
+        heading: "Move your assets and accounts",
+        paragraphs: [
+          "A new company is a new legal person, so your business name does not turn into the company automatically. Apply for a new KRA PIN for the company, open a new company bank account and transfer or licence assets such as vehicles or a lease in writing. Update your invoices, licences, suppliers and customers. Tell KRA and county offices about the change so your records match.",
+        ],
+      },
+      {
+        heading: "Close or keep the old registration",
+        paragraphs: [
+          "Ask the Business Registration Service whether to formally cease the old business name once the company is active, and keep proof of the closure. Do not operate both without clear records, because unpaid taxes or debts can follow the old name. Read our guides on [registering a business name](/blog/how-to-register-business-name-kenya) and [filing annual returns](/blog/how-to-file-company-annual-returns-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-small-claims-court-kenya",
+    title: "How to File a Case in the Small Claims Court in Kenya",
+    excerpt: "Owed a small amount of money? The Small Claims Court is faster and simpler than a normal court. Here is the general process.",
+    category: "Business",
+    date: "2026-12-18",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What the court handles",
+        paragraphs: [
+          "The Small Claims Court hears money claims up to the limit set by law, such as unpaid invoices, loans to friends, deposits and small business debts. It uses simple procedures, so many people file without a lawyer. Claims above the limit go to the Magistrate's Court. Confirm the current limit and court stations on the Judiciary website before you file.",
+        ],
+      },
+      {
+        heading: "Try to settle first",
+        paragraphs: [
+          "Send the debtor a written demand by WhatsApp or email and keep a copy. State clearly what is owed, why and by when. Give a short deadline. Many debts are paid once the debtor sees you are serious. If you settle, write a short agreement on how the money will be paid, and keep it signed or confirmed in a message.",
+        ],
+      },
+      {
+        heading: "Prepare your documents",
+        list: [
+          "Your ID and the debtor's name, phone number and address.",
+          "Invoices, receipts, delivery notes or a written agreement.",
+          "The demand message and any reply from the debtor.",
+          "A short statement of what happened, with dates and amounts.",
+          "The filing fee and, where needed, a statement of your claim.",
+        ],
+      },
+      {
+        heading: "File and attend the hearing",
+        paragraphs: [
+          "File your claim at the Small Claims Court registry or through the Judiciary eFiling system. The court gives you a case number and sets a hearing date, and the debtor is served with the claim. Attend every hearing with your original documents. The court hears both sides, encourages settlement and gives a decision. If you win, the court can issue an order that helps you recover the money.",
+        ],
+      },
+      {
+        heading: "After the judgment",
+        paragraphs: [
+          "If the debtor does not pay as ordered, apply to the court for enforcement, such as attachment of goods or salary. Keep receipts for every payment you receive. For larger business disputes, talk to an advocate. Read our guide on [recovering unpaid invoices](/blog/how-to-recover-unpaid-invoices) and [seeking legal aid](/blog/how-to-apply-legal-aid-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-partnership-business-kenya",
+    title: "How to Register a Partnership Business in Kenya",
+    excerpt: "Two or more people running a business together? A partnership is one way to register. Here is what it needs and what to agree on.",
+    category: "Business",
+    date: "2026-12-17",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What a partnership is",
+        paragraphs: [
+          "A partnership is a business owned by two or more people who share profits and losses. It is registered under the Partnership Act at the Business Registration Service. Unlike a limited company, partners are usually personally liable for the debts of the business. Make sure every partner understands this before you register.",
+        ],
+      },
+      {
+        heading: "Agree in writing first",
+        paragraphs: [
+          "Write a partnership agreement before you pay for anything. It should state who contributed what, how profits and losses are shared, who manages the business, how decisions are made, what happens if a partner leaves, falls sick or dies, and how disputes are settled. Our guide on [writing a partnership agreement](/blog/how-to-write-partnership-agreement) shows what to include.",
+        ],
+      },
+      {
+        heading: "Register on eCitizen",
+        list: [
+          "Search and reserve the business name on the Business Registration Service portal.",
+          "Complete the partnership registration form with partners' names, IDs, KRA PINs and addresses.",
+          "State the business activity and the registered address.",
+          "Pay the fee and download the partnership certificate.",
+          "Register the partnership for a KRA PIN and open a bank account in the partnership name.",
+        ],
+      },
+      {
+        heading: "Keep records and file returns",
+        paragraphs: [
+          "Register for the taxes that apply to your activity, such as VAT if your turnover crosses the threshold. Keep a separate bank account and simple books for the business. File the required partnership and income tax returns each year on iTax. Read our guides on [KRA PIN registration](/blog/how-to-get-kra-pin) and [simple bookkeeping](/blog/how-to-keep-simple-bookkeeping).",
+        ],
+      },
+      {
+        heading: "When to change to a company",
+        paragraphs: [
+          "As the business grows or takes on risk, a limited company can protect personal assets. Moving is a new registration, not a simple name change. Read our guide on [converting a business name to a company](/blog/how-to-convert-business-name-to-company) before you decide.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-child-under-sha",
+    title: "How to Register Your Child Under SHA in Kenya",
+    excerpt: "Children need their own SHA registration to get cover. Here is how to add your child as a dependant and what you need.",
+    category: "Health & SHA",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why children must be registered",
+        paragraphs: [
+          "Under the Social Health Authority, every person needs a SHA record, including children. A child is usually registered as a dependant under a parent or guardian who is registered and contributes. Without a SHA record, the child may not get cover at a health facility. Registration is separate from the birth certificate, even though you need the birth certificate to prove the relationship.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "The child's birth certificate and birth certificate number.",
+          "The parent's or guardian's national ID and SHA details and phone number.",
+          "The child's name exactly as it appears on the birth certificate.",
+          "A phone number and email you check often.",
+        ],
+      },
+      {
+        heading: "Add the child as a dependant",
+        paragraphs: [
+          "Log in to the SHA portal at sha.go.ke or use the official SHA app. Open your household or dependants section, choose to add a dependant, and enter the child's details and birth certificate number. Submit the request and wait for confirmation by SMS or email. If the portal does not accept the details, visit a SHA service desk, Huduma Centre or accredited facility for help.",
+        ],
+      },
+      {
+        heading: "Check that it worked",
+        paragraphs: [
+          "Log in again after a day or two and confirm the child appears as a dependant. Take the child's birth certificate and your ID when you visit a health facility until the record is working. Read our guides on [checking SHA status](/blog/how-to-check-sha-status) and [getting a birth certificate](/blog/how-to-get-birth-certificate-kenya).",
+        ],
+      },
+      {
+        heading: "If you or the child needs care",
+        paragraphs: [
+          "Go to an accredited facility and tell the SHA desk that the child is registered. For specialist care you may need a referral, as we explain in [getting an SHA referral](/blog/how-to-get-sha-referral). Keep receipts for any charges and ask the facility to explain them. Report problems to SHA through official channels.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-kpsea-results",
+    title: "How to Check KPSEA Results Online in Kenya",
+    excerpt: "Grade 6 learners get their KPSEA results on the KNEC portal. Here is how to check the results using the index number and birth certificate.",
+    category: "Education & Funding",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What KPSEA is",
+        paragraphs: [
+          "The Kenya Primary School Education Assessment is the national assessment taken by Grade 6 learners at the end of primary school. The results help place learners into junior secondary school and show how well the learner has done. The results are released by KNEC and checked with the learner's index number and birth certificate number or date of birth, depending on what the portal asks.",
+        ],
+      },
+      {
+        heading: "What to have ready",
+        list: [
+          "The learner's KPSEA index number from the school.",
+          "The learner's birth certificate number or date of birth.",
+          "A phone or computer with internet.",
+          "The official KNEC results link, shared by the school or on the KNEC website.",
+        ],
+      },
+      {
+        heading: "Steps to check",
+        list: [
+          "Open the official results portal on the [KNEC website](https://www.knec.ac.ke) or the link shared by the school.",
+          "Enter the index number and the learner's details exactly as given.",
+          "Submit the form and wait for the result to load.",
+          "Screenshot or download the result and keep a printed copy.",
+          "Check the learner's name and details and report errors to the school early.",
+        ],
+      },
+      {
+        heading: "If the portal is busy",
+        paragraphs: [
+          "Results day traffic can slow the portal. Try again later, use a steady connection and avoid sharing the result on social media out of respect for the child. If the index number is missing or the details do not match, talk to the school head teacher, who can follow up with KNEC. Do not pay strangers who promise to change results.",
+        ],
+      },
+      {
+        heading: "After the results",
+        paragraphs: [
+          "Keep the result slip safe for Form One or junior secondary placement. Read our guides on [checking KCSE results](/blog/how-to-check-kcse-results-online) and [transferring a learner to another school](/blog/how-to-transfer-learner-school-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-add-professional-email-signature",
+    title: "How to Add a Professional Email Signature to Your Business Email",
+    excerpt: "A good email signature makes your business look serious. Here is what to include and how to add it in Gmail or Outlook.",
+    category: "Web & Business",
+    date: "2026-12-14",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Keep it short and useful",
+        paragraphs: [
+          "A signature should help the reader contact you, not show off. Use four to five lines: your name, role, business name, phone, website and email. You can add one short tagline. Skip long quotes, big images and many coloured fonts, because they look messy on phones and can send your email to spam.",
+        ],
+      },
+      {
+        heading: "What to include",
+        list: [
+          "Full name and job title.",
+          "Business name and a short line on what you do.",
+          "Phone number and WhatsApp number if different.",
+          "Website link and physical address or town if relevant.",
+          "Email address, and a social media link only if you use it for work.",
+        ],
+      },
+      {
+        heading: "Add it in Gmail",
+        paragraphs: [
+          "Open Gmail on a computer, click the gear icon and open Settings, then See all settings. Scroll to the Signature section, create a new signature and type your details. Set it to appear on new emails and on replies where you want. Save changes, then send yourself a test email to check how it looks on a phone. If you use Google Workspace, your admin can apply a standard signature for everyone.",
+        ],
+      },
+      {
+        heading: "Add it in Outlook",
+        paragraphs: [
+          "In Outlook, open Settings, then Mail, then Compose and reply. Add your signature text, set it as the default for new messages and replies, and save. Send a test email to a friend or yourself. Check that links work and that your logo is small and clear.",
+        ],
+      },
+      {
+        heading: "Use a logo the right way",
+        paragraphs: [
+          "If you add a logo, use a small image around 100 pixels high and keep the file small. Too many images or attachments can make emails go to spam, as we explain in [stopping business emails going to spam](/blog/how-to-stop-business-emails-going-to-spam). Always send a test before you use the signature with customers.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-remove-old-page-google-search",
+    title: "How to Remove an Old Page from Google Search Results",
+    excerpt: "Closed a shop, changed a price or deleted a page? Here is how to get old pages and outdated details out of Google search.",
+    category: "Web & Business",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "First, remove the page itself",
+        paragraphs: [
+          "Google only shows pages it can find on the internet. If the page is still live on your website, Google will keep listing it. So first delete the page, unpublish it, or change the details on it. For a page that has moved, set up a redirect so visitors go to the new page. For a short page, hide it from search engines in your website settings.",
+        ],
+      },
+      {
+        heading: "Ask Google to refresh its index",
+        paragraphs: [
+          "Open [Google Search Console](https://search.google.com/search-console), enter the old page address in the URL inspection tool and click Request indexing. For a page you removed, use the removals tool to hide it from search results for a short time while Google recrawls. You can also use the public Remove Outdated Content tool if you do not manage the website.",
+        ],
+      },
+      {
+        heading: "Update your sitemap",
+        paragraphs: [
+          "If you deleted pages, generate a new sitemap.xml for your website and submit it in Google Search Console. Our guide on [adding your website to Google Search Console](/blog/how-to-add-website-google-search-console) explains how. Check for broken links inside your site that still point to the removed page and fix them.",
+        ],
+      },
+      {
+        heading: "How long it takes",
+        paragraphs: [
+          "Removal is not instant. It can take days or weeks for Google to drop an old page. A temporary removal can last about six months, so make sure the page is truly gone before that time ends. Check by searching site: followed by your page address.",
+        ],
+      },
+      {
+        heading: "Protect your business name",
+        paragraphs: [
+          "If an old page shows wrong prices, closed branches or old phone numbers, update your [Google Business Profile](/blog/how-to-set-up-google-business-profile) too, because customers see that first on Maps. Ask other sites that mention old details to update them.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-stop-business-emails-going-to-spam",
+    title: "How to Stop Your Business Emails from Going to Spam",
+    excerpt: "If customers do not reply, your emails may be landing in spam. Here are the technical and practical fixes that improve delivery.",
+    category: "Web & Business",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Use a real business email address",
+        paragraphs: [
+          "Do not send business emails from a free Gmail or Yahoo address if you have a domain. Set up a professional address such as info@yourbusiness.co.ke. Free addresses are common in bulk scams, so filters are stricter with them. Read our guide on [setting up a domain email](/blog/how-to-set-up-domain-email).",
+        ],
+      },
+      {
+        heading: "Set up email authentication",
+        paragraphs: [
+          "Ask your web host or IT person to add SPF, DKIM and DMARC records to your domain. These records prove that emails from your domain are really from you. Many hosts add SPF and DKIM automatically when you create the email; check with them. After the records are added, wait for a day before testing. You can check the records with free online tools.",
+        ],
+      },
+      {
+        heading: "Write emails that look genuine",
+        list: [
+          "Avoid subject lines in capital letters or words like free, urgent or guaranteed.",
+          "Send text and a few normal links instead of heavy images or flashy designs.",
+          "Do not attach large files; share a link to the document instead.",
+          "Use a clear signature with your real name and business details.",
+          "Send to people who asked to hear from you, and remove those who unsubscribe.",
+        ],
+      },
+      {
+        heading: "Send bulk messages properly",
+        paragraphs: [
+          "If you send newsletters or offers to many people, use a proper email marketing tool with an unsubscribe link. Do not put hundreds of addresses in the To or Bcc field from your normal inbox. Warm up slowly, send in small batches and stop sending to addresses that bounce. Tools like Mailchimp or Brevo show reports on who opened and who marked you as spam.",
+        ],
+      },
+      {
+        heading: "Test and monitor",
+        paragraphs: [
+          "Send test emails to Gmail, Outlook and a company address, and check that they land in the inbox. Ask a few customers if your messages reach them. If your domain is new, give it time to build a good reputation. For emails that still fail, check your [DNS and domain settings](/blog/how-to-connect-domain-to-website) with your host.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-business-blog-wordpress",
+    title: "How to Start a Blog on Your Business Website with WordPress",
+    excerpt: "A blog brings free visitors from Google and builds trust. Here is how to start and run one on your WordPress site.",
+    category: "Web & Business",
+    date: "2026-12-11",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Pick topics your customers search for",
+        paragraphs: [
+          "Write about questions customers ask you before they buy, such as prices, how-to steps, mistakes to avoid and comparisons. Use the same words they use. Keep one topic per post. Do not write about your company only; answer the customer's question first and mention your service at the end.",
+        ],
+      },
+      {
+        heading: "Set up the blog in WordPress",
+        list: [
+          "Make sure permalinks are set to Post name in Settings, Permalinks so each post has a clean link.",
+          "Create a few categories that match your topics, not too many.",
+          "Install one SEO plugin, such as Rank Math or Yoast, and follow its prompts.",
+          "Add a Blog link to your main menu so visitors can find it.",
+          "Use a clean, fast theme you can trust.",
+        ],
+      },
+      {
+        heading: "Write each post properly",
+        paragraphs: [
+          "Use a clear title, short paragraphs and subheadings. Add a photo and describe it in the image alt text. Link to your service pages and to other posts on your site. Add internal links only where they help the reader. Our guide on [writing an SEO blog post](/blog/how-to-write-seo-blog-post) has more detail.",
+        ],
+      },
+      {
+        heading: "Publish and share",
+        paragraphs: [
+          "Publish one useful post every week or every two weeks, and keep going. Share each post on WhatsApp status, Facebook and [Google Business Profile](/blog/how-to-set-up-google-business-profile). Submit your sitemap in Google Search Console so Google finds new posts, as shown in [adding your site to Search Console](/blog/how-to-add-website-google-search-console).",
+        ],
+      },
+      {
+        heading: "Keep the blog healthy",
+        paragraphs: [
+          "Update old posts when prices or rules change, and fix broken links. Back up your site before and after you make changes, as we explain in [backing up a WordPress site](/blog/how-to-backup-wordpress-site). A blog that helps readers week after week brings steady enquiries for years.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-protect-whatsapp-account-hackers",
+    title: "How to Protect Your WhatsApp Account from Hackers",
+    excerpt: "A hacked WhatsApp can cost you money and customers. These simple steps keep your account and your chats safe.",
+    category: "Web & Business",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "How accounts get stolen",
+        paragraphs: [
+          "Most WhatsApp takeovers start with a code. A thief asks for the code sent to your phone, or calls pretending to be support and tells you to read it out. Another trick is a message asking you to scan a QR code or open a link to win a prize. Once someone else registers your number, they can message your contacts and ask for money in your name.",
+        ],
+      },
+      {
+        heading: "Turn on two-step verification",
+        paragraphs: [
+          "Open WhatsApp, go to Settings, then Account, then Two-step verification. Set a PIN you do not use anywhere else and add an email address for recovery. With this on, anyone who tries to register your number needs your PIN too. Do the same for your email account, since email is often the way back into WhatsApp.",
+        ],
+      },
+      {
+        heading: "Simple daily habits",
+        list: [
+          "Never share the six-digit code you receive by SMS or call.",
+          "WhatsApp staff never ask for your code or PIN by message or phone.",
+          "Do not scan QR codes from strangers or open links that promise money.",
+          "Check Settings, Linked devices regularly and log out any device you do not know.",
+          "Keep your phone locked with a PIN or fingerprint and your SIM card protected with a SIM PIN.",
+        ],
+      },
+      {
+        heading: "If your account is taken over",
+        paragraphs: [
+          "Register your number again on your own phone with the SMS code as soon as possible. Then turn on two-step verification again. Tell your contacts by call or another app that your WhatsApp was hacked and not to send money. If the thief changed your number, contact WhatsApp support through the app or website. Report any money loss to the police and your bank or mobile money provider.",
+        ],
+      },
+      {
+        heading: "Protect your business account",
+        paragraphs: [
+          "If you use WhatsApp Business, link it to a verified business email and keep the phone safe. Back up your chats so you can recover them. Read our guides on [setting up WhatsApp Business](/blog/how-to-set-up-whatsapp-business) and [reporting cybercrime](/blog/how-to-report-cybercrime-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-send-money-abroad-kenya",
+    title: "How to Send Money from Kenya to Another Country",
+    excerpt: "Do you need to pay fees, family or a supplier abroad? Here are the safe ways to send money out of Kenya and what to check.",
+    category: "M-Pesa & Money",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Use a licensed provider",
+        paragraphs: [
+          "Only send money through providers licensed by the Central Bank of Kenya, such as banks, licensed remittance companies and approved mobile or online money transfer services. Some people use friends or unlicensed agents to avoid charges, but if the money is lost you have little protection. Ask the provider how the money will arrive, for example straight to a bank account or as cash for pickup.",
+        ],
+      },
+      {
+        heading: "Compare the total cost",
+        paragraphs: [
+          "Look at the exchange rate, the sending fee and any charge the receiver's bank takes. A low fee with a poor exchange rate can cost more than a higher fee with a fair rate. Ask exactly how much the receiver will get in the local currency before you send. Keep the receipt and share the reference number with the receiver.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your national ID or passport.",
+          "Your KRA PIN if you send large or regular amounts for business.",
+          "The receiver's full name as on their bank account, account number, bank name and branch or code.",
+          "For school fees, the school's bank details and the student's name and admission number.",
+          "The reason for the payment, such as family support, school fees or goods.",
+        ],
+      },
+      {
+        heading: "Steps to send",
+        list: [
+          "Choose a licensed provider and open an account or visit a branch.",
+          "Check the exchange rate, fees and how long it will take.",
+          "Enter the receiver's details and check the name twice.",
+          "Pay through the official till, bank account or in-app prompt.",
+          "Keep the confirmation and follow up until the receiver confirms the money has arrived.",
+        ],
+      },
+      {
+        heading: "Avoid scams and stay legal",
+        paragraphs: [
+          "Do not send money for a stranger who promises a job abroad, a lottery win or a business deal you have not checked. Never share your M-Pesa PIN or bank password. Large or frequent transfers may need extra documents under anti-money laundering rules, so keep proof of the source of funds. Read our guides on [opening a dollar account](/blog/how-to-open-dollar-account-kenya) and [spotting loan app scams](/blog/how-to-spot-loan-app-scam).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-open-dollar-account-kenya",
+    title: "How to Open a Dollar Account in Kenya",
+    excerpt: "A foreign currency account helps you save, receive payments from abroad and pay suppliers. Here is how to open one.",
+    category: "M-Pesa & Money",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why open one",
+        paragraphs: [
+          "A dollar account lets you hold US dollars or other foreign currency. It is useful if you receive payment from clients abroad, import goods, save for travel or school fees abroad, or want to protect your money from exchange rate changes. Banks and some licensed digital providers offer personal and business accounts.",
+        ],
+      },
+      {
+        heading: "Compare accounts first",
+        list: [
+          "Minimum opening balance and minimum monthly balance.",
+          "Monthly or annual account fees.",
+          "Charges for receiving and sending money, and for cash deposits or withdrawals.",
+          "Withdrawal limits and whether you can access the money with a card or online.",
+          "Exchange rate difference when you convert to shillings.",
+        ],
+      },
+      {
+        heading: "Documents usually needed",
+        paragraphs: [
+          "For a personal account, carry your national ID or passport, KRA PIN, phone number and proof of address such as a utility bill. You may also need to show the source of funds. For a business account, carry the certificate of registration or incorporation, KRA PIN, a [CR12](/blog/how-to-get-cr12-company), board resolution and directors' IDs. Requirements differ by bank, so confirm before you visit.",
+        ],
+      },
+      {
+        heading: "How to open",
+        list: [
+          "Visit the bank branch or apply online if the bank allows it.",
+          "Fill in the application and sign the mandate.",
+          "Submit the documents and wait for approval.",
+          "Deposit the minimum balance through the official account.",
+          "Register for online banking and get the bank's official contacts for support.",
+        ],
+      },
+      {
+        heading: "Use it wisely",
+        paragraphs: [
+          "Keep records of every deposit and withdrawal, especially for business, because KRA can ask about foreign currency inflows. Watch the fees and the exchange rate, and compare with your shilling account before you convert. To send money abroad, use the bank's official channels or a licensed provider, as explained in [sending money abroad](/blog/how-to-send-money-abroad-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-budget-for-school-fees-kenya",
+    title: "How to Budget for School Fees in Kenya",
+    excerpt: "School fees come every term, and they are easier to handle when you plan ahead. Here is a simple way to budget.",
+    category: "M-Pesa & Money",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know the full cost",
+        paragraphs: [
+          "School costs more than tuition. Write down the full amount for the term or year, including fees, transport, uniform, books, stationery, lunch, trips and exam fees. Add a little extra for price changes. Use the fee structure from the school so your figure is real, not a guess.",
+        ],
+      },
+      {
+        heading: "Work backward from the school date",
+        paragraphs: [
+          "Divide the total by the number of weeks or months before the fees are due. For example, if fees are due in twelve weeks, divide the amount by twelve to get the weekly saving target. If the amount is too high, extend the plan earlier next year or look for ways to spread the payments.",
+        ],
+      },
+      {
+        heading: "Keep fees money separate",
+        list: [
+          "Open a separate savings account or M-Pesa savings pocket for school fees.",
+          "Move the weekly amount on the day you receive income, before daily spending.",
+          "Use a goal name for each child and track the balance.",
+          "Avoid using school fees savings for emergencies; keep a small emergency fund separately.",
+          "Pay fees through the official school channel, such as the school's Paybill or bank account, and keep the receipt.",
+        ],
+      },
+      {
+        heading: "If you fall short",
+        paragraphs: [
+          "Talk to the school early about a payment plan. Many schools allow part payments before the term starts. Ask about bursaries, CDF or county support. Be careful with loans: mobile and bank advances can help, but they are expensive, so check the total cost as we explain in [managing M-Pesa loans](/blog/how-to-manage-mpesa-loans).",
+        ],
+      },
+      {
+        heading: "Pay safely",
+        paragraphs: [
+          "Confirm the school's official account number or Paybill with the bursar before paying. Paying a school fee through M-Pesa is easy, as shown in [paying school fees with M-Pesa](/blog/how-to-pay-school-fees-mpesa). Keep all receipts and confirm the payment is reflected in the school account.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-cybercrime-kenya",
+    title: "How to Report Cybercrime in Kenya",
+    excerpt: "Was your account hacked, or did someone take money using your phone or computer? Save the evidence and report it fast.",
+    category: "DCI & Police",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What counts as cybercrime",
+        paragraphs: [
+          "Cybercrime includes hacking an account or phone, stealing money or data online, fake online shops, mobile money fraud, identity theft, online threats and blackmail, and sharing private photos without consent. Kenya's Computer Misuse and Cybercrimes Act covers these offences. If you were targeted, you can report to the police and get help.",
+        ],
+      },
+      {
+        heading: "Act quickly",
+        list: [
+          "If money was taken, call your bank or mobile money provider first to block the account or SIM and try to stop the payment.",
+          "Change passwords on affected accounts from a safe device and turn on two-factor authentication.",
+          "Take screenshots of messages, profiles, phone numbers, transaction codes and any links.",
+          "Do not delete chats or emails that are evidence, and do not pay the criminal to stop.",
+          "Do not send more money to recover money already lost.",
+        ],
+      },
+      {
+        heading: "Where to report",
+        paragraphs: [
+          "Go to the nearest police station, or the DCI cybercrime unit through its official contacts, and make a written report. Give your ID, your statement, and copies of the evidence. You will get an OB number or reference number and should ask for a police abstract where needed. You can also report to the Communications Authority and the Kenya Computer Incidence Response Team through their official channels.",
+        ],
+      },
+      {
+        heading: "What to write in your statement",
+        paragraphs: [
+          "State clearly what happened, the date and time, what you lost, the names, phone numbers, account numbers or links involved, and what action you have taken. Attach printed screenshots and bank or M-Pesa statements. Keep a copy of the report. Do not exaggerate or leave out details, because it can slow down the investigation.",
+        ],
+      },
+      {
+        heading: "How to protect yourself",
+        paragraphs: [
+          "Use different passwords, turn on [two-factor authentication](/blog/how-to-set-up-two-factor-authentication), check links before you open them and ignore messages that ask for your PIN or code. Read our guides on [spotting fake online shops](/blog/how-to-spot-fake-online-shop-kenya) and [protecting your WhatsApp account](/blog/how-to-protect-whatsapp-account-hackers).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-compare-loan-offers-kenya",
+    title: "How to Compare Loan Offers and Avoid Expensive Debt",
+    excerpt: "Two loans can look the same but cost very different amounts. Here is how to compare offers before you sign.",
+    category: "M-Pesa & Money",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Borrow only when you need to",
+        paragraphs: [
+          "A loan can help you buy stock, pay fees or handle a real emergency. It is not free money. Before you borrow, ask whether you can do without it or save for a short time instead. If the money is for a want or a gamble, do not borrow. Never borrow from one lender to repay another.",
+        ],
+      },
+      {
+        heading: "Check the lender is licensed",
+        paragraphs: [
+          "Banks and digital lenders are regulated by the Central Bank of Kenya. Check the lender's official website and the CBK list of licensed institutions. Avoid lenders who ask for a fee before giving you a loan, who only use personal WhatsApp numbers, or who do not have a physical office or clear company name. Our guide on [spotting loan app scams](/blog/how-to-spot-loan-app-scam) explains the warning signs.",
+        ],
+      },
+      {
+        heading: "Look at the total cost",
+        list: [
+          "The interest rate or monthly fee charged on the amount.",
+          "Processing fees, insurance fees and any other charges.",
+          "The repayment period and how much you pay each week or month.",
+          "The total amount you will repay by the end, not only the instalment.",
+          "Penalties for late payment and charges for early repayment.",
+          "Whether you must give collateral or a guarantor.",
+        ],
+      },
+      {
+        heading: "Ask for a written breakdown",
+        paragraphs: [
+          "Ask the lender to show the total cost in writing before you accept. Compare at least two or three offers side by side: amount received, total repayable, period and instalment. A longer period may lower the monthly instalment but increase the total cost. Choose the offer that fits your income without straining daily needs.",
+        ],
+      },
+      {
+        heading: "Protect yourself after borrowing",
+        paragraphs: [
+          "Pay on time and keep receipts. Do not share your PIN or allow a lender to access your phone contacts or messages, which some apps request. If a lender harasses you or your family, report it to the CBK or the Data Protection Commissioner. Read our guide on [managing M-Pesa loans](/blog/how-to-manage-mpesa-loans).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-negotiate-salary-job-offer-kenya",
+    title: "How to Negotiate Your Salary After a Job Offer",
+    excerpt: "Getting a job offer is a chance to agree on fair pay. Here is how to prepare and what to ask for politely.",
+    category: "Business",
+    date: "2026-12-04",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know the market range",
+        paragraphs: [
+          "Before you name a figure, research what similar roles pay in Kenya by talking to people in the industry, checking job adverts and using salary guides. Think about the full package: basic pay, house or transport allowance, medical cover, bonus, airtime and training. Also know the lowest amount you would accept, based on your rent, transport, food, debts and savings.",
+        ],
+      },
+      {
+        heading: "Let the employer make the first offer",
+        paragraphs: [
+          "In the interview, if asked about pay, you can say that you are open and would like to learn more about the role and range. If the employer insists, give a range based on your research rather than one number. After a written offer comes, read it fully before you reply. It is normal to ask for a day to consider it.",
+        ],
+      },
+      {
+        heading: "Make a clear, polite case",
+        paragraphs: [
+          "Thank the employer for the offer and say you are excited about the role. Then explain your value: skills, results, experience and what you will deliver. Ask for a specific figure and give your reason. For example, based on my experience in handling similar work, I was hoping for a basic salary in the range of a stated amount. Keep it short and professional.",
+        ],
+      },
+      {
+        heading: "Negotiate the whole package",
+        list: [
+          "If basic pay is fixed, ask about transport, airtime, medical cover or a review after probation.",
+          "Ask for the probation period and the conditions for confirmation in writing.",
+          "Clarify working hours, leave days, overtime and remote work rules.",
+          "Ask whether the salary is gross or net, and which deductions apply.",
+          "Confirm the start date and what documents the employer needs.",
+        ],
+      },
+      {
+        heading: "Get it in writing",
+        paragraphs: [
+          "Once you agree, ask for the offer letter or contract to show the new terms before you resign from your current job. Read the contract for notice period, confidentiality and termination terms. Keep a copy. For help preparing for the interview stage, read our guide on [preparing for a job interview](/blog/how-to-prepare-job-interview-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-sell-your-car-kenya",
+    title: "How to Sell Your Car Safely in Kenya",
+    excerpt: "Selling a car is easy to do badly. These steps help you get a fair price, avoid fraud and transfer the logbook correctly.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-03",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Prepare the car and papers",
+        paragraphs: [
+          "Wash the car and fix small things that lower the price, such as a broken mirror or warning light. Gather the logbook, insurance certificate, inspection report where needed, service records and spare key. Check that the car has no outstanding loans or hire purchase agreement. Get a valuation or check similar prices online so your asking price is realistic.",
+        ],
+      },
+      {
+        heading: "Write an honest advert",
+        paragraphs: [
+          "State the make, model, year, mileage, engine size, fuel type, transmission and any known faults. Mention whether it is locally used or imported. Take clear photos in daylight from outside and inside, including the dashboard with the mileage. Share the car's history truthfully, because hiding problems can cancel the sale later.",
+        ],
+      },
+      {
+        heading: "Show the car safely",
+        list: [
+          "Meet buyers in a public place during the day, such as a mall or petrol station.",
+          "Take a friend with you and tell someone where you are going.",
+          "Do not let a buyer take the car alone for a test drive; go with them and check their licence.",
+          "Do not hand over the logbook or keys before the full payment is confirmed.",
+          "Be careful with buyers who offer a deposit and ask to pay the balance later with the car in their hands.",
+        ],
+      },
+      {
+        heading: "Confirm payment before handover",
+        paragraphs: [
+          "Agree on a fair price in writing. Confirm the money in your bank or M-Pesa account before you release the car, keys and logbook. Do not accept a screenshot as proof. Write a simple sale agreement with the buyer's name, ID, phone number, price, date, car registration and mileage, and both sign. Give a receipt for the payment.",
+        ],
+      },
+      {
+        heading: "Transfer the logbook",
+        paragraphs: [
+          "After the sale, complete the transfer of ownership on the NTSA portal or at a TIMS office with the buyer. Make sure the car is removed from your name so you are not blamed for later offences or penalties. Notify your insurer to cancel the cover, and keep a copy of the sale agreement and transfer records. Read our guide on [transferring vehicle ownership](/blog/how-to-transfer-motor-vehicle-ownership).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-design-business-posters-canva",
+    title: "How to Design Simple Business Posters with Canva",
+    excerpt: "You do not need a designer for every flyer. Canva lets you make clean posters and social media images yourself. Here is how.",
+    category: "Web & Business",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Start with a clear message",
+        paragraphs: [
+          "Before you open Canva, write one sentence about what you want the poster to do, such as sell a service, announce a new branch or share a phone number. Pick one main headline, one offer and one action, like Call or WhatsApp us. A poster with too many messages confuses people and gets ignored.",
+        ],
+      },
+      {
+        heading: "Choose the right size",
+        list: [
+          "WhatsApp status and Facebook post: square 1080 by 1080 or portrait 1080 by 1350.",
+          "Poster for printing: A5 or A4 portrait.",
+          "Business card: standard card size with a 3 mm bleed.",
+          "Flyer for a price list: A5, which prints cheaply.",
+        ],
+      },
+      {
+        heading: "Build the design in Canva",
+        list: [
+          "Open canva.com and search for a simple template that fits your industry.",
+          "Change the colours to your brand colours and use at most two or three colours.",
+          "Use one clear font for the headline and one simple font for the details.",
+          "Add your real logo and clear contact details, including your WhatsApp number.",
+          "Leave plenty of empty space so the text is easy to read on a phone.",
+        ],
+      },
+      {
+        heading: "Use good photos and check before printing",
+        paragraphs: [
+          "Use your own photos of your products, staff or premises where possible, because stock photos can look fake. Make sure the photo is sharp and not stretched. Check the spelling of names, prices and phone numbers twice. Preview the poster on your phone and ask a friend to read it before you print or post. For print, download it as PDF Print, not a low-quality image.",
+        ],
+      },
+      {
+        heading: "Share it everywhere",
+        paragraphs: [
+          "Post the image on WhatsApp status, Facebook, Instagram and your [Google Business Profile](/blog/how-to-set-up-google-business-profile). Add it to your website with the right text on the page so search engines can read it. Keep the same colours and style for future posters so people recognise your business. Read our guide on [low-budget marketing](/blog/how-to-market-small-business-low-budget).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-hire-reliable-fundi-kenya",
+    title: "How to Hire a Reliable Fundi or Contractor for Home Work",
+    excerpt: "Roof leaks, wiring or a new wall? Hiring a fundi well saves money and stress. Here is how to choose and manage one.",
+    category: "Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Get a clear scope and quote",
+        paragraphs: [
+          "Describe the work you need in simple terms, such as size, materials and deadline. Ask two or three fundis to look at the site and give a written quote. Compare what is included: labour, materials, transport, disposal of old materials and finishing. The cheapest quote may leave out important work that you pay for later.",
+        ],
+      },
+      {
+        heading: "Check experience and references",
+        list: [
+          "Ask for photos and addresses of recent work you can look at.",
+          "Talk to past clients and ask if the fundi finished on time and fixed problems.",
+          "Confirm the fundi's full name, phone number and where they live or work.",
+          "For electrical or gas work, use someone trained and licensed for that trade.",
+          "For bigger jobs, ask about the fundi's team and supervisor.",
+        ],
+      },
+      {
+        heading: "Put the agreement in writing",
+        paragraphs: [
+          "Write a short agreement on one page: the work to be done, materials, total price, start date, finish date, payment stages and what happens if the work is delayed or poor. Both sides sign or confirm by WhatsApp. Agree in advance on how materials will be bought and how receipts will be kept. For big projects, agree on weekly updates and a simple list of work completed.",
+        ],
+      },
+      {
+        heading: "Pay in stages",
+        paragraphs: [
+          "Do not pay the full amount before work starts. Pay a small deposit for materials, then more when agreed stages are done, and the balance when you are satisfied. Buy expensive materials yourself or pay the supplier directly so you know the quality. Confirm each payment by M-Pesa or bank and keep the receipt. Avoid paying for work you have not seen.",
+        ],
+      },
+      {
+        heading: "Inspect and keep records",
+        paragraphs: [
+          "Check the work at each stage, not only at the end. Keep a written note of defects and ask the fundi to fix them before final payment. If you need legal cover, agree on warranty for the work and ask for the contractor's registration where required, such as with the [NCA](/blog/how-to-register-contractor-nca) for large building works. Read our guide on [getting a building permit](/blog/how-to-apply-building-permit-kenya) before you start major work.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-chama-group-kenya",
+    title: "How to Start and Run a Successful Chama Group in Kenya",
+    excerpt: "A chama helps members save and invest together. Clear rules and records keep it strong and avoid quarrels. Here is how to start.",
+    category: "M-Pesa & Money",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Agree on the purpose",
+        paragraphs: [
+          "Decide why the group exists: saving for a goal, farming, buying stock together, a welfare fund for emergencies or investing in property. A clear purpose helps you choose the right rules. Keep the group small at first, with people you trust and who share the same goal. Most chamas fail because members never agreed on the rules.",
+        ],
+      },
+      {
+        heading: "Write a simple constitution",
+        list: [
+          "Group name, location and purpose.",
+          "How much each member saves and when, such as weekly or monthly.",
+          "What happens when a member pays late or misses payments.",
+          "How loans are given, the limit, interest and repayment period.",
+          "How officers are elected, how long they serve and how money is signed out.",
+          "How the group ends and how savings are shared.",
+        ],
+      },
+      {
+        heading: "Open an official account",
+        paragraphs: [
+          "Do not keep group money in a personal M-Pesa or bank account. Register the group or get the required registration documents, open a group bank account and set it up so two or three officials must approve withdrawals. Use a [Paybill or till](/blog/how-to-request-business-paybill-till) or official account for contributions so every payment has a record. Choose a bank or SACCO with clear group account rules.",
+        ],
+      },
+      {
+        heading: "Keep records and be transparent",
+        paragraphs: [
+          "Keep a cash book, a member savings ledger and a loan record. Give a receipt or SMS for every payment. Read the financial report at every meeting and let members ask questions. Have a different person check the records, and share the bank statement regularly. Regular updates build trust and stop rumours.",
+        ],
+      },
+      {
+        heading: "Grow safely",
+        paragraphs: [
+          "Start small and build a savings buffer before you lend or invest. Check that any institution you put group money in is licensed, as we explain in [joining a SACCO safely](/blog/how-to-join-sacco-safely). Avoid guarantees that promise quick high returns. When the group is ready to invest, get written agreements and legal advice. Read our guide on [investing for beginners](/blog/how-to-start-investing-kenya).",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);

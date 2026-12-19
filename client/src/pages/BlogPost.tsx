@@ -9,6 +9,7 @@ import RichText from "@/components/RichText";
 import { blogPosts, getBlogPost } from "@/lib/content";
 import { officialResources, siteResources } from "@/lib/resources";
 import { autoLink } from "@/lib/autolink";
+import { guideImage, imageCredit } from "@/lib/blogImages";
 import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
 
@@ -67,6 +68,8 @@ export default function BlogPost() {
   const related = [...sameCategory, ...otherPosts].slice(0, 4);
   const officialLinks = officialResources[post.category] || [];
   const shareText = `Check out this guide from Topaz Digital: ${post.title}`;
+  const postImage = guideImage(post.image, post.category);
+  const credit = imageCredit(postImage);
 
   // Add a few contextual internal links inside the text of every guide.
   const usedLinks = new Set<string>([`/blog/${post.slug}`]);
@@ -85,7 +88,7 @@ export default function BlogPost() {
     datePublished: post.date,
     dateModified: post.date,
     articleSection: post.category,
-    image: post.image ? [`${SITE.baseUrl}${post.image}`] : undefined,
+    image: [`${SITE.baseUrl}${postImage}`],
     author: { "@type": "Organization", name: "Topaz Digital", url: SITE.baseUrl },
     publisher: { "@type": "Organization", name: "Topaz Digital", logo: { "@type": "ImageObject", url: `${SITE.baseUrl}/favicon.svg` } },
     mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE.baseUrl}/blog/${post.slug}` },
@@ -93,7 +96,7 @@ export default function BlogPost() {
 
   return (
     <>
-      <SEO title={`${post.title} | Topaz Digital`} description={post.excerpt} keywords={`${post.category}, Kenya, guide, Topaz Digital`} image={post.image} jsonLd={jsonLd} />
+      <SEO title={`${post.title} | Topaz Digital`} description={post.excerpt} keywords={`${post.category}, Kenya, guide, Topaz Digital`} image={postImage} jsonLd={jsonLd} />
 
       <PageHero
         eyebrow={post.category}
@@ -108,15 +111,14 @@ export default function BlogPost() {
         <span className="text-xs font-bold text-navy-500">{formatDate(post.date)}</span>
       </PageHero>
 
-      {post.image && (
-        <section className="pb-4">
-          <div className="container-x">
-            <div className="mx-auto max-w-4xl overflow-hidden rounded-[2rem] border-[6px] border-white bg-brand-50 shadow-soft">
-              <img src={post.image} alt={post.title} className="aspect-[16/8] w-full object-cover" width={1184} height={592} />
-            </div>
+      <section className="pb-4">
+        <div className="container-x">
+          <div className="mx-auto max-w-4xl overflow-hidden rounded-[2rem] border-[6px] border-white bg-brand-50 shadow-soft">
+            <img src={postImage} alt={post.title} className="aspect-[16/8] w-full object-cover" width={1184} height={592} />
           </div>
-        </section>
-      )}
+          {credit && <p className="mx-auto mt-2 max-w-4xl text-right text-[10px] font-semibold text-navy-400">{credit}</p>}
+        </div>
+      </section>
 
       <section className="section bg-white !pt-12">
         <div className="container-x grid gap-10 lg:grid-cols-[1fr_19rem] lg:gap-14">

@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, BookOpen, Clock3, Search, X } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, ChevronLeft, ChevronRight, Clock3, Search, X } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
 import { BlogArt } from "@/components/Graphics";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { blogPosts } from "@/lib/content";
+import { guideImage } from "@/lib/blogImages";
 import { blogApi } from "@/lib/api";
 import { Helmet } from "react-helmet-async";
 
@@ -23,7 +24,7 @@ function toPost(b: any): Post {
     category: b.category || "General",
     date: String(date).slice(0, 10),
     readTime: b.readTime || `${mins} min read`,
-    image: b.image_url || b.image || undefined,
+    image: guideImage(b.image_url || b.image || undefined, b.category || "General"),
     accent: b.accent || "from-brand-600 to-brand-800",
   };
 }
@@ -32,6 +33,18 @@ const staticPosts: Post[] = blogPosts.map((p) => toPost({ ...p, image_url: p.ima
 
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString("en-KE", { day: "numeric", month: "short", year: "numeric" });
+
+const PAGE_SIZE = 13;
+
+function pageList(current: number, total: number): (number | string)[] {
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1);
+  const list: (number | string)[] = [1];
+  if (current > 3) list.push("start-dots");
+  for (let p = Math.max(2, current - 1); p <= Math.min(total - 1, current + 1); p++) list.push(p);
+  if (current < total - 2) list.push("end-dots");
+  list.push(total);
+  return list;
+}
 
 export default function Blog() {
   const [posts, setPosts] = useState<Post[]>(staticPosts);
@@ -42,6 +55,9 @@ export default function Blog() {
   }, []);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All");
+  const [page, setPage] = useState(1);
+  const topRef = useRef<HTMLDivElement>(null);
+  useEffect(() => { setPage(1); }, [query, category]);
   const categories = ["All", ...Array.from(new Set(posts.map((p) => p.category)))];
   const needle = query.trim().toLowerCase();
   const filtered = posts.filter((p) => {
@@ -49,7 +65,15 @@ export default function Blog() {
     const inText = !needle || `${p.title} ${p.excerpt} ${p.category}`.toLowerCase().includes(needle);
     return inCat && inText;
   });
-  const [featured, ...rest] = filtered;
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(page, totalPages);
+  const pagePosts = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+  const [featured, ...rest] = pagePosts;
+  const goToPage = (next: number) => {
+    const target = Math.min(Math.max(1, next), totalPages);
+    setPage(target);
+    topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   return (
     <>
@@ -93,7 +117,7 @@ export default function Blog() {
 
       <section className="section bg-white">
         <div className="container-x">
-          <div className="mb-6 sm:mb-8">
+          <div ref={topRef} className="mb-6 scroll-mt-28 sm:mb-8">
             <div className="relative mx-auto max-w-xl">
               <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-navy-400" />
               <input
@@ -125,6 +149,7 @@ export default function Blog() {
             </div>
             <p className="mt-4 text-center text-xs font-semibold text-navy-500">
               {filtered.length} guide{filtered.length === 1 ? "" : "s"}
+              {totalPages > 1 && <> · Page {currentPage} of {totalPages}</>}
             </p>
           </div>
 
@@ -197,6 +222,41 @@ export default function Blog() {
               </Link>
             ))}
           </div>
+
+          {totalPages > 1 && (
+            <nav aria-label="Guide pages" className="mt-8 flex flex-wrap items-center justify-center gap-1.5 sm:mt-10 sm:gap-2">
+              <button
+                onClick={() => goToPage(currentPage - 1)}
+                disabled={currentPage === 1}
+                className="inline-flex items-center gap-1 rounded-full border border-navy-100 bg-white px-3 py-1.5 text-[11px] font-extrabold text-navy-700 transition hover:border-brand-200 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40 sm:px-4 sm:py-2 sm:text-xs"
+              >
+                <ChevronLeft size={14} /> Prev
+              </button>
+              {pageList(currentPage, totalPages).map((item, idx) =>
+                typeof item === "number" ? (
+                  <button
+                    key={item}
+                    onClick={() => goToPage(item)}
+                    aria-current={item === currentPage ? "page" : undefined}
+                    className={`h-8 min-w-8 rounded-full px-2 text-[11px] font-extrabold transition sm:h-9 sm:min-w-9 sm:px-3 sm:text-xs ${
+                      item === currentPage ? "bg-navy-950 text-white" : "border border-navy-100 bg-white text-navy-600 hover:border-brand-200 hover:text-brand-700"
+                    }`}
+                  >
+                    {item}
+                  </button>
+                ) : (
+                  <span key={`${item}-${idx}`} className="px-1 text-xs font-bold text-navy-400">…</span>
+                )
+              )}
+              <button
+                onClick={() => goToPage(currentPage + 1)}
+                disabled={currentPage === totalPages}
+                className="inline-flex items-center gap-1 rounded-full border border-navy-100 bg-white px-3 py-1.5 text-[11px] font-extrabold text-navy-700 transition hover:border-brand-200 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40 sm:px-4 sm:py-2 sm:text-xs"
+              >
+                Next <ChevronRight size={14} />
+              </button>
+            </nav>
+          )}
         </div>
       </section>
 
