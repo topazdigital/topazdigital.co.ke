@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Clock3, Mail, MapPin, MessageCircle, Phone, Send, ShieldCheck } from "lucide-react";
 import { contactApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
-import { fallbackCyber, fallbackHosting, fallbackServices, getFallbackCyberService, getFallbackProduct, getFallbackService } from "@/lib/fallback";
+import { fallbackCyber, fallbackServices, getFallbackCyberService, getFallbackProduct, getFallbackService } from "@/lib/fallback";
 import { Squiggle } from "@/components/Brand";
 import { ContactArt } from "@/components/Graphics";
 
@@ -14,18 +14,14 @@ export default function Contact() {
   const [searchParams] = useSearchParams();
   const [form, setForm] = useState(emptyForm);
   const [status, setStatus] = useState<"idle" | "sending" | "ok" | "err">("idle");
+  const hostPlan = (searchParams.get("service") || "").startsWith("hosting-") ? (searchParams.get("service") || "").replace("hosting-", "") : "";
 
   useEffect(() => {
     const param = searchParams.get("service");
-    if (!param) return;
+    if (!param || param.startsWith("hosting-")) return;
     let subject = "";
     let detail = "";
-    if (param.startsWith("hosting-")) {
-      const slug = param.replace("hosting-", "");
-      const plan = fallbackHosting.find((h) => h.slug === slug);
-      subject = plan ? `Hosting plan: ${plan.name}` : "Hosting enquiry";
-      detail = plan ? `I am interested in the ${plan.name} hosting plan (KES ${Number(plan.price).toLocaleString()}/${plan.period}).` : "I would like help choosing a hosting plan.";
-    } else {
+    {
       const svc = getFallbackService(param);
       const cy = getFallbackCyberService(param);
       const prod = getFallbackProduct(param);
@@ -42,6 +38,8 @@ export default function Contact() {
     }
     setForm((f) => ({ ...f, subject: f.subject || subject, message: f.message || detail }));
   }, [searchParams]);
+
+  if (hostPlan) return <Navigate to={`/hosting?plan=${encodeURIComponent(hostPlan)}`} replace />;
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();

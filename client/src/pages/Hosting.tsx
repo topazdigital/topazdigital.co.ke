@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Cloud, DatabaseBackup, Headphones, LockKeyhole, MessageCircle, Server, ShieldCheck, Zap } from "lucide-react";
 import { hostingApi } from "@/lib/api";
 import SEO from "@/components/SEO";
@@ -115,10 +115,22 @@ function HostingVisual() {
 export default function Hosting() {
   const [plans, setPlans] = useState<any[]>(fallbackHosting);
   const [buying, setBuying] = useState<any>(null);
+  const [searchParams, setSearchParams] = useSearchParams();
 
   useEffect(() => {
     hostingApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setPlans(d); }).catch(() => {});
   }, []);
+
+  // Old hosting links and shared links open the checkout for that plan.
+  useEffect(() => {
+    const slug = searchParams.get("plan");
+    if (!slug || !plans.length) return;
+    const match = plans.find((h) => h.slug === slug);
+    if (match) setBuying(match);
+    const next = new URLSearchParams(searchParams);
+    next.delete("plan");
+    setSearchParams(next, { replace: true });
+  }, [searchParams, plans, setSearchParams]);
 
   return (
     <>
