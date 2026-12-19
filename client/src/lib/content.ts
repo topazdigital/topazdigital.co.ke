@@ -4531,6 +4531,801 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-file-succession-probate-kenya",
+    title: "How to File a Succession Case and Get a Grant of Representation in Kenya",
+    excerpt: "When a relative dies and leaves property, the family usually needs a grant before banks and lands offices release it. Here is how succession works.",
+    category: "Business",
+    date: "2026-12-19",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why you need a grant",
+        paragraphs: [
+          "A grant of representation, also called letters of administration or probate, is a court order that allows someone to manage and share out the property of a person who died. Banks, land offices, insurers and mobile money services usually ask for it before releasing assets in the dead person's name. A death certificate alone is often not enough.",
+        ],
+      },
+      {
+        heading: "Where the case is filed",
+        paragraphs: [
+          "Succession cases are filed in the High Court or in a Magistrate's court with the right powers, depending on the value of the estate and where the dead person lived. In Muslim families, the case can go to the Kadhi's court. You can file through the Judiciary eFiling portal or at the court registry.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "The death certificate of the deceased.",
+          "The ID or death certificate of the person applying.",
+          "A list of the beneficiaries and their IDs or birth certificates.",
+          "A list of the assets, such as land, vehicles, bank accounts and shares.",
+          "A letter from the chief confirming the family details.",
+          "A written will, if the deceased left one.",
+        ],
+      },
+      {
+        heading: "Steps in the case",
+        list: [
+          "Choose the administrator, usually a spouse, child or close relative the family agrees on.",
+          "Fill in the petition for a grant and attach the documents.",
+          "File the case, pay the court fee and serve the other beneficiaries.",
+          "The court may publish a notice in the Kenya Gazette and give time for objections.",
+          "After the court is satisfied, it issues a grant of representation.",
+          "The administrator collects the assets, then applies for confirmation of the grant before sharing them out.",
+        ],
+      },
+      {
+        heading: "Keep it peaceful and lawful",
+        paragraphs: [
+          "Do not withdraw money or sell land before the grant is confirmed. Deal with family disagreements early, because objections can make the case take longer. A lawyer can help you prepare the papers correctly and avoid delays.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-small-claim-court-kenya",
+    title: "How to File a Small Claim in the Small Claims Court",
+    excerpt: "Someone owes you money and the amount is modest? The Small Claims Court offers a faster and simpler way to recover it.",
+    category: "Business",
+    date: "2026-12-18",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What the Small Claims Court handles",
+        paragraphs: [
+          "The Small Claims Court deals with money claims up to the limit set by law, such as unpaid debts, damaged goods, unpaid rent and breach of simple contracts. Cases are resolved faster than in normal courts, and the process is designed for ordinary people to use without a lawyer.",
+        ],
+      },
+      {
+        heading: "Before you file",
+        list: [
+          "Write down what happened, the dates and the amount owed.",
+          "Collect proof such as agreements, invoices, receipts, chats and M-Pesa messages.",
+          "Send the debtor a final written demand and give them a short time to pay.",
+          "Find the correct name, phone number and address of the person or business you are suing.",
+        ],
+      },
+      {
+        heading: "How to file",
+        list: [
+          "Visit the Small Claims Court registry near you or use the Judiciary online services where available.",
+          "Fill in the statement of claim form with your details and the facts of the claim.",
+          "Attach copies of your evidence and pay the filing fee shown.",
+          "The court serves the claim on the other party and gives a hearing date.",
+          "Attend the hearing and bring your original documents and witnesses.",
+        ],
+      },
+      {
+        heading: "If you win",
+        paragraphs: [
+          "The court may order the other party to pay you. If they still refuse, ask the court how to enforce the decision. Keep every receipt and letter. If your claim is above the limit, you may need to file in a normal court, so check the limit before you file.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-crime-police-station-kenya",
+    title: "How to Report a Crime at a Police Station in Kenya",
+    excerpt: "A crime must be recorded before police can act. Here is how to make a report, get the OB number and keep proof.",
+    category: "DCI & Police",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "In an emergency",
+        paragraphs: [
+          "If someone is in danger or a crime is happening now, call 999, 112 or 911 first. When it is safe, go to the nearest police station or DCI office. You can report at any station, though the case is usually handled by the station or DCI office where the crime happened.",
+        ],
+      },
+      {
+        heading: "When you reach the station",
+        list: [
+          "Tell the officer at the desk what happened, in order and with dates and places.",
+          "Your report must be recorded in the Occurrence Book, known as the OB.",
+          "Ask for the OB number and write it down with the date and station.",
+          "Give your statement and sign it after reading it to check it is correct.",
+          "Ask for a police abstract if you need it for insurance, court or other offices.",
+        ],
+      },
+      {
+        heading: "What to bring",
+        list: [
+          "Your national ID and your phone.",
+          "Any evidence such as photos, videos, chats, receipts and transaction codes.",
+          "Documents about the lost or damaged property, if you have them.",
+        ],
+      },
+      {
+        heading: "Follow up politely",
+        paragraphs: [
+          "Ask how the investigation will proceed and note the officer's name or contact. You can follow up at the station or DCI office and give more evidence. If an officer refuses to record your report, ask to see the station commander or the Officer Commanding Station. Keep all copies and stay calm and truthful.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-make-a-will-kenya",
+    title: "How to Make a Valid Will in Kenya",
+    excerpt: "A written will tells your family how to share your property and can prevent costly court disputes. Here is what makes a will valid.",
+    category: "Business",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why make a will",
+        paragraphs: [
+          "If you die without a valid will, the court and the law decide who inherits your property, and the process can take long. A will lets you choose your beneficiaries and the person who will manage your estate. You can write a will at any time as long as you are of sound mind and over 18.",
+        ],
+      },
+      {
+        heading: "Rules for a valid will",
+        list: [
+          "It must be in writing.",
+          "It must be signed by you, or by someone you ask to sign in front of you.",
+          "It must be signed by at least two witnesses, who also sign in your presence.",
+          "The witnesses must not be beneficiaries, or their spouses, in the same will.",
+          "It should be dated.",
+        ],
+      },
+      {
+        heading: "What to put inside",
+        paragraphs: [
+          "Write your full name and ID, list your property and say who gets it, and name an executor and a guardian for young children if needed. You can leave specific items to specific people and the rest to be shared in a stated way. Sign each page so nobody can change a page later.",
+        ],
+      },
+      {
+        heading: "Keep it safe",
+        paragraphs: [
+          "An advocate can prepare a clean will for you and keep an original copy. Keep another original in a safe place at home or with a trusted person. Tell your executor where the will is. If your property or family changes, update the will with a new one rather than changing pages by hand.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-buy-land-safely-kenya",
+    title: "How to Buy Land in Kenya Without Being Conned",
+    excerpt: "Land fraud is common in Kenya. Follow these checks before you pay even a shilling for a plot or farm.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "6 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Visit the land and check the seller",
+        paragraphs: [
+          "Go to the actual land with someone who knows the area. Confirm the boundaries, access and any people living or farming on it. Meet the seller and check their national ID. Ask neighbours about the land and whether anyone else claims it. Do not rely only on photos or a map.",
+        ],
+      },
+      {
+        heading: "Do an official search",
+        list: [
+          "Do a land search at the lands office or through Ardhisasa to see the registered owner and any debts or restrictions.",
+          "Confirm the parcel number and the title details match the seller's documents.",
+          "Check the survey map and the beacons with a licensed surveyor if you are unsure.",
+          "If the land is agricultural, plan for Land Control Board consent before the sale is complete.",
+        ],
+      },
+      {
+        heading: "Use a written sale agreement",
+        paragraphs: [
+          "Have an advocate prepare or review the sale agreement. It should name the seller and buyer, the parcel number, the price, the deposit, the completion date and what happens if either side fails. Never pay the full price before the transfer is ready. Pay through traceable channels and get a signed receipt each time.",
+        ],
+      },
+      {
+        heading: "Complete the transfer properly",
+        paragraphs: [
+          "Get the Land Control Board consent where needed, pay stamp duty, and complete the transfer at the lands office or Ardhisasa. Only treat the land as yours once the transfer is registered and you receive the updated title or official record. Avoid rushing and avoid anyone who says you can skip the official steps.",
+        ],
+      },
+      {
+        heading: "Red flags",
+        paragraphs: [
+          "Walk away from a seller who refuses a search, pushes you to pay fast, cannot show ID, sells land with a cheap price far below the market, or asks you to pay into a stranger's phone. Fraud can take years to untangle, so take your time.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-land-control-board-consent",
+    title: "How to Apply for Land Control Board Consent in Kenya",
+    excerpt: "Selling or buying agricultural land requires approval from the local Land Control Board. Here is how the application works.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why consent is needed",
+        paragraphs: [
+          "Land that is used for agriculture in Kenya falls under the Land Control Act. A sale, transfer, lease or subdivision of such land needs consent from the Land Control Board for that area. Without consent, the transaction can be declared invalid, so complete it before you pay the full price or take possession.",
+        ],
+      },
+      {
+        heading: "Where to apply",
+        paragraphs: [
+          "Applications go to the Land Control Board of the sub-county or district where the land is located. Forms are available at the area lands office or the County Commissioner's office. The board meets on set dates, usually once a month, so ask for the next sitting date.",
+        ],
+      },
+      {
+        heading: "What to attach",
+        list: [
+          "The completed application form signed by both buyer and seller.",
+          "Copies of the title deed and the land search.",
+          "The sale agreement, where one is already written.",
+          "IDs of the buyer and seller, and the spouse's ID and consent where required.",
+          "The required board fees and receipts.",
+        ],
+      },
+      {
+        heading: "At the board meeting",
+        paragraphs: [
+          "Both parties, and sometimes their spouses, may be asked to attend. The board checks that the sale is genuine and agreed. If it is approved, you get a signed consent which you then take to the lands office with the transfer documents. If it is refused, ask for the reasons and take advice before you continue.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-building-permit-kenya",
+    title: "How to Apply for a Building Permit in Kenya",
+    excerpt: "You cannot put up a house or shop without county approval. Here is the general process from drawings to certificate of occupation.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Start with the county planning office",
+        paragraphs: [
+          "Building plans are approved by the county government where the plot is located. Visit the county planning or physical planning office early with your title deed and a survey plan. Ask for the current requirements, forms and fees, because each county sets its own rules and charges.",
+        ],
+      },
+      {
+        heading: "Get professional drawings",
+        paragraphs: [
+          "The drawings must be prepared and signed by registered professionals, such as an architect, engineer, surveyor or draughtsman, depending on the building. They include the site plan, floor plans, elevations, structural details and drainage. Using a qualified team saves you money later, because rejected plans must be redone.",
+        ],
+      },
+      {
+        heading: "Submit and pay",
+        list: [
+          "Complete the building plan application forms.",
+          "Attach the title deed, land rates clearance and ID or company documents.",
+          "Submit the plans at the county planning office and pay the scrutiny and approval fees.",
+          "Answer any comments from the planners and resubmit corrected plans if needed.",
+          "Collect the approved stamped plans before you start any work.",
+        ],
+      },
+      {
+        heading: "During and after construction",
+        paragraphs: [
+          "Build according to the approved plans. County inspectors may visit the site at stages such as foundation and roofing. Keep the approved plans on site. When the building is complete, apply for a certificate of occupation or compliance, which proves the building meets the approved plans and safety rules and is needed for water, power and some businesses.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-rent-house-safely-kenya",
+    title: "How to Rent a House in Kenya Without Being Conned",
+    excerpt: "Fake agents and double-let houses are a common problem. Check these things before you pay a deposit or rent.",
+    category: "Business",
+    date: "2026-12-11",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "View the house in person",
+        paragraphs: [
+          "Never pay for a house you have not entered and seen with your own eyes. Visit during the day and check water, electricity, security, neighbours and the condition of the house. If the agent says the house is occupied and asks for money before viewing, walk away.",
+        ],
+      },
+      {
+        heading: "Check the owner or agent",
+        paragraphs: [
+          "Ask for the landlord's ID and proof of ownership or a rates statement where possible. If an agent is involved, ask for a written authority from the owner. Ask other tenants in the building whether they pay rent to the same person. A genuine caretaker will not rush you.",
+        ],
+      },
+      {
+        heading: "Sign a written tenancy agreement",
+        list: [
+          "The monthly rent and the date it is due.",
+          "The deposit amount and the conditions for refunding it.",
+          "Who pays for water, electricity, garbage and repairs.",
+          "Notice period for moving out or asking you to leave.",
+          "The landlord's contact and bank or M-Pesa details in the agreement.",
+        ],
+      },
+      {
+        heading: "Pay safely and keep proof",
+        paragraphs: [
+          "Pay through the rent payment channel stated in the agreement and keep every receipt or M-Pesa message. Take photos of the house and a list of items such as keys and meters on the day you move in, signed by both sides. Keep your copy of the agreement safe, and do not pay cash to someone who cannot give an official receipt.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-cv-kenya",
+    title: "How to Write a CV That Gets Interviews in Kenya",
+    excerpt: "Employers spend only seconds on each CV. Here is a simple structure that shows your value and passes online screening.",
+    category: "Business",
+    date: "2026-12-10",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Keep it to one or two pages",
+        paragraphs: [
+          "Employers want a clear, short CV. Write in simple English and use a clean font. Save it as a PDF named with your full name, for example Jane_Wanjiku_CV.pdf. Do not add your ID number, tribe, marital status or religion, because they are not needed for the job.",
+        ],
+      },
+      {
+        heading: "Sections to include",
+        list: [
+          "Your name, phone number and a professional email address.",
+          "A short profile of two or three lines saying what you do and your main strength.",
+          "Work experience with job title, company, dates and what you achieved.",
+          "Education and professional training, with dates.",
+          "Skills that match the job, such as computer skills, languages or driving classes.",
+          "Two or three referees with their title, phone and email, after asking their permission.",
+        ],
+      },
+      {
+        heading: "Show results, not just duties",
+        paragraphs: [
+          "Instead of writing that you handled sales, say how many customers you served or how you improved sales or reduced costs. Use real numbers you can defend. Write your experience from the newest job to the oldest. If you are a fresh graduate, include attachment, volunteer work, school leadership and projects.",
+        ],
+      },
+      {
+        heading: "Tailor it for each job",
+        paragraphs: [
+          "Read the job advert and use the same key words for skills and tasks that you truly have. This helps both the human reader and online applicant tracking systems. Check spelling and dates twice, and ask a friend to read it once before you send it.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-prepare-job-interview-kenya",
+    title: "How to Prepare for a Job Interview in Kenya",
+    excerpt: "A good interview needs practice, research and the right documents. Use these steps to walk in confident.",
+    category: "Business",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Know the employer and the job",
+        paragraphs: [
+          "Read the job advert again and look up the company website and social pages. Learn what they sell, who their customers are and what the role does. Prepare two or three examples from your past work or studies that show you can do the job. Even a small example from school, church, volunteer work or a family business counts.",
+        ],
+      },
+      {
+        heading: "Practice common questions",
+        list: [
+          "Tell us about yourself.",
+          "Why do you want this job and this company?",
+          "Tell us about a problem you solved or a time you worked in a team.",
+          "What is your weakness, and what are you doing about it?",
+          "Where do you see yourself in three to five years?",
+        ],
+      },
+      {
+        heading: "Prepare what to carry",
+        paragraphs: [
+          "Take printed copies of your CV, your original certificates, your ID and any licence or portfolio needed for the role. Know the exact location and plan to arrive 15 to 20 minutes early. Dress neatly and switch off your phone before you enter. Greet the interviewer and sit when asked.",
+        ],
+      },
+      {
+        heading: "Ask and follow up",
+        paragraphs: [
+          "At the end, ask one or two sensible questions about the role, the team or training. Do not ask about salary first unless the interviewer raises it. After the interview, a short thank-you message on email or WhatsApp is fine. If you do not get the job, ask politely for feedback so you can improve.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-avoid-fake-job-scam-kenya",
+    title: "How to Avoid Fake Job Adverts and Recruitment Scams",
+    excerpt: "Fake recruiters ask for money to get you a job. Learn the warning signs so you do not lose money or your documents.",
+    category: "Business",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "A real job does not cost you money",
+        paragraphs: [
+          "Employers pay wages to workers, not the other way round. Anyone who asks for a fee for registration, training, background checks, medical tests, uniforms or to secure a vacancy is a red flag. Only use accredited hospitals and approved training providers when a genuine employer asks for such services, and always verify.",
+        ],
+      },
+      {
+        heading: "Check the employer",
+        list: [
+          "Look for the vacancy on the company's official careers page or verified social page.",
+          "Check that the recruiter's email uses the company domain, not a free Gmail address.",
+          "Search the company name, phone number and address online for complaints.",
+          "Ask where the interview will take place. Be careful with interviews only on WhatsApp or at a private house.",
+        ],
+      },
+      {
+        heading: "Protect your private documents",
+        paragraphs: [
+          "Do not send your national ID, KRA PIN, bank details, or photos of your certificates before you meet a real employer. Never share M-Pesa PINs or pay for a supposed visa or job abroad through an agent who contacts you on social media. Verify foreign jobs with the National Employment Authority and licensed agencies.",
+        ],
+      },
+      {
+        heading: "If you are targeted",
+        paragraphs: [
+          "Stop sending money or documents as soon as you notice a problem. Report the person to the platform, the police or DCI with their number, account details and chats. Warn friends in job groups so they do not fall for the same advert. Real employers never demand payment to give you an offer letter.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-freelancing-kenya",
+    title: "How to Start Freelancing in Kenya and Find Your First Clients",
+    excerpt: "You can earn from writing, design, coding, bookkeeping or tutoring from home. Here are the basic steps to start professionally.",
+    category: "Web & Business",
+    date: "2026-12-07",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Pick one skill and get good at it",
+        paragraphs: [
+          "Choose a service you can deliver well, such as graphic design, web design, content writing, social media management, data entry, video editing or accounting. Learn the tools, practice on real projects and ask for honest feedback. You do not need every skill, just one that customers will pay for.",
+        ],
+      },
+      {
+        heading: "Build a simple portfolio",
+        list: [
+          "Make a one-page website or a PDF with samples of your best work.",
+          "Use practice projects if you have not had paying clients yet.",
+          "Create profiles on trusted freelance platforms and on LinkedIn.",
+          "Ask happy clients for short written reviews and permission to show the work.",
+        ],
+      },
+      {
+        heading: "Price and get paid properly",
+        paragraphs: [
+          "Set a price per project or per hour that covers your time, tools and internet. Do not work for free beyond a small sample. Agree on the scope, number of revisions, deadline and payment terms in writing before you start. Ask for a deposit, often half for new clients, and deliver final files after full payment.",
+        ],
+      },
+      {
+        heading: "Find clients and stay legal",
+        paragraphs: [
+          "Tell your network what you do, share your work online and contact small businesses that need your service. Register a business name with eCitizen when income grows, keep records of all payments and declare your income for tax. Separate your business money from personal spending. Be reliable and reply on time; most new work comes from referrals.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-paid-foreign-clients-kenya",
+    title: "How to Receive Payments from Foreign Clients in Kenya",
+    excerpt: "Working for clients abroad? Here are the main ways to get paid, compare fees and stay on the right side of KRA.",
+    category: "Web & Business",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Agree on the payment method first",
+        paragraphs: [
+          "Before you start work, agree with the client on how you will be paid, the currency and who pays the transfer fees. Get a simple written contract with the scope, amount, deadline and payment dates. For larger jobs, ask for a deposit before starting and the balance before sending final files.",
+        ],
+      },
+      {
+        heading: "Common ways to receive money",
+        list: [
+          "Freelance platforms such as Upwork or Fiverr, which hold the funds and pay out to your account.",
+          "Online wallets and money transfer services like PayPal, Payoneer or Wise, depending on what is available for Kenyan users.",
+          "Direct bank transfer to your bank in Kenya, using the SWIFT code and your account details.",
+          "Mobile money only for small payments from clients who have a Kenyan line.",
+        ],
+      },
+      {
+        heading: "Compare fees before you choose",
+        paragraphs: [
+          "Check the receiving fee, the exchange rate margin and how long the money takes to arrive. A service with no fee may give a poor exchange rate. Withdraw in larger amounts to reduce fixed fees. Keep your bank or wallet documents ready for verification, because limits apply until your account is confirmed.",
+        ],
+      },
+      {
+        heading: "Keep records and pay tax",
+        paragraphs: [
+          "Download your statements every month and keep invoices for every job. Income from foreign clients is taxable in Kenya, so declare it in your KRA return. If you earn often, register a business name and keep a separate bank account. Be careful with clients who ask for refunds before paying or who want you to work without a deposit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-food-handler-medical-certificate",
+    title: "How to Get a Food Handler Medical Certificate in Kenya",
+    excerpt: "Anyone who handles food for sale needs a public health certificate. Here is how the medical test and certificate work.",
+    category: "Health & SHA",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Who needs it",
+        paragraphs: [
+          "Cooks, waiters, hotel staff, butcher workers, food vendors, supermarket food handlers and anyone who prepares or serves food for the public must have a valid food handler medical certificate. County public health officers ask for it during inspections and when issuing or renewing a food business permit.",
+        ],
+      },
+      {
+        heading: "Where to go",
+        paragraphs: [
+          "Visit the public health office in your county or sub-county to get the application form and the list of approved facilities for the medical test. The test checks whether you carry germs that can spread through food. It may include stool and blood samples and a chest check. Bring your national ID and passport photos.",
+        ],
+      },
+      {
+        heading: "Steps to get the certificate",
+        list: [
+          "Pay the public health fee at the county revenue office and keep the receipt.",
+          "Take the form and receipt to the designated health facility for the medical test.",
+          "Collect the results when they are ready.",
+          "Return the results to the public health office for the certificate.",
+          "Collect the certificate and give a copy to your employer or keep it at the food business.",
+        ],
+      },
+      {
+        heading: "If you test positive",
+        paragraphs: [
+          "A positive result does not always stop you working forever. The health officer will guide you on treatment and when to be retested. Do not buy a certificate from the street or from an agent, because fake certificates are a serious offence and put customers at risk. Check the renewal date and apply again before it expires.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-scholarship-kenya",
+    title: "How to Apply for a Scholarship in Kenya",
+    excerpt: "Scholarships can cover school, college or university costs. Learn where to look and how to prepare a winning application.",
+    category: "Education & Funding",
+    date: "2026-12-04",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Where scholarships come from",
+        paragraphs: [
+          "Scholarships in Kenya come from county governments, companies, foundations, religious organisations, development partners and universities. Some cover full fees and living costs, while others pay part of the fees. Look for adverts on county websites, school notice boards, official company pages and trusted education portals.",
+        ],
+      },
+      {
+        heading: "Check if you qualify",
+        list: [
+          "Read the eligibility rules, such as age, county, course, grade or family income.",
+          "Note the required documents and the deadline.",
+          "Check whether the scholarship is for school, TVET, undergraduate or postgraduate study.",
+          "Confirm that the application is free unless the official advert says otherwise.",
+        ],
+      },
+      {
+        heading: "Prepare a strong application",
+        paragraphs: [
+          "Collect your result slips, admission letter, fee structure, ID or birth certificate, and a letter from your school or local leader. Write a clear personal statement about your background, results, goals and why you need the support. Be honest and specific. Ask a teacher or mentor to read your essay and check for spelling mistakes.",
+        ],
+      },
+      {
+        heading: "Submit on time and follow up",
+        paragraphs: [
+          "Send your application before the deadline and keep a copy of everything you submitted. If shortlisted, prepare for an interview and bring original documents. Never pay a person who promises to secure a scholarship for you. Keep applying to several genuine opportunities, because competition is high.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-business-name-kenya",
+    title: "How to Choose a Good Business Name in Kenya",
+    excerpt: "Your business name is the first thing customers remember. Pick one that is easy, legal and available online.",
+    category: "Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Make it easy to say and spell",
+        paragraphs: [
+          "A good name is short, easy to pronounce and easy to spell when someone hears it on the phone or radio. Avoid long names, strange spellings and numbers that confuse customers. Test the name by saying it aloud and asking a few people to write it down without help.",
+        ],
+      },
+      {
+        heading: "Check that the name is free",
+        list: [
+          "Search the name on the eCitizen Business Registration Service name search.",
+          "Check the domain, for example yourname.co.ke, and the social media handles on Facebook, Instagram and TikTok.",
+          "Search Google to see if another business in your field already uses a similar name or trademark.",
+          "Avoid names that copy a famous brand or suggest you are part of a government office.",
+        ],
+      },
+      {
+        heading: "Think about growth",
+        paragraphs: [
+          "Do not pick a name that limits you to one product or one town if you plan to expand. A name like a personal name is fine for a law firm or salon, while a general name works better for a shop that may add products later. Keep it simple and professional.",
+        ],
+      },
+      {
+        heading: "Register and protect it",
+        paragraphs: [
+          "Reserve the name on eCitizen, register your business name or company, and get your KRA PIN. Register the matching domain name early. If you plan to build a strong brand, consider registering a trademark with KIPI. Use the same name on your signboard, invoice, WhatsApp Business profile and website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-website-ssl-security",
+    title: "How to Check If Your Website Is Secure (HTTPS and SSL)",
+    excerpt: "Visitors trust a site with a padlock and warn against one without it. Here is how to check your SSL and fix common problems.",
+    category: "Web & Business",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What SSL does",
+        paragraphs: [
+          "An SSL certificate encrypts the data between your website and a visitor's browser. It makes the address start with https and shows a padlock. Without it, browsers mark your site as Not secure, and customers may fear paying or sending their details.",
+        ],
+      },
+      {
+        heading: "How to check",
+        list: [
+          "Open your website and look at the address bar for https and the padlock.",
+          "Click the padlock and view the certificate details and expiry date.",
+          "Check pages with forms, cart or login, because they need SSL most.",
+          "Use a free online SSL test tool to find errors and expiring certificates.",
+        ],
+      },
+      {
+        heading: "How to get SSL",
+        paragraphs: [
+          "Most hosting panels today offer free SSL certificates such as Let's Encrypt, or include SSL in the plan. Ask your host or install it from your control panel. A paid certificate with warranty is also fine for online shops. Set the site to redirect all visitors to the https version.",
+        ],
+      },
+      {
+        heading: "Fix mixed content",
+        paragraphs: [
+          "If the padlock is missing on some pages, the page may load images, scripts or styles over http instead of https. This is called mixed content. Update the links in your website or database and use a plugin to fix the remaining ones. Check again after a day and make sure your SSL renews automatically before it expires.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-speed-up-wordpress-website",
+    title: "How to Make Your WordPress Website Faster",
+    excerpt: "Slow sites lose customers and rank lower on Google. These practical steps speed up most small business WordPress sites.",
+    category: "Web & Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Measure first",
+        paragraphs: [
+          "Test your home page and a product or service page with Google PageSpeed Insights. It shows a score for phones and computers and tells you what to fix. Save the results so you can compare after your changes. Most visitors in Kenya use phones and mobile data, so focus on the phone score first.",
+        ],
+      },
+      {
+        heading: "Reduce image size",
+        paragraphs: [
+          "Large photos are the main reason many websites are slow. Resize images to the size they display on the page, compress them and use WebP format where possible. Add lazy loading so images below the first screen load only when needed. Do not upload a 5 MB phone photo straight to your website.",
+        ],
+      },
+      {
+        heading: "Use caching and good hosting",
+        list: [
+          "Install a caching plugin and enable page cache and browser cache.",
+          "Minify CSS and JavaScript and combine files where your plugin allows.",
+          "Delete unused plugins and themes, and keep the rest updated.",
+          "Use a quality host with enough memory and a current PHP version.",
+          "Consider a content delivery network if many visitors come from other countries.",
+        ],
+      },
+      {
+        heading: "Test after each change",
+        paragraphs: [
+          "Change one thing at a time and test the site on a phone. Clearing cache may be needed before you see improvements. Do not install several caching plugins together, because they can conflict and break pages. If you are not sure, ask your developer or host for help before making big changes.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-used-car-before-buying",
+    title: "How to Check a Used Car Before You Buy It in Kenya",
+    excerpt: "A cheap used car can become an expensive problem. Do these checks on the papers, the history and the engine before you pay.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check the papers and seller",
+        list: [
+          "Match the seller's national ID with the name on the logbook.",
+          "Ask for the original logbook and check the chassis and engine numbers against the vehicle.",
+          "Run an NTSA service check or inspection to see the vehicle record and any issues.",
+          "Confirm there is no loan, court order or ownership dispute on the car.",
+        ],
+      },
+      {
+        heading: "Take a mechanic",
+        paragraphs: [
+          "Do not judge a car by how clean it looks. Take a trusted mechanic for a test drive and inspection. Check the engine, gearbox, suspension, tyres, air conditioning, electricals and whether the body has been repainted after an accident. Ask to see the service records and check the mileage history.",
+        ],
+      },
+      {
+        heading: "Test drive properly",
+        paragraphs: [
+          "Drive on different roads, including a rough road and a slope if possible. Listen for strange noises, check for smoke, test the brakes and steering, and try all the switches. Start the engine when it is cold, because some problems only show then. Ask the seller to let the inspection happen on a garage lift.",
+        ],
+      },
+      {
+        heading: "Pay and transfer safely",
+        paragraphs: [
+          "Agree the price in writing and use a sale agreement. Pay through the bank or traceable M-Pesa and get a receipt. Never pay before you have verified the logbook and the car. After the sale, complete the ownership transfer on the NTSA portal and get a new logbook in your name. Buy the right insurance before you drive it home.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-claim-car-insurance-accident-kenya",
+    title: "How to Claim Car Insurance After an Accident in Kenya",
+    excerpt: "Had an accident? Your actions in the first hours and days decide whether your insurance claim is paid.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Safety first at the scene",
+        paragraphs: [
+          "Stop and check if anyone is hurt. Call 999, 112 or 911 for an ambulance and police if there are injuries or serious damage. Do not move a badly damaged vehicle unless it blocks traffic. Take photos of the vehicles, plates, damage, road and surroundings. Exchange names, phone numbers and insurance details with the other driver.",
+        ],
+      },
+      {
+        heading: "Report to police and your insurer",
+        list: [
+          "Report the accident at the nearest police station and get a police abstract.",
+          "Call your insurer or agent as soon as possible, usually within 24 hours.",
+          "Give the insured car's registration, your policy number and what happened.",
+          "Ask what documents they need and whether an assessor will inspect the car.",
+        ],
+      },
+      {
+        heading: "Do not admit fault or settle by yourself",
+        paragraphs: [
+          "Do not admit blame at the scene or agree to pay the other side privately before your insurer advises you. Do not let a stranger take your car to a garage you do not know. Follow the insurer's instructions for towing and assessment. Take photos and keep receipts for any money you spend after the accident.",
+        ],
+      },
+      {
+        heading: "Complete the claim papers",
+        paragraphs: [
+          "Fill in the claim form with correct details and attach the police abstract, your ID, driving licence, logbook and photos. If the car is written off or the repair quote is high, ask the assessor to explain the decision. Follow up with the insurer in writing and keep copies of all letters and messages. If the claim is delayed unfairly, ask your agent for the complaints process.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
