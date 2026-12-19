@@ -5,7 +5,9 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { BlogArt } from "@/components/Graphics";
+import RichText from "@/components/RichText";
 import { blogPosts, getBlogPost } from "@/lib/content";
+import { officialResources, siteResources } from "@/lib/resources";
 import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
 
@@ -59,7 +61,10 @@ export default function BlogPost() {
     );
   }
 
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  const sameCategory = blogPosts.filter((p) => p.slug !== post.slug && p.category === post.category);
+  const otherPosts = blogPosts.filter((p) => p.slug !== post.slug && p.category !== post.category);
+  const related = [...sameCategory, ...otherPosts].slice(0, 4);
+  const officialLinks = officialResources[post.category] || [];
   const shareText = `Check out this guide from Topaz Digital: ${post.title}`;
 
   const jsonLd = {
@@ -114,19 +119,56 @@ export default function BlogPost() {
                   </h2>
                 )}
                 {s.paragraphs?.map((p: any, j: number) => (
-                  <p key={j} className="mt-3 text-base leading-relaxed text-navy-700">{p}</p>
+                  <p key={j} className="mt-3 text-base leading-relaxed text-navy-700"><RichText text={p} /></p>
                 ))}
                 {s.list && (
                   <ul className="mt-4 space-y-2.5">
                     {s.list.map((item: any) => (
                       <li key={item} className="flex items-start gap-2.5 text-base leading-relaxed text-navy-700">
-                        <CheckCircle2 size={18} className="mt-1 shrink-0 text-topaz-500" /> {item}
+                        <CheckCircle2 size={18} className="mt-1 shrink-0 text-topaz-500" /> <span><RichText text={item} /></span>
                       </li>
                     ))}
                   </ul>
                 )}
               </div>
             ))}
+
+            <div className="mt-10 rounded-2xl border border-navy-100 bg-brand-50/60 p-5">
+              <h2 className="font-display text-lg font-extrabold text-navy-950">Useful links</h2>
+              <div className="mt-4 grid gap-6 sm:grid-cols-2">
+                <div>
+                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-navy-500">Related guides</p>
+                  <ul className="mt-2.5 space-y-2">
+                    {related.map((r) => (
+                      <li key={r.slug}>
+                        <Link to={`/blog/${r.slug}`} className="text-sm font-semibold leading-snug text-brand-700 underline decoration-brand-300 underline-offset-2 transition hover:text-brand-900">
+                          {r.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-[11px] font-extrabold uppercase tracking-wide text-navy-500">Official websites and tools</p>
+                  <ul className="mt-2.5 space-y-2">
+                    {officialLinks.map((l) => (
+                      <li key={l.url}>
+                        <a href={l.url} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold leading-snug text-brand-700 underline decoration-brand-300 underline-offset-2 transition hover:text-brand-900">
+                          {l.label}
+                        </a>
+                      </li>
+                    ))}
+                    {siteResources.map((l) => (
+                      <li key={l.url}>
+                        <Link to={l.url} className="text-sm font-semibold leading-snug text-brand-700 underline decoration-brand-300 underline-offset-2 transition hover:text-brand-900">
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
 
             <div className="mt-10 rounded-2xl border-l-4 border-topaz-500 bg-topaz-50/70 p-5 text-sm leading-relaxed text-navy-700">
               <strong className="font-extrabold text-navy-950">Good to know:</strong> Government fees, requirements and portal steps can change. Confirm the current details before you pay, or ask us on WhatsApp and we will check for you.

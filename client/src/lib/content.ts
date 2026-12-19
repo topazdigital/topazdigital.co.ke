@@ -7674,6 +7674,925 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-pay-school-fees-mpesa",
+    title: "How to Pay School Fees via M-Pesa Safely",
+    excerpt: "Most schools collect fees through a Paybill number and a student account number. Follow these steps so your payment is received and you have proof.",
+    category: "M-Pesa & Money",
+    date: "2026-12-19",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Get the correct details from the school",
+        paragraphs: [
+          "Ask the school for its official Paybill or till number and the account number format for each student. Many schools use the student's admission number as the account number. Confirm the details from the school office, the official school website or a notice signed by the school. Do not rely on a number sent by a stranger in a WhatsApp group.",
+        ],
+      },
+      {
+        heading: "Pay with Paybill on M-Pesa",
+        list: [
+          "Dial *334# on your Safaricom line.",
+          "Choose M-Pesa, enter your PIN and select Lipa na M-Pesa.",
+          "Choose Pay Bill, then enter the school's business number.",
+          "Enter the student's admission number as the account number.",
+          "Enter the amount and read the name on the screen before you confirm.",
+          "Confirm with your PIN and wait for the SMS with the transaction code.",
+        ],
+      },
+      {
+        heading: "Keep proof and follow up",
+        paragraphs: [
+          "Save the M-Pesa SMS, take a screenshot and show it to the school accounts office. Ask for a stamped receipt or an official acknowledgement, and check that the payment appears in the fee statement. If the school uses an online portal, log in and confirm that the balance has gone down. For a bank payment, use the school's official account details and keep the bank slip.",
+        ],
+      },
+      {
+        heading: "If the payment is missing at school",
+        paragraphs: [
+          "Give the school the transaction code, amount, date and the full phone number used. The school or bursar can check the Paybill statement from the bank. If the money went to the wrong number, ask the school for a letter and contact Safaricom customer care on 100 with the transaction code. Do not pay twice until the first payment has been traced.",
+        ],
+      },
+      {
+        heading: "Avoid school fee scams",
+        paragraphs: [
+          "Be careful with messages saying a school account has changed and asking you to send money to a new number. Call the school before you pay. Do not send money to a teacher's personal line unless the school confirms in writing that this is allowed. Read more about [spotting M-Pesa scams](/blog/how-to-spot-mpesa-scam) and [paying Paybill numbers](/blog/how-to-pay-paybill-mpesa).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-mpesa-ratiba",
+    title: "How to Set Up and Cancel M-Pesa Ratiba (Standing Order)",
+    excerpt: "M-Pesa Ratiba sends fixed payments on a schedule, such as rent or school fees. Here is how to set it up and stop it safely.",
+    category: "M-Pesa & Money",
+    date: "2026-12-18",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What M-Pesa Ratiba does",
+        paragraphs: [
+          "M-Pesa Ratiba is a standing order that moves a set amount from your M-Pesa balance on a chosen date. You can pay a Paybill, a till number or a phone number, for example rent every month on the fifth. It saves you from remembering to pay each time, but the money must be in your M-Pesa balance on the day.",
+        ],
+      },
+      {
+        heading: "Set it up",
+        list: [
+          "Open the M-Pesa app or dial *334# and open the Ratiba or standing order option.",
+          "Choose to pay a Paybill, till or phone number and enter the details.",
+          "Enter the amount and the account number if the receiver uses one.",
+          "Choose the start date and the frequency, such as weekly or monthly.",
+          "Check the summary carefully, then confirm with your M-Pesa PIN.",
+        ],
+      },
+      {
+        heading: "Before the payment date",
+        paragraphs: [
+          "Make sure your M-Pesa balance is enough before the set date. If the balance is low, the payment may fail and you may be charged a small fee or miss the payment. Check the SMS you get after each attempt. Keep a copy of the first successful payment and compare it with the amount agreed with the receiver.",
+        ],
+      },
+      {
+        heading: "Change or cancel it",
+        paragraphs: [
+          "Open the Ratiba menu in the M-Pesa app or USSD and view your active standing orders. Choose the one you want, then edit it or cancel it. Cancel with enough time before the next payment date. If you cancelled because the landlord or school changed accounts, confirm the new details in writing before you create a new Ratiba.",
+        ],
+      },
+      {
+        heading: "When things go wrong",
+        paragraphs: [
+          "If money is deducted twice, check your statement in the [M-Pesa app](/blog/how-to-use-mpesa-app) and call Safaricom on 100 with the codes. If you changed your phone number, cancel your old Ratiba before the old line is switched off. Never set up a Ratiba for a person you do not trust, and never share your PIN.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-dispute-crb-listing",
+    title: "How to Dispute a Wrong Entry on Your CRB Report",
+    excerpt: "A wrong listing at a credit reference bureau can block your loan. You can dispute it for free. Here is the process.",
+    category: "M-Pesa & Money",
+    date: "2026-12-17",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "First get your credit report",
+        paragraphs: [
+          "Credit reference bureaus in Kenya are licensed by the Central Bank of Kenya. You can request a free or low-cost report from the licensed bureaus, such as TransUnion, Metropol and Creditinfo. The report lists your loans and any negative listings. Check every entry for wrong amounts, wrong dates, loans you never took, or a debt already paid. See our guide on [checking your CRB status](/blog/how-to-check-crb-status-kenya).",
+        ],
+      },
+      {
+        heading: "Talk to the lender first",
+        paragraphs: [
+          "If the listing comes from a bank, SACCO or mobile lender you know, ask them to correct it. Bring your payment receipts or statements showing the loan was paid or is up to date. Ask for a written confirmation that they will update the bureau. Many errors are fixed fastest by the lender that sent the data.",
+        ],
+      },
+      {
+        heading: "File a formal dispute with the bureau",
+        list: [
+          "Write a short letter or email to the bureau that holds the wrong listing.",
+          "Give your full name, ID number, phone number and the report reference.",
+          "List each entry you dispute and explain why it is wrong.",
+          "Attach proof such as payment receipts, loan clearance letters and statements.",
+          "Keep a copy of the dispute and note the date you filed it.",
+        ],
+      },
+      {
+        heading: "If the error is not fixed",
+        paragraphs: [
+          "If the bureau or lender does not correct a clear error, you can complain to the Central Bank of Kenya using the official complaints channel on the [CBK website](https://www.centralbank.go.ke). Explain what you disputed, attach your documents and the replies you received. You can also visit a CBK office for help. Keep all records until the report is clean.",
+        ],
+      },
+      {
+        heading: "Protect your credit record",
+        paragraphs: [
+          "Pay loans on time, keep mobile loans small and avoid borrowing from many lenders at once. Check your report at least once a year and after clearing a big loan. Do not pay an agent to remove a genuine listing, because genuine bad records cannot be deleted for a fee. Only errors and paid debts can be corrected.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-spot-loan-app-scam",
+    title: "How to Spot a Fake Loan App in Kenya",
+    excerpt: "Fake loan apps steal contacts, photos and money. Check these warning signs before you install or borrow.",
+    category: "M-Pesa & Money",
+    date: "2026-12-16",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Check if the lender is licensed",
+        paragraphs: [
+          "In Kenya, digital lenders must be licensed by the Central Bank of Kenya. Check the list of licensed digital credit providers on the [CBK website](https://www.centralbank.go.ke). If the lender is not on the list, be careful. A loan app with a new name, a simple logo and no company details is a risk.",
+        ],
+      },
+      {
+        heading: "Warning signs of a scam",
+        list: [
+          "The app asks for a fee before it gives you a loan, such as a processing or activation fee sent to a personal number.",
+          "It asks for permission to read your contacts, photos, gallery and messages.",
+          "The app is not on Google Play or the App Store, and you must download it from a link sent on WhatsApp.",
+          "It offers a very large loan with no checks and no clear repayment terms.",
+          "The lender calls your friends or family to shame you over a small balance.",
+        ],
+      },
+      {
+        heading: "Read the terms before you borrow",
+        paragraphs: [
+          "Before you accept a loan, check the amount you will receive, the total amount you will repay, the interest, late fees and the repayment period. A loan that grows every day can trap you. If the numbers are hidden or unclear, close the app. See our guide on [borrowing and repaying M-Pesa loans safely](/blog/how-to-manage-mpesa-loans).",
+        ],
+      },
+      {
+        heading: "Protect your data",
+        paragraphs: [
+          "Turn off permissions that a loan app does not need. Use a separate phone line for loans if possible and keep your main contacts on another phone. Never share your M-Pesa PIN, OTP code or bank password with anyone. If an app asks for them, it is likely a fraud, not a loan.",
+        ],
+      },
+      {
+        heading: "If a loan app abuses you",
+        paragraphs: [
+          "Stop paying if you are being threatened with harassment, but keep the evidence. Save screenshots of the messages, calls and the loan app details. Report to the police or DCI and to the Office of the Data Protection Commissioner for privacy abuse. You can also complain to CBK about an unlicensed or unfair lender. Tell your contacts to block strange numbers.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-complain-police-ipoa",
+    title: "How to Complain About Police Misconduct to IPOA",
+    excerpt: "If police treat you wrongly, you can report it to the Independent Policing Oversight Authority. Here is what to bring and how it works.",
+    category: "DCI & Police",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What IPOA handles",
+        paragraphs: [
+          "The Independent Policing Oversight Authority (IPOA) is a government body that investigates complaints about the conduct of police officers. This includes unlawful arrests, excessive force, abuse of office, corruption, harassment and neglect of duty. IPOA is free and independent of the police.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "Your national ID and phone number.",
+          "The date, time, place and police station involved.",
+          "The names or numbers of the officers, if you know them.",
+          "The OB number or occurrence book details, if you have them.",
+          "Photos, videos, medical reports, P3 form or police abstract.",
+          "Names of witnesses and their contact details.",
+        ],
+      },
+      {
+        heading: "How to complain",
+        paragraphs: [
+          "You can complain at an IPOA office, through the IPOA website or by phone, and through some Huduma Centres. Fill in the complaint form and submit copies of your evidence. Keep the original documents and note the reference number. If your complaint is urgent, for example if someone is in danger, call the police emergency numbers first.",
+        ],
+      },
+      {
+        heading: "What happens next",
+        paragraphs: [
+          "IPOA reviews the complaint and may investigate. It can recommend disciplinary action or prosecution and can refer cases to other bodies. Investigations can take time, so follow up politely with your reference number. If IPOA cannot take your case, ask for written reasons and seek legal advice. For criminal cases, see our guide on [reporting a crime at a police station](/blog/how-to-report-crime-police-station-kenya).",
+        ],
+      },
+      {
+        heading: "Stay safe and tell the truth",
+        paragraphs: [
+          "Give a factual account in your own words. False complaints can lead to trouble, so do not exaggerate. Keep copies of everything you send and record when you attended or called. Do not pay anyone who claims they can influence the case. More information is on the [IPOA website](https://www.ipoa.go.ke).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-corruption-eacc",
+    title: "How to Report Corruption to the EACC in Kenya",
+    excerpt: "Bribery and abuse of office can be reported to the Ethics and Anti-Corruption Commission. Here is how to make a useful report.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What the EACC does",
+        paragraphs: [
+          "The Ethics and Anti-Corruption Commission (EACC) investigates bribery, embezzlement, abuse of office and other forms of corruption in public and private institutions. You can report an incident or attempted bribery even if you did not pay. Reporting protects others from the same problem.",
+        ],
+      },
+      {
+        heading: "What makes a good report",
+        list: [
+          "Who was involved, including names, office and phone number if known.",
+          "What was asked or promised, and the amount of money or favour.",
+          "When and where it happened, with dates and times.",
+          "Any proof such as messages, receipts, bank or M-Pesa records and recordings you lawfully made.",
+          "Names of witnesses who saw or heard what happened.",
+        ],
+      },
+      {
+        heading: "How to report",
+        paragraphs: [
+          "Visit an EACC office, use the official EACC website or call the commission's published hotline. Some Huduma Centres also receive EACC complaints. Write your report clearly and attach copies of the evidence, not the originals. Ask for a reference number so you can follow up. Keep a copy of everything you send.",
+        ],
+      },
+      {
+        heading: "Your protection and safety",
+        paragraphs: [
+          "The law protects whistleblowers who report corruption in good faith. Do not confront the person alone or try to investigate on your own. Do not make false reports, because that is an offence. If you are asked for a bribe, say politely that you need to check, avoid paying and report it as soon as you can.",
+        ],
+      },
+      {
+        heading: "Related help",
+        paragraphs: [
+          "If a public office is delaying or mistreating you without a bribe, you can also [complain to the Ombudsman](/blog/how-to-complain-government-office-kenya). For more about your rights, visit the [EACC website](https://www.eacc.go.ke).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-verify-foreign-job-agency-kenya",
+    title: "How to Verify a Foreign Job Agency Before You Pay",
+    excerpt: "Fake agencies promise jobs abroad and take people's money. Check the licence and the contract before you commit.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Only licensed agencies are allowed",
+        paragraphs: [
+          "Recruitment agencies that find jobs for Kenyans abroad must be licensed by the National Employment Authority (NEA). Dealing with an unlicensed agent is risky, because your money, passport and safety are not protected. Check the licence on the [NEA website](https://www.nea.go.ke) or visit an NEA office before you pay anything.",
+        ],
+      },
+      {
+        heading: "Questions to ask the agency",
+        list: [
+          "What is your NEA licence number and what countries are you allowed to recruit for?",
+          "Which employer will I work for, and what is the written job offer?",
+          "What is the salary, working hours, accommodation and medical cover?",
+          "What are the total fees, and what does each fee cover?",
+          "What visa or permit will I get, and who pays for travel?",
+        ],
+      },
+      {
+        heading: "Check the job and the contract",
+        paragraphs: [
+          "A genuine agency gives you a written contract and a job offer on the employer's official letterhead. Read the contract carefully and ask someone you trust to check it too. Be suspicious of a job offer that arrives on WhatsApp with no interview, a salary that sounds too high for the work, or a message saying you must pay a fee within hours to keep the job.",
+        ],
+      },
+      {
+        heading: "Pay safely and keep records",
+        paragraphs: [
+          "Pay only through the official agency account and ask for an official receipt showing the amount and purpose. Never pay to a personal account or a stranger's phone. Keep your passport in your own hands and do not surrender the original to an agent. Get copies of all forms, receipts and the contract.",
+        ],
+      },
+      {
+        heading: "If something goes wrong",
+        paragraphs: [
+          "If an agent disappears with your money, lies about a job or refuses to refund you, report to the NEA and the police with your receipts, messages and the contract. Do not let the agent pressure you into silence. Read more about [avoiding fake job adverts](/blog/how-to-avoid-fake-job-scam-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-company-vehicle-ntsa",
+    title: "How to Register a Vehicle in a Company Name at NTSA",
+    excerpt: "Buying a vehicle for your business? The logbook can be in the company name. Here are the documents and steps.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why register in the company name",
+        paragraphs: [
+          "Some businesses buy vehicles under the company name so the asset belongs to the business, not a director. This makes accounts clearer and helps during audits or if directors change. The logbook will show the company as owner, and insurance and claims will be in the company name.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "Certificate of incorporation and company KRA PIN certificate.",
+          "Latest CR12 showing the directors.",
+          "A board resolution approving the purchase and naming who will sign for the vehicle.",
+          "The purchase invoice and import or customs documents for a new vehicle.",
+          "The national ID of the director or employee handling the process.",
+        ],
+      },
+      {
+        heading: "Steps on the NTSA portal",
+        list: [
+          "Log in to the NTSA TIMS portal through eCitizen and choose the company option where needed.",
+          "Book an inspection and take the vehicle with the documents.",
+          "Open the registration or transfer service and enter the company details and PIN.",
+          "Upload the certificate, CR12, resolution and invoice, and pay the fees.",
+          "Collect the logbook and number plates as instructed and keep the papers in the vehicle.",
+        ],
+      },
+      {
+        heading: "Insurance and use",
+        paragraphs: [
+          "Take motor insurance in the company name and give the insurer the correct use, such as private, commercial or PSV. If employees drive the vehicle, keep copies of their valid licences and set a clear policy on personal use. Record fuel, repairs and trips in the company books. Read our guides on [vehicle inspection](/blog/how-to-book-ntsa-vehicle-inspection) and [motor insurance](/blog/how-to-choose-motor-insurance-kenya).",
+        ],
+      },
+      {
+        heading: "If directors or the company change",
+        paragraphs: [
+          "If the company changes its name or directors, update the NTSA records where needed. If you later sell the vehicle, complete the transfer on NTSA with a company resolution and sale agreement. Keep a copy of the logbook at the office in case the original is lost.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-fire-safety-certificate-kenya",
+    title: "How to Get a Fire Safety Certificate for Your Premises in Kenya",
+    excerpt: "Shops, offices, schools, hotels and apartments need fire safety checks. Here is what the county fire service looks for.",
+    category: "Business",
+    date: "2026-12-11",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Who needs a fire safety certificate",
+        paragraphs: [
+          "County fire and rescue services inspect buildings to check that people can escape safely if a fire starts. Shops, offices, restaurants, hotels, schools, hospitals, godowns and apartment blocks may be asked for a fire safety certificate or clearance. It is often needed together with a county business permit or an insurance policy.",
+        ],
+      },
+      {
+        heading: "What inspectors check",
+        list: [
+          "Working fire extinguishers placed where people can reach them, with service tags.",
+          "Clear exits and staircases with no locks or goods blocking them.",
+          "Exit signs, emergency lighting and a clear assembly point.",
+          "Safe electrical wiring, no overloaded sockets and a main switch people can reach.",
+          "A fire alarm or bell where required and staff trained to use extinguishers.",
+          "Safe storage of fuel, gas and chemicals away from living or working areas.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        paragraphs: [
+          "Visit the county fire and rescue service or the county licensing office to get the application form. Fill in the business details, attach your business permit, ID and a simple floor plan of the premises, and pay the inspection fee. The officers will visit the premises on a set date. If they find problems, they will give you a list to fix and a date to be re-inspected.",
+        ],
+      },
+      {
+        heading: "After the inspection",
+        paragraphs: [
+          "Once the premises pass, collect the certificate and display it as required. Keep a copy in your file. Check the expiry date and apply for renewal before it lapses. If you expand the building, add a gas line or change how you use the space, tell the fire service and ask if a fresh inspection is needed.",
+        ],
+      },
+      {
+        heading: "Keep your staff safe",
+        paragraphs: [
+          "Train staff on how to raise the alarm, use an extinguisher and guide customers out. Keep a small first aid kit and record any drills. Put up emergency numbers near the phone. Fire safety is not only for the certificate; it protects your customers and your stock. Combine it with [business insurance](/blog/how-to-choose-business-insurance) for real protection.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-email-on-phone",
+    title: "How to Set Up Your Business Email on Your Phone",
+    excerpt: "Answer customer emails from your phone using these IMAP and SMTP settings. Works for most Kenyan hosting providers and email plans.",
+    category: "Web & Business",
+    date: "2026-12-10",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Get your email settings first",
+        paragraphs: [
+          "Ask your email provider or web host for the mail server details. Usually the incoming mail server is imap.yourdomain.co.ke or mail.yourdomain.co.ke, and the outgoing mail server is smtp.yourdomain.co.ke or mail.yourdomain.co.ke. You need the full email address as the username, the mailbox password, and the port numbers. If your provider uses Gmail or Microsoft 365, choose those options instead.",
+        ],
+      },
+      {
+        heading: "Add it on an iPhone",
+        list: [
+          "Open Settings, then Mail or Apps, then Add Account, and choose Other.",
+          "Choose Add Mail Account and enter your name, full email address and password.",
+          "Under Incoming Mail Server, choose IMAP and enter the host, username and password.",
+          "Under Outgoing Mail Server, enter the SMTP host, username and password, then save.",
+          "Wait for the phone to verify the settings and check that the inbox loads.",
+        ],
+      },
+      {
+        heading: "Add it on an Android phone",
+        paragraphs: [
+          "Open the Gmail app, tap your profile picture, choose Add another account and pick Other. Enter your email address, choose Manual setup and select IMAP account. Put the IMAP server with port 993 and SSL or TLS, and the SMTP server with port 465 and SSL or 587 with TLS. Enter your password and accept the account settings.",
+        ],
+      },
+      {
+        heading: "If the password is rejected",
+        paragraphs: [
+          "Check the spelling of the full email address and password. Some providers block your phone if the server name is not exactly right, so copy it from your host's mail settings page. If two-factor login is on, use an app password instead of your main password. Also confirm that your mail service is active and your domain has not expired.",
+        ],
+      },
+      {
+        heading: "Use email safely on your phone",
+        paragraphs: [
+          "Use a screen lock and enable two-factor authentication on the email account. Do not open strange links or attachments from unknown senders. If you lose your phone, change the email password and sign out of the device from the email settings. Read our guide on [creating a professional business email](/blog/how-to-create-professional-business-email).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-reset-wordpress-admin-password",
+    title: "How to Reset Your WordPress Admin Password",
+    excerpt: "Locked out of your WordPress site? Try these three ways to reset the admin password, from the easiest to the technical.",
+    category: "Web & Business",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Try the email reset first",
+        paragraphs: [
+          "Open yoursite.co.ke/wp-admin or the login page and click Lost your password. Enter your admin username or email address. WordPress will send a reset link to the admin email. If the email works, click the link and set a strong new password. If the email does not arrive, check spam, and confirm your mailbox still exists.",
+        ],
+      },
+      {
+        heading: "Ask your host for help",
+        paragraphs: [
+          "Many hosting providers have a WordPress management area or WP-CLI access. Ask support to reset the admin password or create a new admin user for you after you prove you own the account. This is safer than editing the database if you are not sure. The host can also check if the site is sending emails correctly.",
+        ],
+      },
+      {
+        heading: "Reset through phpMyAdmin",
+        list: [
+          "Log in to cPanel and open phpMyAdmin for the WordPress database.",
+          "Find the wp_users table, which may have a different prefix in your database.",
+          "Find your admin username and click Edit.",
+          "In the user_pass field, paste the new password and select MD5 as the function, then save.",
+          "Log in with the new password and change it again in your profile if you want.",
+        ],
+      },
+      {
+        heading: "If the username is unknown",
+        paragraphs: [
+          "Open the wp_users table in phpMyAdmin to see all usernames, or look in your welcome email from the host. If you have server access, the command wp user list shows them. If you suspect your site was hacked, do not just reset the password; scan for malware, update everything and ask a developer to check the site. Read [how to secure your WordPress site](/blog/how-to-secure-wordpress-website).",
+        ],
+      },
+      {
+        heading: "Prevent lockouts next time",
+        paragraphs: [
+          "Save your admin login in a [password manager](/blog/how-to-manage-passwords-safely), keep the admin email active and turn on two-factor login. Make sure a backup exists before you edit the database. Do not share admin accounts; create a separate account for each person.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-google-analytics",
+    title: "How to Set Up Google Analytics on Your Website",
+    excerpt: "Google Analytics shows how many people visit your site, where they come from and which pages they view. Here is how to install it.",
+    category: "Web & Business",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Create your property",
+        paragraphs: [
+          "Go to analytics.google.com and sign in with the Google account that owns your business. Create an account for your business and add a property for your website. Choose your reporting time zone and currency. Google will give you a measurement ID that starts with G-, such as G-ABC123XYZ. Keep this ID safe.",
+        ],
+      },
+      {
+        heading: "Install the tracking code",
+        list: [
+          "On WordPress, install the Site Kit by Google plugin and connect it, or use an analytics plugin where you paste the G- ID.",
+          "On a custom website, ask your developer to paste the Google tag code in the head section of every page.",
+          "On a shop platform, look in its settings for Google Analytics or connect it through the platform's app.",
+          "After installing, open your website on a phone and computer, then check Realtime in Analytics to see your visit.",
+        ],
+      },
+      {
+        heading: "What to check first",
+        paragraphs: [
+          "Open Reports to see users, page views, traffic sources and the pages people visit most. Set up conversions or events for important actions such as WhatsApp button clicks, form submissions or orders if your site supports them. Look at the phone report, because most Kenyan visitors use mobile data.",
+        ],
+      },
+      {
+        heading: "Keep your data clean",
+        paragraphs: [
+          "Exclude your own visits by filtering your IP address or using a browser setting, so your numbers are not inflated. Link Analytics with [Google Search Console](/blog/how-to-add-website-google-search-console) to see search words too. Update your privacy policy to say that you use analytics cookies, and use a cookie notice if needed.",
+        ],
+      },
+      {
+        heading: "Use the numbers to improve",
+        paragraphs: [
+          "Check Analytics each month. If a page gets many visits but no calls or messages, improve its buttons and text. If traffic is dropping, write more helpful content like our [SEO blog post guide](/blog/how-to-write-seo-blog-post) explains. Small changes based on real data help you get more customers.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-connect-domain-to-website",
+    title: "How to Connect Your Domain to Your Website",
+    excerpt: "Your domain is your address and your hosting is your plot. Here is how to point the domain to your website and make it load securely.",
+    category: "Web & Business",
+    date: "2026-12-07",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Two common ways",
+        paragraphs: [
+          "You can connect a domain to hosting by changing the nameservers at your registrar to the ones your host gives you, or by editing DNS records. Nameservers are simpler when the whole website and email are managed by one host. DNS records are better when you keep email or other services somewhere else. Ask your host which method they support.",
+        ],
+      },
+      {
+        heading: "Using nameservers",
+        list: [
+          "Copy the nameserver addresses from your hosting welcome email, for example ns1.yourhost.co.ke and ns2.yourhost.co.ke.",
+          "Log in to your domain registrar or KeNIC account and open the domain settings.",
+          "Replace the current nameservers with the host's nameservers and save.",
+          "Wait for the change to spread, which can take a few hours and up to a day or two.",
+        ],
+      },
+      {
+        heading: "Using DNS records",
+        paragraphs: [
+          "In your domain's DNS settings, create an A record for the main domain pointing to your hosting IP address. Create a CNAME record for www pointing to your main domain or the host target. If you use business email on the same domain, keep the existing MX and TXT records unchanged. Ask your host for the exact records and values.",
+        ],
+      },
+      {
+        heading: "Secure it with SSL",
+        paragraphs: [
+          "After the domain points to the new site, install or enable the free SSL certificate in your hosting panel and force all pages to https. Open the site on both the www and non-www versions to make sure both work. Read [how to check if your website is secure](/blog/how-to-check-website-ssl-security).",
+        ],
+      },
+      {
+        heading: "If the site does not show",
+        paragraphs: [
+          "Wait and clear your browser cache, then test on mobile data. Check for typing mistakes in the nameservers or IP address. Ask your host and registrar to confirm that the DNS is correct. If you already had email on the domain, make sure the MX records were not deleted, then send a test email. We can help you connect domains, hosting and email.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-stop-wordpress-comment-spam",
+    title: "How to Stop Comment Spam on Your WordPress Website",
+    excerpt: "Hundreds of spam comments can slow your site and fill your email. These settings and plugins keep your comments clean.",
+    category: "Web & Business",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why comment spam is a problem",
+        paragraphs: [
+          "Spam comments contain links to bad websites and can make your site look untrustworthy to visitors and Google. They also fill your database and inbox. Most spam comes from automated programs, so a few simple settings block a lot of it.",
+        ],
+      },
+      {
+        heading: "Change the discussion settings",
+        list: [
+          "Log in to WordPress and open Settings, then Discussion.",
+          "Tick the option that comments must be manually approved.",
+          "Tick the option that a comment author must have a previously approved comment.",
+          "Set the option that holds a comment with too many links for moderation.",
+          "Turn off comments and pingbacks on old posts where you do not need them.",
+        ],
+      },
+      {
+        heading: "Use anti-spam tools",
+        paragraphs: [
+          "Install Akismet Anti-spam and connect it to your account, or use another reputable anti-spam plugin. Avoid installing many plugins that do the same job. If your site does not use comments at all, you can close comments site-wide in the Discussion settings and remove the comment form from your theme.",
+        ],
+      },
+      {
+        heading: "Clean the spam you already have",
+        paragraphs: [
+          "Open Comments, click Spam and choose Empty Spam. Then review Pending and delete anything that is not a real customer or reader. Do not approve comments that only contain a link or praise with a link. Real comments can help your site look active, so keep those.",
+        ],
+      },
+      {
+        heading: "Keep control of plugins",
+        paragraphs: [
+          "Only install plugins that are updated for your WordPress version, and delete the plugins you do not use. A security plugin can also limit login attempts and block bad traffic. For more protection, read [how to secure your WordPress site](/blog/how-to-secure-wordpress-website) and [how to speed it up](/blog/how-to-speed-up-wordpress-website).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-sha-accredited-hospital",
+    title: "How to Check If a Hospital Accepts SHA Before You Go",
+    excerpt: "Not every clinic is accredited by SHA. Check before you travel so you do not get a surprise bill at the counter.",
+    category: "Health & SHA",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why check first",
+        paragraphs: [
+          "The Social Health Authority (SHA) works with accredited hospitals, clinics, laboratories and pharmacies. If you visit a facility that is not accredited, your SHA cover may not pay for the service. Checking first saves you time and money, especially in an emergency or when you travel to another town.",
+        ],
+      },
+      {
+        heading: "How to check the list",
+        list: [
+          "Open the [SHA website](https://sha.go.ke) and look for the list of accredited health facilities.",
+          "Ask the hospital reception or SHA desk if they are accredited and which services are covered.",
+          "Call the SHA customer care number published on the website for confirmation.",
+          "Ask neighbours, relatives or your employer's health officer which nearby facilities work with SHA.",
+        ],
+      },
+      {
+        heading: "Before you visit",
+        paragraphs: [
+          "Check your own cover and your dependants on the [SHA portal](/blog/how-to-check-sha-status). Carry your national ID and, for children, their birth certificates or SHA details. If your cover is not active, ask why and fix the contribution or employment records before a non-emergency visit. In a real emergency, go to the nearest hospital first and sort the paperwork after.",
+        ],
+      },
+      {
+        heading: "At the facility",
+        paragraphs: [
+          "Tell the SHA desk at the hospital that you are using SHA and give your details. If you are referred to another facility, ask whether the referral is approved and whether the next facility is accredited. Keep all receipts for any extra services you pay for privately, and check your SHA statement if you are not sure what was paid.",
+        ],
+      },
+      {
+        heading: "If you are denied service",
+        paragraphs: [
+          "If an accredited hospital says your SHA cover is not working, ask them to check the portal again and show your registration and payment records. Call SHA customer care for help. If a hospital refuses to serve you because you are on SHA, you can complain to SHA or the [Ombudsman](/blog/how-to-complain-government-office-kenya) after raising it with the hospital.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-certified-copy-title-deed",
+    title: "How to Get a Certified Copy of Your Title Deed in Kenya",
+    excerpt: "Lost your title deed or need proof of ownership for a bank? Here is how to get a certified copy or official search from the lands office.",
+    category: "Business",
+    date: "2026-12-04",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Certified copy or official search",
+        paragraphs: [
+          "People often confuse two documents. An official search shows who is registered as the owner and any charges or restrictions on the land. A certified copy of the title or register is a copy of the title document kept at the lands registry, stamped to show it matches the official record. Banks and buyers may ask for one or both.",
+        ],
+      },
+      {
+        heading: "Where to apply",
+        paragraphs: [
+          "Apply at the lands registry where the land is registered. Many parcels can also be accessed through the [Ardhisasa](/blog/how-to-do-land-search-ardhisasa) platform. Bring your original national ID, the copy of the title or the parcel number, and proof that you are the owner or have permission to apply, such as a letter from the owner or a court order.",
+        ],
+      },
+      {
+        heading: "Steps at the registry",
+        list: [
+          "Do a land search to confirm the parcel number and the registered owner.",
+          "Fill in the application form for a certified copy or official search.",
+          "Pay the fee shown and keep the receipt.",
+          "Attach copies of your ID and ownership documents as required.",
+          "Collect the document when it is ready and check all names, numbers and stamps.",
+        ],
+      },
+      {
+        heading: "If the title was lost",
+        paragraphs: [
+          "If the original title deed is lost, report the loss at a police station. Then apply at the lands office for a replacement or for the official process to be followed, which may include a notice and objections. You may need a sworn [affidavit](/blog/how-to-make-affidavit-kenya) explaining how the title was lost. An advocate can guide you through the steps and prepare the documents.",
+        ],
+      },
+      {
+        heading: "Beware of land fraud",
+        paragraphs: [
+          "Never pay a stranger who claims they can get you a copy quickly without a visit or application. Check the search and title carefully, and confirm that the details match the land you think you own. Keep certified copies in a safe place and share copies, not the original, when applying for a loan or sale.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-complain-consumer-cak",
+    title: "How to Complain About a Product or Service in Kenya (CAK)",
+    excerpt: "Bought a faulty product or got cheated by a seller? The Competition Authority of Kenya can help consumers for free.",
+    category: "Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What CAK handles",
+        paragraphs: [
+          "The Competition Authority of Kenya (CAK) protects consumers from unfair business practices and promotes fair competition. It can look into false or misleading adverts, unfair prices or terms, and goods or services that do not match what was promised. You can complain about a shop, online seller, service provider or manufacturer.",
+        ],
+      },
+      {
+        heading: "Complain to the seller first",
+        list: [
+          "Go back to the seller with the receipt, the product and photos of the problem.",
+          "Explain clearly what went wrong and what you want, such as a repair, replacement or refund.",
+          "Write down the date, the person you spoke to and what they promised.",
+          "Keep the original packaging, receipt and any messages or adverts that made you buy.",
+        ],
+      },
+      {
+        heading: "How to file a complaint with CAK",
+        paragraphs: [
+          "If the seller ignores you, file a complaint on the [CAK website](https://www.cak.go.ke) or visit a CAK office. Give your name, ID and phone number, the seller's business name and location, what you bought, the problem and the solution you want. Attach copies of your receipt, chat messages, photos or video and any replies from the seller.",
+        ],
+      },
+      {
+        heading: "What happens next",
+        paragraphs: [
+          "CAK reviews the complaint and may contact the seller to mediate or investigate. It can order a seller to stop misleading adverts or compensate consumers in some cases. Keep all your documents and follow up with your reference number. Do not return the product or accept a solution you are unhappy with without advice.",
+        ],
+      },
+      {
+        heading: "Prevent problems before you buy",
+        paragraphs: [
+          "Buy from licensed or registered sellers, read the terms and ask for a receipt. Check [how to spot a fake online shop](/blog/how-to-spot-fake-online-shop-kenya) before paying online. If you already paid with M-Pesa and have proof, a formal complaint is stronger. Complaints to CAK are free; do not pay agents to file for you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-search-business-name-ecitizen",
+    title: "How to Search a Business or Company Name on eCitizen",
+    excerpt: "Before you print signboards or register a name, check that it is free. Here is how the official name search on eCitizen works.",
+    category: "Business",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why search first",
+        paragraphs: [
+          "The Business Registration Service rejects names that are the same as or too close to an existing business, company or trademark. If you pay for signboards, domain names and flyers before the search, you may lose money. A search also shows you how similar names are written and what category fits your business.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to your eCitizen account at [ecitizen.go.ke](https://www.ecitizen.go.ke).",
+          "Open the Business Registration Service and choose name search.",
+          "Type the names you want, from first choice to third choice.",
+          "Choose whether the name is for a company, business name or other entity.",
+          "Pay the small search fee shown and submit the request.",
+          "Open the results to see which names are available and which are rejected and why.",
+        ],
+      },
+      {
+        heading: "Tips for a name that passes",
+        paragraphs: [
+          "Avoid names that describe only the goods, such as Best Shoes, because such names are hard to protect. Avoid famous brand names and names that sound like a government office. Check that the same name is free as a domain and on Facebook, Instagram and WhatsApp. Our guide on [choosing a business name](/blog/how-to-choose-business-name-kenya) has more tips.",
+        ],
+      },
+      {
+        heading: "Reserve and register",
+        paragraphs: [
+          "If a name is available, you can usually reserve it for a set period and then use it when you register your business name or company. Keep the search approval and the approval dates. If your first choice is rejected, try the next one instead of arguing over a similar name.",
+        ],
+      },
+      {
+        heading: "If you use the name online",
+        paragraphs: [
+          "After registration, buy the matching domain and set up a simple website or [Facebook page](/blog/how-to-create-facebook-page-business). Register a trademark with KIPI if you plan to build a big brand. Keep your registration certificate safe and display the business name as it appears on it.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-kenya-eta-visa",
+    title: "How to Apply for a Kenya eTA or Visa Before You Travel",
+    excerpt: "Most visitors to Kenya need an electronic travel authorisation before boarding. Here is how to apply on the official site and avoid scams.",
+    category: "eCitizen",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Do you need an eTA or a visa?",
+        paragraphs: [
+          "Kenya requires most foreign visitors to get an electronic travel authorisation, called eTA, before travel. Some countries are exempt and some travellers need a visa instead. Check your nationality and passport on the official [Kenya eTA website](https://www.etakenya.go.ke) before you apply. Requirements can change, so always use the official site.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "A passport that is valid for at least six months after your intended stay.",
+          "A clear passport bio page photo and a recent passport-style photo.",
+          "Your flight booking, showing entry and exit dates.",
+          "The address and contact details of where you will stay.",
+          "A phone number and email address you check often.",
+          "A valid debit or credit card to pay the fee.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Open the official eTA website and create an account.",
+          "Choose the eTA or visa category that fits your visit and fill in your details exactly as on your passport.",
+          "Upload the photo and passport page and enter your travel and accommodation details.",
+          "Pay the fee shown on the official site and submit the application.",
+          "Check your email and the portal for updates and download the approval before you travel.",
+        ],
+      },
+      {
+        heading: "Apply early and avoid scams",
+        paragraphs: [
+          "Apply several days before your flight, not on the day you travel, to leave time for queries. Some websites look official and charge double or more. Only use the official government portal. Your airline will ask for the eTA approval before boarding. If you are not sure, contact the Kenyan embassy or consulate in your country.",
+        ],
+      },
+      {
+        heading: "Related guides",
+        paragraphs: [
+          "If you plan to stay longer as a visitor, read [how to extend a visitor visa](/blog/how-to-extend-visitor-visa-kenya). If you plan to work or study, read our guides on [work permits](/blog/how-to-apply-work-permit-kenya) and [student passes](/blog/how-to-apply-student-pass-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-youth-fund-yedf",
+    title: "How to Apply for Support from the Youth Enterprise Development Fund",
+    excerpt: "Young entrepreneurs in Kenya can get affordable funding and training through YEDF. Here is what the fund looks for and how to apply.",
+    category: "Business",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Who the fund supports",
+        paragraphs: [
+          "The Youth Enterprise Development Fund (YEDF) supports Kenyan youth aged 18 to 35 with loans, business development support and training. It works through groups and youth-owned enterprises and aims to help young people start or grow income-generating activities. Products, limits and terms change, so confirm current details on the [YEDF website](https://www.yedf.go.ke) or at a YEDF office.",
+        ],
+      },
+      {
+        heading: "What you can apply for",
+        list: [
+          "Group loans for registered youth groups with a viable business idea.",
+          "Individual or enterprise loans for youth who own a business and need working capital or equipment.",
+          "Training and mentorship on business skills, record keeping and marketing.",
+          "Market support and business support where programmes are open.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "National IDs of all group members or the individual applicant.",
+          "Group certificate of registration and constitution for groups.",
+          "Business registration, KRA PIN and county permit if the business is registered.",
+          "A simple business plan and budget showing how the money will be used and repaid.",
+          "Bank account details in the group or business name.",
+          "Records of the business, such as sales book, M-Pesa statement and receipts.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        paragraphs: [
+          "Visit the nearest YEDF office, youth office or constituency office to ask when applications are open and what forms to use. Some applications are made online. Fill in the form correctly, attach the documents and submit before the deadline. Keep a copy of everything you submit and attend any interview or vetting meeting.",
+        ],
+      },
+      {
+        heading: "After you get the money",
+        paragraphs: [
+          "Use the funds for the purpose in your plan and keep every receipt. Keep the business and personal money separate, and repay on time through the official channel. If you fall behind, contact YEDF early to discuss a payment plan. Read our guides on [writing a business plan](/blog/how-to-write-business-plan-kenya) and [simple bookkeeping](/blog/how-to-keep-simple-bookkeeping).",
+        ],
+      },
+      {
+        heading: "Avoid scams",
+        paragraphs: [
+          "YEDF does not work through strangers who ask for money to push your application. Do not pay a bribe or a middleman. Check offices and websites through official numbers and keep all communication in writing. If someone promises a loan for a fee, walk away and report them.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
