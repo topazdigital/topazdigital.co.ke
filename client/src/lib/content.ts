@@ -5326,6 +5326,796 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-change-name-after-marriage-kenya",
+    title: "How to Change Your Name After Marriage in Kenya",
+    excerpt: "Many people adopt a spouse's surname after marriage. Here is how to update your ID, KRA and other records in the right order.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "You can keep or change your name",
+        paragraphs: [
+          "In Kenya, marriage does not force you to change your name. You can keep your maiden name, use both names, or adopt your spouse's surname. If you decide to change it, use your marriage certificate as the main proof. For a change that is not linked to marriage, you usually need a deed poll prepared by an advocate.",
+        ],
+      },
+      {
+        heading: "Start with your national ID",
+        paragraphs: [
+          "Take your original national ID, the marriage certificate and a copy of your spouse's ID to a registrar of persons office or Huduma Centre. Apply for the change of particulars on your ID. The officer will tell you the fee and when the updated card is ready. Keep the acknowledgement slip.",
+        ],
+      },
+      {
+        heading: "Update other records in this order",
+        list: [
+          "KRA PIN details on iTax, and download the new PIN certificate.",
+          "Your bank, SACCO and M-Pesa registration details.",
+          "Your passport and driving licence at Immigration and NTSA.",
+          "Your employer, NSSF, SHA and insurance records.",
+          "Your title deed or lease if your name is on land documents.",
+        ],
+      },
+      {
+        heading: "Keep proof of the change",
+        paragraphs: [
+          "Carry a certified copy of the marriage certificate and the old ID until every office is updated. Some offices may ask for an affidavit linking your old and new names. Keep a copy of the new ID and the marriage certificate in your file. If a bank or office delays, write a short request and attach the documents.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-missing-person-kenya",
+    title: "How to Report a Missing Person in Kenya",
+    excerpt: "Do not wait to report someone missing. Here is what to take to the police and how to help the search.",
+    category: "DCI & Police",
+    date: "2026-12-18",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Report at once",
+        paragraphs: [
+          "There is no waiting period before you can report a missing person. Go to the nearest police station as soon as you are worried, especially if the person is a child, elderly, sick or may be in danger. You can also call the emergency numbers 999, 112 or 911 if the situation is urgent.",
+        ],
+      },
+      {
+        heading: "What to give the police",
+        list: [
+          "A recent clear photo of the missing person.",
+          "Their name, age, height, clothes worn and any marks or tattoos.",
+          "Where and when they were last seen, and who they were with.",
+          "Their phone number, ID number and any health condition or medication.",
+          "Your own ID and phone number, and the OB number of the report.",
+        ],
+      },
+      {
+        heading: "Help the search",
+        paragraphs: [
+          "Check hospitals, relatives, friends, bus stages, work and places the person often visits. Share the photo and last known location on social media, and report to the police if anyone asks for money to reveal where the person is. The DCI and local police can use their network to follow leads. Keep the OB number and the name of the officer handling the case.",
+        ],
+      },
+      {
+        heading: "Beware of fake ransom demands",
+        paragraphs: [
+          "Scammers sometimes call families saying they have the missing person and demand money. Do not send money. Ask questions that a real captor or police would not expect, record the caller's number, and give the information to the police at once.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-certify-documents-kenya",
+    title: "How to Certify Copies of Your Documents in Kenya",
+    excerpt: "Many offices and job applications ask for certified copies. Here is who can certify them and how to get it done properly.",
+    category: "Business",
+    date: "2026-12-17",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Who can certify a copy",
+        paragraphs: [
+          "In Kenya, an advocate, magistrate or commissioner for oaths can certify that a copy matches the original document. In practice, most people use an advocate. Take the original document and the photocopy to the advocate's office. The advocate checks that they match and stamps and signs the copy.",
+        ],
+      },
+      { 
+        heading: "What a good certified copy shows",
+        list: [
+          "The words Certified true copy of the original.",
+          "The advocate's signature, stamp, name and date.",
+          "The copy is clear and complete, with no missing pages or corners.",
+        ],
+      },
+      {
+        heading: "For affidavits and sworn statements",
+        paragraphs: [
+          "Affidavits must be sworn before a commissioner for oaths, notary public or magistrate. Sign the document only in front of that officer, after they have read it to you or you have read it yourself. Never sign an affidavit in advance and ask someone to stamp it later.",
+        ],
+      },
+      {
+        heading: "Practical tips",
+        paragraphs: [
+          "Make clean photocopies before you go, so you do not pay extra at the office. Ask for several certified copies of important documents such as your ID, KRA PIN and certificates. Some offices only accept certified copies made recently, so check how old the copy can be. Never certify your own documents or let a stranger alter a certified copy.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-vat-return-itax",
+    title: "How to File a Monthly VAT Return on iTax",
+    excerpt: "VAT registered businesses must file a return every month, even when there are no sales. Here is how to do it and avoid penalties.",
+    category: "KRA & Tax",
+    date: "2026-12-16",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "File every month, even when sales are zero",
+        paragraphs: [
+          "Once your business is registered for VAT, you must file a VAT return for each month, even if you made no sales. The return is usually due by the 20th of the following month, so check the exact due date on iTax. Late filing and late payment attract penalties and interest.",
+        ],
+      },
+      {
+        heading: "What you need before you file",
+        list: [
+          "Your VAT sales invoices and eTIMS records for the month.",
+          "Purchase invoices for business expenses that carry VAT.",
+          "Import documents and customs entries where you imported goods.",
+          "Credit notes for goods returned by customers or returned to suppliers.",
+          "Your iTax login details.",
+        ],
+      },
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to iTax and open the VAT return for the correct month.",
+          "Enter your total sales and the output VAT charged.",
+          "Enter your purchases and the input VAT paid where allowed.",
+          "Check the figures and submit the return.",
+          "If tax is due, generate the payment slip and pay before the due date through the Paybill or bank channel shown.",
+          "Download and keep the acknowledgement and receipt.",
+        ],
+      },
+      {
+        heading: "Common mistakes to avoid",
+        paragraphs: [
+          "Do not claim input VAT without a valid tax invoice that shows the supplier's PIN. Do not file late because you are waiting for a customer to pay; VAT is due on the invoice date, not when the customer pays. Keep your records for at least five years. When unsure, ask a qualified accountant to review your return before you submit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-motorcycle-driving-licence",
+    title: "How to Get a Motorcycle Driving Licence in Kenya",
+    excerpt: "Riding a motorcycle or scooter on the road needs a valid licence. Here is the training and test process.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Train at a registered driving school",
+        paragraphs: [
+          "You must learn to ride at a driving school recognised by NTSA. The school teaches road signs, safety, balance and traffic rules for motorcycles. Ask for a school with a good record on motorcycle training and enough practice time on a safe ground.",
+        ],
+      },
+      {
+        heading: "What you need to start",
+        list: [
+          "Your national ID and two passport photos.",
+          "A provisional driving licence, which you get through the NTSA portal on eCitizen.",
+          "A medical check, where the school or NTSA asks for it.",
+          "Training fees for the driving school and test fees for NTSA.",
+        ],
+      },
+      {
+        heading: "Tests to pass",
+        paragraphs: [
+          "You first sit a theory test on road signs and traffic rules at an NTSA testing centre. After passing, you take riding lessons and then the practical test on a motorcycle. The examiner checks control, balance, observation, braking and how you handle traffic. Carry your provisional licence to every lesson and test.",
+        ],
+      },
+      {
+        heading: "Get your smart driving licence",
+        paragraphs: [
+          "When you pass, apply for the smart driving licence for the motorcycle class through the NTSA portal. Pay the fee, do the biometrics and collect the card when notified. Always wear a helmet, carry your licence and ride only a motorcycle that is registered and insured.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-motorcycle-kenya",
+    title: "How to Register a Motorcycle in Kenya",
+    excerpt: "Bought a new or imported motorcycle? It must be registered before you ride it on the road. Here are the main steps.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Clear customs first",
+        paragraphs: [
+          "If the motorcycle was imported, it must be cleared by KRA customs and you need the import documents, invoice and release papers. For a new motorcycle bought locally, the dealer usually provides the invoice, customs documents and the manufacturer's details. Keep all these papers, because NTSA will ask for them.",
+        ],
+      },
+      {
+        heading: "Inspection and registration",
+        list: [
+          "Book an NTSA vehicle inspection for the motorcycle and take it for the check.",
+          "Create or log in to your NTSA account on the TIMS portal through eCitizen.",
+          "Open the new registration service and enter the chassis number, engine number, make, model and year.",
+          "Upload the invoice, import papers and your national ID or business documents.",
+          "Pay the registration and number plate fees shown, then collect the plates and logbook as instructed.",
+        ],
+      },
+      {
+        heading: "Insure before you ride",
+        paragraphs: [
+          "Register the motorcycle for insurance and get a valid certificate, at least third party cover. If you plan to carry passengers for pay, check whether you also need a PSV licence and a PSV badge. Riding without registration or insurance can lead to a fine and the motorcycle being impounded.",
+        ],
+      },
+      {
+        heading: "Keep the logbook safe",
+        paragraphs: [
+          "The logbook is proof of ownership. Keep the original in a safe place and carry a copy when riding. If you sell the motorcycle, complete the transfer on the NTSA portal so the records show the new owner. If you lose the logbook, apply for a duplicate.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-open-bank-account-kenya",
+    title: "How to Open a Personal Bank Account in Kenya",
+    excerpt: "A bank account keeps your money safe and helps with rent, salary and loans. Here are the usual requirements and steps.",
+    category: "M-Pesa & Money",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Choose the right account",
+        paragraphs: [
+          "Compare accounts from different banks. Check the monthly fee, minimum balance, ATM charges, mobile banking fees and how easy it is to deposit and withdraw near your home or work. A simple savings or current account is enough for most people. Ask about the cost of the debit card before you sign up.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "Your original national ID or passport.",
+          "Your KRA PIN certificate.",
+          "Two passport photos, if the bank asks for them.",
+          "Proof of address, such as a utility bill, lease or a letter from your employer or chief.",
+          "Your phone number registered in your own name and a recent M-Pesa statement if asked.",
+          "Next of kin details and the minimum opening deposit, if any.",
+        ],
+      },
+      {
+        heading: "At the branch or online",
+        paragraphs: [
+          "Many banks let you start the application online or through their app, then visit a branch for verification. At the branch, complete the forms, give your details and sign the specimen card. Choose your PIN at the ATM or on the app and never share it. Download the banking app and check that your phone number is correctly linked.",
+        ],
+      },
+      {
+        heading: "Use it safely",
+        paragraphs: [
+          "Keep your debit card and PIN apart, and never share OTP codes. Check your statement monthly for strange transactions. Report a lost card or phone to the bank at once. Do not let a bank agent or a friend operate your account for you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-open-company-bank-account",
+    title: "How to Open a Bank Account for Your Company in Kenya",
+    excerpt: "A company account keeps business money separate from personal money. Here is the paperwork banks usually ask for.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why a company account matters",
+        paragraphs: [
+          "Banks, suppliers and lenders expect a company to have its own account in the company name. It keeps your records clean, makes tax filing easier and shows customers that the business is real. Avoid using your personal M-Pesa or bank account for company money.",
+        ],
+      },
+      {
+        heading: "Documents most banks ask for",
+        list: [
+          "Certificate of incorporation and the company KRA PIN certificate.",
+          "Latest CR12 showing directors and shareholders.",
+          "Board resolution approving the account opening and naming the signatories.",
+          "IDs, KRA PINs and passport photos of directors and signatories.",
+          "Beneficial ownership declaration and company registered address.",
+          "Business permit or proof of business activity and proof of address.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Compare accounts for companies and check monthly fees and transaction charges.",
+          "Book an appointment with the bank's business banking team.",
+          "Attend with the directors and signatories and all original documents.",
+          "Complete the KYC forms, sign the mandate and deposit the minimum opening amount.",
+          "Get the account details in writing and request a debit card and online banking.",
+        ],
+      },
+      {
+        heading: "After opening",
+        paragraphs: [
+          "Update the account details with KRA, NSSF, suppliers and customers. Keep the board resolution and bank mandate copies in your company file. If you change directors or signatories later, pass a new resolution and inform the bank. Monthly bank statements make bookkeeping and tax returns much easier.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-join-sacco-safely",
+    title: "How to Join a SACCO Safely in Kenya",
+    excerpt: "SACCOs offer savings and affordable loans to members. Check these points before you put your money in one.",
+    category: "M-Pesa & Money",
+    date: "2026-12-11",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check that it is licensed",
+        paragraphs: [
+          "A SACCO that takes deposits from the public must be licensed and supervised by SASRA. Check the list of licensed SACCOs on the SASRA website before you join. Be careful of groups that promise very high returns, pay agents a commission for new members, or cannot show you audited accounts. Those may be pyramid schemes, not SACCOs.",
+        ],
+      },
+      {
+        heading: "Understand shares and deposits",
+        paragraphs: [
+          "SACCOs usually ask for a membership fee, shares and monthly savings deposits. Shares make you an owner, while deposits are your savings. Before you join, ask how much is required, how often you must save, and what happens if you stop saving. Get the rules and fee schedule in writing.",
+        ],
+      },
+      {
+        heading: "Steps to join",
+        list: [
+          "Visit the SACCO office or its official website and ask for the membership rules.",
+          "Fill in the membership form and attach your ID, KRA PIN, passport photo and phone number.",
+          "Pay the membership fee and initial shares or deposits through the official channels.",
+          "Keep every receipt and check that your name appears in the members register.",
+          "Attend the annual general meeting to hear how the money is managed.",
+        ],
+      },
+      {
+        heading: "Borrow carefully",
+        paragraphs: [
+          "SACCO loans are usually based on your savings history, so a longer record helps. Read the loan rules on interest, guarantors, repayment period and default penalties. Do not guarantee loans for more people than you can afford. If something looks wrong, report to the SACCO's management and to SASRA.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-become-government-supplier-kenya",
+    title: "How to Become a Government Supplier in Kenya",
+    excerpt: "Governments and counties buy goods and services from private businesses. Here is how to get your business ready and find real tenders.",
+    category: "Business",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Get your business papers ready",
+        paragraphs: [
+          "Most public tenders ask for the same basic documents. Prepare a folder with your business registration, KRA PIN, a valid Tax Compliance Certificate, county business permit, bank account details, IDs of directors and a company profile. Having these ready lets you reply fast when a tender opens.",
+        ],
+      },
+      {
+        heading: "Find tenders",
+        list: [
+          "Check the Public Procurement Information Portal and the websites or notice boards of the county or government agency.",
+          "Read the tender notice and the bid document carefully for the scope and requirements.",
+          "Register with the relevant procurement entity where it has a supplier register.",
+          "Join a local business association to hear about open tenders and training.",
+        ],
+      },
+      {
+        heading: "Prepare a winning bid",
+        paragraphs: [
+          "Read every page of the bid document and make a checklist of the required forms and attachments. Price your goods or services realistically, including transport and taxes. Write a clear capability statement showing similar work you have done. Submit before the deadline and get a receipt or proof of submission.",
+        ],
+      },
+      {
+        heading: "Stay clean and patient",
+        paragraphs: [
+          "Never pay a bribe or a middleman who promises a tender win. Public tenders are decided by committees, and bids must follow the rules. Payments can take time after delivery, so plan your cash flow before you take a big contract. Keep copies of every bid, contract, delivery note and invoice.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-partnership-agreement",
+    title: "How to Write a Simple Partnership Agreement in Kenya",
+    excerpt: "Going into business with a friend or family member? A written agreement prevents most disputes. Here is what to include.",
+    category: "Business",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Write it before money comes in",
+        paragraphs: [
+          "Many partnerships break because the partners never agreed on the basics. Write and sign an agreement before the business starts or before new money is put in. Use simple English, and ask an advocate to check it so it matches Kenyan law.",
+        ],
+      },
+      {
+        heading: "What the agreement should cover",
+        list: [
+          "The partners' names and the business name and purpose.",
+          "How much each partner contributes in money, stock, equipment or work.",
+          "How profits and losses are shared and how much each partner can withdraw.",
+          "Who does which job and who can sign cheques or buy on credit.",
+          "How big decisions are made, for example when all partners must agree.",
+          "What happens if a partner wants to leave, dies, or a new partner wants to join.",
+          "How disputes will be settled and how the partnership can be closed.",
+        ],
+      },
+      {
+        heading: "Sign and keep copies",
+        paragraphs: [
+          "Every partner signs and dates the agreement. Have a witness sign too, and keep a copy each. Attach lists of assets each partner brings and who owns what. If the business buys land, vehicles or equipment later, write down the ownership clearly.",
+        ],
+      },
+      {
+        heading: "Review it as you grow",
+        paragraphs: [
+          "Meet regularly and check whether the agreement still matches the business. If something changes, write an amendment and have all partners sign it. Keep business money in a separate account and keep records. A clear agreement protects the friendship as well as the business.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-service-contract-kenya",
+    title: "How to Write a Simple Service Contract for Your Business",
+    excerpt: "A written contract protects you and your customer. Here are the key parts to include for any service you offer.",
+    category: "Business",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Agree in writing before you start",
+        paragraphs: [
+          "A WhatsApp message helps, but a proper contract is better when money and deadlines are involved. Keep the contract short and clear, one or two pages if the job is simple. Both sides should read and sign it before work begins.",
+        ],
+      },
+      {
+        heading: "What to include",
+        list: [
+          "Names and details of the client and the service provider.",
+          "Exactly what work or goods are included, and what is not included.",
+          "Dates for starting, delivering and finishing the work.",
+          "The price, deposit, payment stages and due dates.",
+          "How changes to the scope are agreed and charged.",
+          "Who owns the work, such as designs, photos or code, after payment.",
+          "How either side can end the contract and what happens to payments already made.",
+          "How disagreements will be resolved.",
+        ],
+      },
+      {
+        heading: "Protect your payment",
+        paragraphs: [
+          "Ask for a deposit before you buy materials or start work, and state when the balance is due. For website or design work, hand over final files only after full payment unless you agreed otherwise. Send invoices with the contract number and keep proof of delivery of the work.",
+        ],
+      },
+      {
+        heading: "Keep records",
+        paragraphs: [
+          "Keep a signed copy of the contract, changes agreed later, invoices and payment receipts in one folder. If the customer delays payment, send a polite reminder quoting the contract. For large jobs, ask an advocate to prepare or review the contract.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-recover-debt-business-kenya",
+    title: "How to Recover Money Owed to Your Business in Kenya",
+    excerpt: "Unpaid invoices hurt small businesses. Follow these steps to collect your money without breaking the law.",
+    category: "Business",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Act early",
+        paragraphs: [
+          "Do not wait months until the customer forgets you. Call or message a few days after the due date and ask politely when payment will be made. Record what they promise and the date. Send a written reminder by email or WhatsApp with the invoice number, amount and due date.",
+        ],
+      },
+      {
+        heading: "Send a formal demand letter",
+        paragraphs: [
+          "If reminders do not work, send a demand letter giving a final deadline, for example seven or fourteen days. State the amount owed, the goods or services delivered and what you will do if they do not pay. An advocate can write this letter for you. Keep a copy and proof that you sent it.",
+        ],
+      },
+      {
+        heading: "Try to agree on a payment plan",
+        paragraphs: [
+          "If the customer is honest but short of money, agree on instalments in writing. Make sure the plan states the dates and what happens if a payment is missed. Accept payments through traceable channels and send a receipt each time. Do not accept goods or promises you cannot verify.",
+        ],
+      },
+      {
+        heading: "Use the courts or a mediator",
+        paragraphs: [
+          "For small amounts, file a claim in the Small Claims Court. For larger debts, consult an advocate about suing or using mediation. Never threaten violence, damage property, embarrass the debtor publicly or seize their goods by yourself, because you can be arrested. Keep invoices, delivery notes, chats and payment records ready.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-contractor-nca",
+    title: "How to Register as a Contractor with the National Construction Authority",
+    excerpt: "To take construction jobs as a registered contractor in Kenya, you need an NCA certificate. Here is how registration works.",
+    category: "Business",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why NCA registration matters",
+        paragraphs: [
+          "The National Construction Authority (NCA) registers contractors who build, renovate or maintain buildings and other works. Many clients, county offices and tender documents ask for a valid NCA certificate. Working without registration when it is required can lead to penalties.",
+        ],
+      },
+      {
+        heading: "What NCA looks at",
+        list: [
+          "Your company or business registration and KRA PIN.",
+          "Directors' IDs and qualifications.",
+          "Technical staff and registered professionals available to the firm.",
+          "Owned or hired equipment, vehicles and a physical office.",
+          "Past projects and experience in the type of work you want to do.",
+          "The category you apply for, based on the value of projects you can handle.",
+        ],
+      },
+      {
+        heading: "Steps to register",
+        list: [
+          "Create an account on the NCA online portal and read the current requirements and fees.",
+          "Choose the right registration category and class for your business.",
+          "Fill in the application, upload the documents and pay the fee shown.",
+          "Respond to any queries from NCA and attend inspection if required.",
+          "Download or collect your registration certificate and keep it current.",
+        ],
+      },
+      {
+        heading: "Renew and grow",
+        paragraphs: [
+          "NCA registration must be renewed, so note the expiry date. Update NCA when directors, staff or equipment change. As you complete more projects, you can apply for a higher category. Keep project records, completion certificates and tax documents in good order.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-new-electricity-connection-kplc",
+    title: "How to Apply for a New Electricity Connection in Kenya",
+    excerpt: "Building a house or shop and need power? Here is the general process for getting a new Kenya Power connection and meter.",
+    category: "Business",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Apply with Kenya Power",
+        paragraphs: [
+          "New electricity connections are handled by Kenya Power. Apply at a Kenya Power office, through the official customer service app or the channels shown on their website. You can apply as an individual or as a business. The process involves an application, a site survey, a quotation, payment and installation.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "Your national ID or business registration documents.",
+          "KRA PIN for a business or a formal account.",
+          "Proof that you own or occupy the property, such as a title deed, lease, sale agreement or letter from the owner.",
+          "A sketch map and GPS location or landmarks for the plot.",
+          "A phone number and email for updates.",
+        ],
+      },
+      {
+        heading: "Survey, quotation and payment",
+        paragraphs: [
+          "Kenya Power staff or contractors will visit the site to check the distance to the nearest power line and the load you need. You then receive a quotation showing the cost of the connection. Pay only through the official channels shown on the quotation and keep the receipt. Do not pay cash to someone who claims to connect you quickly.",
+        ],
+      },
+      {
+        heading: "Wiring and meter installation",
+        paragraphs: [
+          "Have the house or shop wired by a licensed electrician, because the wiring must pass inspection. After payment and inspection, Kenya Power installs the meter and gives you an account number. Buy tokens or pay your bill through the official channels. Keep all receipts and the account details safe.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-power-outage-kplc",
+    title: "How to Report a Power Outage or Blackout to Kenya Power",
+    excerpt: "Lost power at home or work? Follow these quick checks, then report the outage so Kenya Power can fix it.",
+    category: "Business",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Check your own supply first",
+        list: [
+          "Confirm you have tokens or credit on your meter and the meter is not showing a debt or disconnected status.",
+          "Check the main switch and the circuit breakers in your house.",
+          "Ask neighbours if they also have power.",
+          "Look outside for fallen lines, sparks or a damaged transformer.",
+        ],
+      },
+      {
+        heading: "Report the outage",
+        paragraphs: [
+          "Report through the official Kenya Power channels shown on your bill or app, such as the customer care number or self-service portal. Give your meter number or account number, your location, a landmark and what you can see, for example a blown transformer or a snapped line. Write down the reference or ticket number they give you.",
+        ],
+      },
+      {
+        heading: "If it is only your house",
+        paragraphs: [
+          "If neighbours have power and you do not, the problem may be your meter, wiring or an unpaid bill. Check your account before you spend money. Call an electrician or Kenya Power to test the meter. Do not open the meter box or tamper with cables yourself, because that is dangerous and illegal.",
+        ],
+      },
+      {
+        heading: "Stay safe",
+        paragraphs: [
+          "Keep away from fallen power lines and keep children and animals away too. Warn neighbours and call the emergency number for danger. Switch off appliances before power returns to avoid damage from a surge. If the outage lasts long, keep food safe and use phone lights or torches instead of candles.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-create-facebook-page-business",
+    title: "How to Create a Facebook Page for Your Business in Kenya",
+    excerpt: "A Facebook page gives your shop a public profile and a way to chat with customers. Here is how to set it up properly.",
+    category: "Web & Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Create the page",
+        list: [
+          "Open Facebook and go to the Pages menu, then choose Create new page.",
+          "Enter your business name exactly as on your signboard and registration.",
+          "Choose the closest category, such as Retail, Restaurant, Clinic or Local Business.",
+          "Add a short description of what you sell and where you are.",
+        ],
+      },
+      {
+        heading: "Complete your profile",
+        paragraphs: [
+          "Upload a clear profile photo, usually your logo, and a cover photo showing your shop, product or team. Add your phone number, WhatsApp number, email, physical address and opening hours. Choose a username, such as facebook.com/yourbusiness, so your page is easy to share.",
+        ],
+      },
+      {
+        heading: "Get customers to find you",
+        paragraphs: [
+          "Post your products with clear photos and prices. Ask happy customers to like the page and leave reviews. Add your page link on your WhatsApp Business profile, Google Business Profile, website and receipts. Reply to comments and messages quickly, because the page's response rate is shown to visitors.",
+        ],
+      },
+      {
+        heading: "Keep it safe",
+        paragraphs: [
+          "Use Meta Business Suite to manage messages and posts. Turn on two-factor authentication and add only trusted people as page admins. Do not share your Facebook password or give admin rights to strangers who promise followers. If the page is hacked, report it to Facebook and recover it through the official steps.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-spot-phishing-messages",
+    title: "How to Spot Phishing Emails and SMS Messages",
+    excerpt: "Hackers send fake messages that look like your bank, M-Pesa, Gmail or the government. Learn the signs and what to do.",
+    category: "Web & Business",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What phishing is",
+        paragraphs: [
+          "Phishing is when a scammer sends an email or SMS that looks like it comes from a real organisation. The message tries to make you click a link or call a number and give your password, PIN, OTP code or bank details. These messages can look very real, with the right logo and colours.",
+        ],
+      },
+      {
+        heading: "Warning signs",
+        list: [
+          "The message says your account is blocked, you won a prize or a parcel is waiting, and you must act fast.",
+          "It asks for your PIN, password, OTP code or full card number. No bank, Safaricom or government office asks for these by message.",
+          "The sender address or link has a small spelling mistake, such as m-pesa-secure.net instead of the official site.",
+          "The message starts with Dear Customer instead of your name.",
+          "The link is long, shortened or uses a strange ending.",
+        ],
+      },
+      {
+        heading: "What to do",
+        paragraphs: [
+          "Do not click links or download attachments from a message you did not expect. Open the official app or type the official website address yourself. If you are unsure, call the organisation using the number on your bill, card or official website, not the number in the message. Report the message to the organisation and delete it.",
+        ],
+      },
+      {
+        heading: "If you already clicked",
+        paragraphs: [
+          "Disconnect the device from the internet if you downloaded a file. Change the password of the affected account from another device, and turn on two-factor authentication. Check your bank and M-Pesa transactions, and report any loss to your bank or Safaricom on 100 at once. Tell your contacts so they do not fall for the same message.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-migrate-website-new-host",
+    title: "How to Move Your Website to a New Host Without Losing It",
+    excerpt: "Changing web hosts can make your site faster or cheaper. Follow these steps so your site, email and forms keep working.",
+    category: "Web & Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Plan and back up first",
+        paragraphs: [
+          "Choose the new host and set up an account. Take a full backup of your old site, including files and database, and download it to your computer. Keep the old hosting active until the new site works properly. If you use email on the domain, note the mail settings before you change anything.",
+        ],
+      },
+      {
+        heading: "Copy the site to the new host",
+        list: [
+          "Upload the website files to the new hosting account.",
+          "Create a database on the new host and import your database backup.",
+          "Update the website configuration file with the new database name, user and password.",
+          "Install or copy the SSL certificate on the new host.",
+          "Test the site using the temporary preview address the host gives you.",
+        ],
+      },
+      {
+        heading: "Change the domain settings",
+        paragraphs: [
+          "Lower the TTL or time-to-live in your DNS settings a day before the move, so the change spreads quickly. Then point your domain nameservers or A record to the new host. Give it a few hours to reach all networks. Keep the old host running for a day or two in case anything was missed.",
+        ],
+      },
+      {
+        heading: "Test everything after the move",
+        paragraphs: [
+          "Open the home page, main pages, forms, online shop and payment pages on a phone and a computer. Send and receive a test email. Check that images load and the padlock is shown. When all is well, cancel the old hosting after confirming your backups. We can help you move your website, email and domain safely.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-website-content-business",
+    title: "How to Write Simple, Clear Content for Your Business Website",
+    excerpt: "Your website should tell visitors what you do, why they should choose you and how to contact you. Here is a simple writing guide.",
+    category: "Web & Business",
+    date: "2026-11-30",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Start with the home page",
+        paragraphs: [
+          "On the first screen, write a clear headline that says what you do and where you are. For example, Plumbing services in Nakuru, open 24 hours. Add one short line on the main benefit, such as fast response or fair prices. Then add a button like Call Now or WhatsApp Us.",
+        ],
+      },
+      {
+        heading: "Pages every business needs",
+        list: [
+          "About: who you are, where you work and why customers can trust you.",
+          "Services or Products: what you offer, with starting prices or a way to get a quote.",
+          "Contact: phone, WhatsApp, email, physical address, opening hours and a map if possible.",
+          "Photos: real pictures of your work, shop or team.",
+        ],
+      },
+      {
+        heading: "Write like you talk",
+        paragraphs: [
+          "Use short sentences and simple words. Say what the customer gets, not how clever your company is. Use the words your customers search for, such as the service and the town. Check spelling and keep paragraphs short so they are easy to read on a phone. Add trust signals like years of experience, licences and customer reviews.",
+        ],
+      },
+      {
+        heading: "Review and update",
+        paragraphs: [
+          "Ask a customer or friend to read the pages and tell you if anything is confusing. Make sure every phone number and link works. Update your prices, offers and photos each season. Good content helps visitors become customers and helps Google understand your business. We write website content and build sites for Kenyan businesses.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
