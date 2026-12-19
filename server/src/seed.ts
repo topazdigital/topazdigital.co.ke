@@ -112,8 +112,8 @@ async function main() {
   const hosting = await loadJson("seed_hosting.json");
   for (const h of hosting) {
     await exec(
-      "INSERT INTO hosting_plans (slug,name,price,period,storage,bandwidth,features,popular,sort_order) VALUES (?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE name=VALUES(name)",
-      [h.slug, h.name, h.price, h.period, h.storage, h.bandwidth, JSON.stringify(h.features), h.popular ? 1 : 0, h.sort_order]
+      "INSERT INTO hosting_plans (slug,name,category,price,yearly_price,period,storage,bandwidth,features,popular,sort_order) VALUES (?,?,?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE name=VALUES(name), category=VALUES(category), price=VALUES(price), yearly_price=VALUES(yearly_price), period=VALUES(period), storage=VALUES(storage), bandwidth=VALUES(bandwidth), features=VALUES(features), popular=VALUES(popular), sort_order=VALUES(sort_order)",
+      [h.slug, h.name, h.category || "shared", h.price, h.yearly_price || 0, h.period, h.storage, h.bandwidth, JSON.stringify(h.features), h.popular ? 1 : 0, h.sort_order]
     );
   }
   console.log("Hosting seeded:", hosting.length);

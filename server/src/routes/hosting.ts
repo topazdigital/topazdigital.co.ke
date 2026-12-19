@@ -31,11 +31,14 @@ router.post("/orders", async (req, res) => {
   if (domain && !/^[a-z0-9.-]+\.[a-z]{2,}$/.test(domain)) {
     return res.status(400).json({ error: "Enter a valid domain name, for example yourbrand.co.ke, or leave it blank." });
   }
-  const price = Number(plan.price);
-  if (!(price > 0)) return res.status(500).json({ error: "This plan has no price yet. Please contact us." });
+  const monthly = Number(plan.price);
+  const yearly = Number(plan.yearly_price || 0) || monthly * 12;
+  if (!(monthly > 0)) return res.status(500).json({ error: "This plan has no price yet. Please contact us." });
   const months = Number(b.months);
   if (months !== 1 && months !== 12) return res.status(400).json({ error: "Choose 1 month or 12 months." });
-  const amount = price * months;
+  const unit = months === 12 ? yearly : monthly;
+  if (!(unit > 0)) return res.status(500).json({ error: "This plan has no price for that period. Please contact us." });
+  const amount = unit;
   try {
     const order = await createServiceOrder({
       kind: "hosting",
@@ -47,8 +50,10 @@ router.post("/orders", async (req, res) => {
         plan_id: plan.id,
         slug: plan.slug,
         name: plan.name,
-        price,
-        unit_price: price,
+        category: plan.category || "shared",
+        price: monthly,
+        yearly_price: yearly,
+        unit_price: unit,
         period: plan.period || "month",
         months,
         domain,

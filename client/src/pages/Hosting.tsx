@@ -13,11 +13,25 @@ import OrderModal from "@/components/OrderModal";
 
 const perks = [
   { icon: Zap, title: "Fast SSD storage", desc: "Your pages load quickly, even at busy times." },
-  { icon: ShieldCheck, title: "Free SSL security", desc: "A padlock and HTTPS on every website." },
-  { icon: DatabaseBackup, title: "Daily backups", desc: "We keep safe copies so you never lose your site." },
+  { icon: ShieldCheck, title: "Free SSL security", desc: "A padlock and HTTPS on web hosting plans." },
+  { icon: DatabaseBackup, title: "Backups included", desc: "Web hosting plans keep safe copies of your site." },
   { icon: Headphones, title: "Local support", desc: "Real people in Kenya, ready to help by phone." },
   { icon: Cloud, title: "99.9% uptime", desc: "Reliable servers so your business stays online." },
-  { icon: LockKeyhole, title: "cPanel control", desc: "Easy email, files and database management." },
+  { icon: LockKeyhole, title: "cPanel control", desc: "Easy email, files and database management on web hosting." },
+];
+
+const categoryLabel: Record<string, string> = {
+  shared: "Shared hosting",
+  vps: "Linux VPS",
+  managed: "Managed cloud",
+  kenya: "Kenya VPS",
+};
+
+const groups = [
+  { key: "shared", title: "Web Hosting", desc: "cPanel shared hosting with free SSL, daily backups and 1-click WordPress." },
+  { key: "vps", title: "Linux VPS Hosting", desc: "Root access and dedicated resources. Servers in Europe and the USA." },
+  { key: "managed", title: "Managed Cloud Hosting", desc: "We manage the server for you. Unlimited websites and email accounts." },
+  { key: "kenya", title: "Kenya Cloud VPS", desc: "Servers in Nairobi for fast local loading." },
 ];
 
 const faqLd = {
@@ -109,9 +123,9 @@ export default function Hosting() {
   return (
     <>
       <SEO
-        title="Web Hosting in Kenya | Fast, Secure & Local Support | Topaz Digital"
-        description="Fast, secure and reliable web hosting in Kenya. Shared, VPS and dedicated plans with 99.9% uptime, free SSL, daily backups and local support."
-        keywords="web hosting Kenya, hosting Nairobi, VPS hosting Kenya, secure hosting, cPanel hosting"
+        title="Web Hosting in Kenya | Shared, VPS & Cloud Plans | Topaz Digital"
+        description="Fast, secure and reliable web hosting in Kenya. Shared cPanel hosting, Linux VPS, managed cloud and Kenya VPS plans. Pay month by month or for 12 months by M-Pesa."
+        keywords="web hosting Kenya, hosting Nairobi, VPS hosting Kenya, secure hosting, cPanel hosting, cloud hosting Kenya"
       />
 
       <PageHero
@@ -125,7 +139,7 @@ export default function Hosting() {
             </span>
           </>
         }
-        description="Fast, secure and reliable hosting built for Kenyan businesses. 99.9% uptime, free SSL, daily backups and a local team you can actually reach."
+        description="Fast, secure and reliable hosting built for Kenyan businesses. Shared web hosting with cPanel, VPS servers with root access, and a local team you can actually reach."
         visual={<HostingVisual />}
       >
         <a href="#plans" className="btn-primary">View Hosting Plans <ArrowRight size={17} /></a>
@@ -137,71 +151,88 @@ export default function Hosting() {
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow justify-center">Simple Pricing</span>
             <h2 className="section-title mt-3">Choose the plan that fits you.</h2>
-            <p className="lead mt-4">No hidden fees. No long contracts. Upgrade, downgrade or cancel whenever you need.</p>
+            <p className="lead mt-4">Shared web hosting, Linux VPS, managed cloud and Kenya VPS. Pay for 1 month or 12 months by M-Pesa.</p>
           </div>
 
-          <div className="mt-8 flex snap-x gap-4 overflow-x-auto px-1 pb-3 sm:mt-12 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 xl:grid-cols-4">
-            {plans.map((h) => {
-              const features = parseFeatures(h.features);
-              const popular = Boolean(h.popular);
-              return (
-                <div
-                  key={h.id || h.slug}
-                  className={`relative flex w-[84%] shrink-0 snap-start flex-col rounded-[2rem] p-5 transition-all duration-300 hover:-translate-y-1.5 sm:w-auto sm:p-7 ${
-                    popular
-                      ? "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-blue"
-                      : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
-                  }`}
-                >
-                  {popular && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-topaz-500 px-4 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-white shadow-orange">
-                      Most Popular
-                    </span>
-                  )}
-                  <div className="flex items-center justify-between">
-                    <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${popular ? "bg-white/15 text-white" : "bg-brand-50 text-brand-600"}`}>
-                      <Server size={21} />
-                    </span>
-                    {!popular && <span className="text-[10px] font-extrabold uppercase tracking-wider text-navy-400">{String(h.name).toLowerCase().includes("vps") ? "VPS hosting" : "Shared hosting"}</span>}
+          {groups.map((g) => {
+            const list = plans.filter((h) => (h.category || "shared") === g.key);
+            if (!list.length) return null;
+            return (
+              <div key={g.key} className="mt-10 sm:mt-14">
+                <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+                  <div>
+                    <h3 className="font-display text-xl font-extrabold tracking-tight text-navy-950 sm:text-2xl">{g.title}</h3>
+                    <p className="mt-1 text-sm text-navy-600">{g.desc}</p>
                   </div>
-                  <h3 className="mt-5 font-display text-xl font-extrabold">{h.name}</h3>
-                  <div className="mt-3 flex items-end gap-1">
-                    <span className="text-sm font-bold">KES</span>
-                    <span className="font-display text-[2.4rem] font-extrabold leading-none tracking-tight">{Number(h.price).toLocaleString()}</span>
-                    <span className={`pb-1 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>/{h.period || "month"}</span>
-                  </div>
-                  <p className={`mt-2 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>{h.storage} · {h.bandwidth}</p>
-                  <p className={`mt-1 text-[11px] font-extrabold ${popular ? "text-topaz-200" : "text-brand-700"}`}>or KES {(Number(h.price) * 12).toLocaleString()} for 12 months</p>
-
-                  <ul className="mt-6 flex-1 space-y-3">
-                    {features.map((f) => (
-                      <li key={f} className={`flex items-start gap-2.5 text-sm ${popular ? "text-brand-50" : "text-navy-700"}`}>
-                        <CheckCircle2 size={16} className={`mt-0.5 shrink-0 ${popular ? "text-topaz-300" : "text-topaz-500"}`} /> {f}
-                      </li>
-                    ))}
-                  </ul>
-
-                  <button
-                    type="button"
-                    onClick={() => setBuying(h)}
-                    className={`mt-7 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-3 text-sm font-extrabold transition ${
-                      popular
-                        ? "bg-topaz-500 text-white shadow-orange hover:bg-topaz-600"
-                        : "bg-navy-950 text-white hover:bg-brand-700"
-                    }`}
-                  >
-                    Order Now <ArrowRight size={15} />
-                  </button>
-                  <a href="tel:+254723744915" className={`mt-3 text-center text-[11px] font-bold ${popular ? "text-brand-100 hover:text-white" : "text-navy-500 hover:text-brand-700"}`}>
-                    Or call +254 723 744 915
-                  </a>
+                  <p className="text-xs font-semibold text-navy-500">{list.length} plan{list.length === 1 ? "" : "s"}</p>
                 </div>
-              );
-            })}
-          </div>
 
-          <p className="mt-7 text-center text-xs font-medium text-navy-500">
-            All prices are in Kenyan Shillings per month. Pay for 1 month or 12 months by M-Pesa. A domain name is sold separately.
+                <div className={`mt-5 flex snap-x gap-4 overflow-x-auto px-1 pb-3 sm:grid sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 ${list.length >= 4 ? "sm:grid-cols-2 xl:grid-cols-4" : "sm:grid-cols-2 lg:grid-cols-3"}`}>
+                  {list.map((h) => {
+                    const features = parseFeatures(h.features);
+                    const popular = Boolean(h.popular);
+                    const yearly = Number(h.yearly_price || 0) || Number(h.price) * 12;
+                    return (
+                      <div
+                        key={h.id || h.slug}
+                        className={`relative flex w-[84%] shrink-0 snap-start flex-col rounded-[2rem] p-5 transition-all duration-300 hover:-translate-y-1.5 sm:w-auto sm:p-7 ${
+                          popular
+                            ? "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-blue"
+                            : "border border-navy-100 bg-white text-navy-950 shadow-card hover:shadow-soft"
+                        }`}
+                      >
+                        {popular && (
+                          <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-topaz-500 px-4 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-white shadow-orange">
+                            Most Popular
+                          </span>
+                        )}
+                        <div className="flex items-center justify-between">
+                          <span className={`flex h-11 w-11 items-center justify-center rounded-2xl ${popular ? "bg-white/15 text-white" : "bg-brand-50 text-brand-600"}`}>
+                            <Server size={21} />
+                          </span>
+                          {!popular && <span className="text-[10px] font-extrabold uppercase tracking-wider text-navy-400">{categoryLabel[h.category || "shared"] || "Hosting"}</span>}
+                        </div>
+                        <h4 className="mt-5 font-display text-xl font-extrabold">{h.name}</h4>
+                        <div className="mt-3 flex items-end gap-1">
+                          <span className="text-sm font-bold">KES</span>
+                          <span className="font-display text-[2.4rem] font-extrabold leading-none tracking-tight">{Number(h.price).toLocaleString()}</span>
+                          <span className={`pb-1 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>/{h.period || "month"}</span>
+                        </div>
+                        <p className={`mt-2 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>{h.storage} · {h.bandwidth}</p>
+                        <p className={`mt-1 text-[11px] font-extrabold ${popular ? "text-topaz-200" : "text-brand-700"}`}>or KES {yearly.toLocaleString()} for 12 months</p>
+
+                        <ul className="mt-6 flex-1 space-y-3">
+                          {features.map((f) => (
+                            <li key={f} className={`flex items-start gap-2.5 text-sm ${popular ? "text-brand-50" : "text-navy-700"}`}>
+                              <CheckCircle2 size={16} className={`mt-0.5 shrink-0 ${popular ? "text-topaz-300" : "text-topaz-500"}`} /> {f}
+                            </li>
+                          ))}
+                        </ul>
+
+                        <button
+                          type="button"
+                          onClick={() => setBuying(h)}
+                          className={`mt-7 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-3 text-sm font-extrabold transition ${
+                            popular
+                              ? "bg-topaz-500 text-white shadow-orange hover:bg-topaz-600"
+                              : "bg-navy-950 text-white hover:bg-brand-700"
+                          }`}
+                        >
+                          Order Now <ArrowRight size={15} />
+                        </button>
+                        <a href="tel:+254723744915" className={`mt-3 text-center text-[11px] font-bold ${popular ? "text-brand-100 hover:text-white" : "text-navy-500 hover:text-brand-700"}`}>
+                          Or call +254 723 744 915
+                        </a>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })}
+
+          <p className="mt-8 text-center text-xs font-medium text-navy-500">
+            All prices are in Kenyan Shillings. Pay for 1 month or 12 months by M-Pesa. A domain name is sold separately.
           </p>
         </div>
       </section>
@@ -210,7 +241,7 @@ export default function Hosting() {
         <div className="container-x">
           <div className="rounded-[2rem] border border-navy-100 bg-[#f8faff] p-4 sm:rounded-[2.25rem] sm:p-9">
             <div className="mx-auto max-w-2xl text-center">
-              <span className="eyebrow justify-center">Every Plan Includes</span>
+              <span className="eyebrow justify-center">Why Host With Us</span>
               <h2 className="mt-3 font-display text-2xl font-extrabold tracking-tight text-navy-950 sm:text-3xl">The essentials, taken care of.</h2>
             </div>
             <div className="mt-5 grid gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
@@ -268,7 +299,7 @@ export default function Hosting() {
       {buying && (
         <OrderModal
           kind="hosting"
-          title={`${buying.name} hosting`}
+          title={buying.name}
           lines={[
             { label: "Plan", value: buying.name },
             { label: "Billing", value: `1 ${buying.period || "month"}` },
@@ -276,7 +307,14 @@ export default function Hosting() {
             ...(buying.bandwidth ? [{ label: "Bandwidth", value: buying.bandwidth }] : []),
           ]}
           total={Number(buying.price)}
-          plan={{ slug: buying.slug, name: buying.name, price: Number(buying.price), period: buying.period }}
+          plan={{
+            slug: buying.slug,
+            name: buying.name,
+            category: buying.category || "shared",
+            price: Number(buying.price),
+            yearly_price: Number(buying.yearly_price || 0),
+            period: buying.period,
+          }}
           onClose={() => setBuying(null)}
         />
       )}

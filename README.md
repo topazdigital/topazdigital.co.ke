@@ -115,7 +115,11 @@ Domain search and hosting plans now take real orders. A customer checks a domain
 ### Database (run once on an existing database)
 ```
 mysql -u USER -p admin_topazdigital < database/migrations/004_service_orders.sql
+mysql -u USER -p admin_topazdigital < database/migrations/005_truehost_hosting_plans.sql
 ```
+
+### Hosting plans
+`005_truehost_hosting_plans.sql` replaces the old demo plans with Truehost's real catalog: 3 shared web hosting plans (WebHosting Starter, Pro, Unlimited), 4 Linux VPS, 3 Managed Cloud and 3 Kenya Cloud VPS plans. Each row stores the monthly price (`price`), the 12-month price (`yearly_price`) and a `category` (`shared`, `vps`, `managed`, `kenya`). Checkout charges `price` for 1 month and `yearly_price` for 12 months. Prices come from truehost.co.ke (December 2026). The same list is in `database/seed_hosting.json` and `client/src/data/hosting.json` (fallback when the API is down). To change a price, update the `hosting_plans` row in the database (and the two JSON files if you want the fallback to match). Reseller plans and email hosting are not on the public page yet.
 
 ### Domain registration (Truehost Domains Reseller API)
 Open a reseller account on truehost.co.ke, ask support to switch on domain reselling, top up your reseller balance, and create an API key under **Domains Reseller > API settings**. Then add to `server/.env`:
@@ -135,9 +139,9 @@ WHM_HOST=server hostname from your host
 WHM_PORT=2087
 WHM_USER=your WHM username
 WHM_TOKEN=api-token
-WHM_PLAN_MAP={"starter":"starter","business":"business","premium":"premium"}
+WHM_PLAN_MAP={"webhosting-starter":"starter","webhosting-pro":"business","webhosting-unlimited":"unlimited"}
 ```
-Customers choose 1 month or 12 months at checkout and pay the full amount once by M-Pesa. After payment, the site creates the cPanel account, stores the login in the admin page, sets the expiry date, and marks the order Active. VPS orders and orders with no domain name are set up by hand: create them, add the details under **Edit details**, then mark the order Active.
+The WHM package names on the right must exist in **WHM > Packages**; change them to match your packages. Customers choose 1 month or 12 months at checkout and pay the full amount once by M-Pesa. After payment, shared web hosting orders create the cPanel account, store the login in the admin page, set the expiry date, and mark the order Active. VPS, managed cloud and Kenya VPS orders (and orders with no domain name) are set up by hand: create them at Truehost, add the details under **Edit details**, then mark the order Active.
 
 ### M-Pesa for these orders
 The same PayHero keys used by the shop (`PAYHERO_USERNAME`, `PAYHERO_PASSWORD`, `PAYHERO_CHANNEL_ID`) handle domain and hosting payments.

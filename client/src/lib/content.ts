@@ -57,7 +57,7 @@ export const cyberFaqs: Faq[] = [
 export const hostingFaqs: Faq[] = [
   {
     q: "Can you move my existing website to Topaz hosting?",
-    a: "Yes. We migrate your files, database and email, then check everything works before switching. Basic migration is free on the Business plan and above.",
+    a: "Yes. Free migration is included with the web hosting plans. We move your files, database and email, then check everything works before switching.",
   },
   {
     q: "Do I need a domain name as well?",
@@ -69,7 +69,7 @@ export const hostingFaqs: Faq[] = [
   },
   {
     q: "How do I pay?",
-    a: "Pay by M-Pesa or bank transfer. We accept monthly and annual payments. Annual plans save you money.",
+    a: "Pay by M-Pesa at checkout. You can pay for 1 month or 12 months. The 12-month price is lower than paying monthly for a full year.",
   },
   {
     q: "Do you help set up my website?",

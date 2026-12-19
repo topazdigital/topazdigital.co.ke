@@ -10,7 +10,7 @@ type Props = {
   total: number;
   sld?: string;
   tld?: string;
-  plan?: { slug: string; name: string; price: number; period?: string };
+  plan?: { slug: string; name: string; category?: string; price: number; yearly_price?: number; period?: string };
   onClose: () => void;
 };
 
@@ -22,14 +22,16 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
   const [form, setForm] = useState(empty);
   const [step, setStep] = useState<Step>("form");
   const monthly = kind === "hosting" ? Number(plan?.price || total) : Number(total);
-  const [months, setMonths] = useState<number>(kind === "hosting" && plan?.slug !== "vps" ? 12 : 1);
+  const yearly = Number(plan?.yearly_price || 0) || monthly * 12;
+  const category = plan?.category || "shared";
+  const [months, setMonths] = useState<number>(kind === "hosting" && category === "shared" ? 12 : 1);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [info, setInfo] = useState("");
   const [ref, setRef] = useState("");
   const [amount, setAmount] = useState(total);
   const [orderStatus, setOrderStatus] = useState("");
-  const displayAmount = ref ? amount : kind === "hosting" ? monthly * months : Number(total);
+  const displayAmount = ref ? amount : kind === "hosting" ? (months === 12 ? yearly : monthly) : Number(total);
   const shownLines = lines.map((l) => (l.label === "Billing" ? { ...l, value: months === 12 ? "12 months" : "1 month" } : l));
   const timer = useRef<number | null>(null);
   const stopped = useRef(false);
@@ -212,7 +214,7 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
                       className={`rounded-2xl border p-3 text-left transition ${months === 12 ? "border-brand-600 bg-brand-50 ring-2 ring-brand-200" : "border-navy-100 bg-white hover:border-brand-200"}`}
                     >
                       <span className="block text-xs font-extrabold text-navy-950">12 months</span>
-                      <span className="mt-0.5 block font-display text-base font-extrabold text-topaz-600">KES {(monthly * 12).toLocaleString()}</span>
+                      <span className="mt-0.5 block font-display text-base font-extrabold text-topaz-600">KES {yearly.toLocaleString()}</span>
                       <span className="mt-0.5 block text-[10px] font-semibold text-navy-500">One full year, paid once</span>
                     </button>
                     <button
@@ -271,9 +273,9 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
                       Use a domain you already own. Need a new one? <a href="/domains" className="font-bold text-brand-700 underline">Register a domain first</a>, or leave this blank and we will ask you on WhatsApp.
                     </p>
                   </div>
-                  {plan?.slug === "vps" && (
+                  {category !== "shared" && (
                     <p className="rounded-xl border border-topaz-200 bg-topaz-50 px-3.5 py-2.5 text-xs font-semibold leading-relaxed text-navy-700">
-                      Our team sets up VPS servers by hand. After you pay, we will contact you on WhatsApp to confirm the setup.
+                      Our team sets up VPS and cloud servers by hand. After you pay, we will contact you on WhatsApp to confirm the setup.
                     </p>
                   )}
                   <div>

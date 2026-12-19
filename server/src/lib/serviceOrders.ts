@@ -115,8 +115,9 @@ async function provisionHosting(o: any, item: Record<string, any>) {
     await waitForManual(o.id, `Waiting for manual setup. The order covers ${term}. Add WHM_HOST, WHM_USER and WHM_TOKEN to server/.env, then click Retry automatic setup.`);
     return;
   }
-  if (String(item.slug || "") === "vps") {
-    await waitForManual(o.id, `VPS orders are set up by hand. The order covers ${term}. Create the VPS, add the login details below, then mark this order Active.`);
+  const category = String(item.category || (String(item.slug || "") === "vps" ? "vps" : "shared"));
+  if (category !== "shared") {
+    await waitForManual(o.id, `${item.name || "VPS and cloud"} orders are set up by hand at Truehost. The order covers ${term}. Create the server, add the login details below, then mark this order Active.`);
     return;
   }
   const domain = normalizeDomain(item.domain || "");
