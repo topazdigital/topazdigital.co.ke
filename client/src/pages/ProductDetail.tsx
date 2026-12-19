@@ -5,6 +5,7 @@ import { productsApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
+import ShareButtons from "@/components/ShareButtons";
 import { fallbackProducts, getFallbackProduct } from "@/lib/fallback";
 import { useCart } from "@/lib/cart";
 import { waLink } from "@/lib/site";
@@ -259,6 +260,12 @@ export default function ProductDetail() {
           </div>
         </section>
       )}
+
+      <section className="pb-6">
+        <div className="container-x flex justify-center">
+          <ShareButtons title={`${p.title} | Topaz Digital Shop`} text={`${p.title} from Topaz Digital Shop.`} className="justify-center" />
+        </div>
+      </section>
 
       <CtaBanner
         title="Want It Installed and Customised for You?"

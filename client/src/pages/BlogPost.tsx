@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock3, MessageCircle, Phone, Share2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2, Clock3, MessageCircle, Phone } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
@@ -9,7 +9,8 @@ import RichText from "@/components/RichText";
 import { blogPosts, getBlogPost } from "@/lib/content";
 import { officialResources, siteResources } from "@/lib/resources";
 import { autoLink } from "@/lib/autolink";
-import { guideImage, imageCredit } from "@/lib/blogImages";
+import { guideImage, guideShareImage, imageCredit } from "@/lib/blogImages";
+import ShareButtons from "@/components/ShareButtons";
 import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
 
@@ -69,6 +70,7 @@ export default function BlogPost() {
   const officialLinks = officialResources[post.category] || [];
   const shareText = `Check out this guide from Topaz Digital: ${post.title}`;
   const postImage = guideImage(post.image, post.category);
+  const shareImage = guideShareImage(post.category, post.image);
   const credit = imageCredit(postImage);
 
   // Add a few contextual internal links inside the text of every guide.
@@ -96,7 +98,7 @@ export default function BlogPost() {
 
   return (
     <>
-      <SEO title={`${post.title} | Topaz Digital`} description={post.excerpt} keywords={`${post.category}, Kenya, guide, Topaz Digital`} image={postImage} jsonLd={jsonLd} />
+      <SEO title={`${post.title} | Topaz Digital`} description={post.excerpt} keywords={`${post.category}, Kenya, guide, Topaz Digital`} image={shareImage} imageAlt={post.title} type="article" publishedTime={post.date} jsonLd={jsonLd} />
 
       <PageHero
         eyebrow={post.category}
@@ -188,12 +190,7 @@ export default function BlogPost() {
 
             <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-navy-100 pt-6">
               <Link to="/blog" className="btn-ghost !px-0"><ArrowLeft size={15} /> All guides</Link>
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="mr-1 inline-flex items-center gap-1.5 text-xs font-bold text-navy-500"><Share2 size={14} /> Share:</span>
-                <a href={waLink(`${shareText} ${SITE.baseUrl}/blog/${post.slug}`)} target="_blank" rel="noopener noreferrer" className="chip !border-emerald-200 !text-emerald-700"><MessageCircle size={14} /> WhatsApp</a>
-                <a href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(`${SITE.baseUrl}/blog/${post.slug}`)}`} target="_blank" rel="noopener noreferrer" className="chip">X</a>
-                <a href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${SITE.baseUrl}/blog/${post.slug}`)}`} target="_blank" rel="noopener noreferrer" className="chip">Facebook</a>
-              </div>
+              <ShareButtons url={`${SITE.baseUrl}/blog/${post.slug}`} title={post.title} text={shareText} />
             </div>
           </article>
 

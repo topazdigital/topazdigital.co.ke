@@ -9,7 +9,8 @@
     "dev:client": "npm --workspace client run dev",
     "dev:server": "npm --workspace server run dev",
     "sitemap": "node scripts/generate-sitemap.mjs",
-    "build": "node scripts/generate-sitemap.mjs && npm --workspace server run build && npm --workspace client run build",
+    "meta": "tsx scripts/generate-meta.ts",
+    "build": "node scripts/generate-sitemap.mjs && tsx scripts/generate-meta.ts && npm --workspace server run build && npm --workspace client run build",
     "start": "npm --workspace server run start"
   },
   "devDependencies": {

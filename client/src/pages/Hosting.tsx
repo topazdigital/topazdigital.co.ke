@@ -10,6 +10,7 @@ import { fallbackHosting, parseFeatures } from "@/lib/fallback";
 import { hostingFaqs } from "@/lib/content";
 import { Helmet } from "react-helmet-async";
 import OrderModal from "@/components/OrderModal";
+import ShareButtons from "@/components/ShareButtons";
 
 const perks = [
   { icon: Zap, title: "Fast SSD storage", desc: "Your pages load quickly, even at busy times." },
@@ -170,7 +171,7 @@ export default function Hosting() {
             const list = plans.filter((h) => (h.category || "shared") === g.key);
             if (!list.length) return null;
             return (
-              <div key={g.key} className="mt-10 sm:mt-14">
+              <div key={g.key} id={g.key} className="mt-10 scroll-mt-28 sm:mt-14">
                 <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
                   <div>
                     <h3 className="font-display text-xl font-extrabold tracking-tight text-navy-950 sm:text-2xl">{g.title}</h3>
@@ -299,6 +300,12 @@ export default function Hosting() {
               </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="pb-6">
+        <div className="container-x flex justify-center">
+          <ShareButtons title="Web Hosting in Kenya | Topaz Digital" text="Web hosting, VPS and cloud hosting plans in Kenya. Pay by M-Pesa." className="justify-center" />
         </div>
       </section>
 

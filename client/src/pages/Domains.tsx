@@ -5,6 +5,7 @@ import { ArrowRight, BadgeCheck, CheckCircle2, Globe2, Headphones, RefreshCw, Se
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
+import ShareButtons from "@/components/ShareButtons";
 import { Squiggle } from "@/components/Brand";
 import { fallbackDomains } from "@/lib/fallback";
 import OrderModal from "@/components/OrderModal";
@@ -279,6 +280,12 @@ export default function Domains() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="pb-6">
+        <div className="container-x flex justify-center">
+          <ShareButtons title="Domain Registration in Kenya | Topaz Digital" text="Search and register .co.ke, .com and more with Topaz Digital." className="justify-center" />
         </div>
       </section>
 

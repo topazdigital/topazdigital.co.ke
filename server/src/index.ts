@@ -1,4 +1,5 @@
 import express from "express";
+import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import cors from "cors";
@@ -25,6 +26,7 @@ import mpesaRoutes from "./routes/mpesa.js";
 import trackRoutes from "./routes/track.js";
 import blogsRoutes from "./routes/blogs.js";
 import imageRoutes from "./routes/images.js";
+import { getPageMeta, injectMeta } from "./lib/shareMeta.js";
 
 dotenv.config();
 
@@ -95,11 +97,28 @@ function setStaticCache(res: express.Response, filePath: string) {
 app.use("/uploads", express.static("uploads", { setHeaders: setStaticCache }));
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const clientDist = path.resolve(__dirname, "..", "..", "client", "dist");
-app.use(express.static(clientDist, { setHeaders: setStaticCache }));
-app.get("*", (req, res, next) => {
+// index: false sends every page request through the meta-tag injection below.
+app.use(express.static(clientDist, { index: false, setHeaders: setStaticCache }));
+
+let indexCache: { at: number; html: string } | null = null;
+function indexTemplate(): string {
+  const file = path.join(clientDist, "index.html");
+  const mtime = fs.statSync(file).mtimeMs;
+  if (!indexCache || indexCache.at !== mtime) indexCache = { at: mtime, html: fs.readFileSync(file, "utf8") };
+  return indexCache.html;
+}
+
+app.get("*", async (req, res, next) => {
   if (req.path.startsWith("/api") || req.path.startsWith("/uploads")) return next();
   res.setHeader("Cache-Control", "no-cache");
-  res.sendFile(path.join(clientDist, "index.html"), (err) => { if (err) next(); });
+  try {
+    // Add title, description and image tags so shared links show a preview.
+    const meta = await getPageMeta(req.path);
+    res.type("html").send(injectMeta(indexTemplate(), meta));
+  } catch (e) {
+    console.error("[share-meta]", e);
+    res.sendFile(path.join(clientDist, "index.html"), (err) => { if (err) next(); });
+  }
 });
 
 app.use((err: any, _req: express.Request, res: express.Response, _next: express.NextFunction) => {

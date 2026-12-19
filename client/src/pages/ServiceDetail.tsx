@@ -6,6 +6,7 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import { ServiceArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
+import ShareButtons from "@/components/ShareButtons";
 import ServiceIcon, { tones } from "@/components/ServiceIcon";
 import { fallbackServices, getFallbackService } from "@/lib/fallback";
 import { waLink } from "@/lib/site";
@@ -229,6 +230,12 @@ export default function ServiceDetail() {
           </div>
         </section>
       )}
+
+      <section className="pb-6">
+        <div className="container-x flex justify-center">
+          <ShareButtons title={`${s.title} in Kenya | Topaz Digital`} text={`${s.title} in Kenya from Topaz Digital.`} className="justify-center" />
+        </div>
+      </section>
 
       <CtaBanner
         title="Ready to Start Your Project?"

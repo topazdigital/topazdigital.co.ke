@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import { CyberArt } from "@/components/Graphics";
 import CtaBanner from "@/components/CtaBanner";
+import ShareButtons from "@/components/ShareButtons";
 import ServiceIcon from "@/components/ServiceIcon";
 import { fallbackCyber, getFallbackCyberService } from "@/lib/fallback";
 import { waLink } from "@/lib/site";
@@ -341,6 +342,12 @@ export default function CyberDetail() {
           </div>
         </section>
       )}
+
+      <section className="pb-6">
+        <div className="container-x flex justify-center">
+          <ShareButtons title={`${c.title} | Topaz Digital`} text={`${c.title} in Kenya from Topaz Digital.`} className="justify-center" />
+        </div>
+      </section>
 
       <CtaBanner
         title="Let’s Handle That Application for You?"
