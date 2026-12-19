@@ -3741,6 +3741,796 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-extend-visitor-visa-kenya",
+    title: "How to Extend a Visitor Visa in Kenya",
+    excerpt: "Planning to stay longer as a visitor? Apply for an extension on eFNS before your current visa expires.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Apply before your visa ends",
+        paragraphs: [
+          "A visitor visa allows you to stay in Kenya for a limited time. If you need more time for tourism, family visits or short courses, apply for an extension before your current visa or visitor permit expires. Staying after the expiry date can lead to fines and problems on future trips.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "Your passport bio page and the page with your entry stamp.",
+          "A passport photo.",
+          "A short letter explaining why you want to stay longer.",
+          "Proof of funds and a return flight booking, where asked.",
+          "A host letter or hotel booking for your stay.",
+        ],
+      },
+      {
+        heading: "Steps on eFNS",
+        list: [
+          "Log in to the Electronic Foreign Nationals Services portal through eCitizen.",
+          "Open the visitor visa extension service and fill in your details and passport number.",
+          "Upload the documents asked for and state the extra time you need.",
+          "Pay the fee shown and submit the application.",
+          "Track the status online and download the approval or extension document.",
+        ],
+      },
+      {
+        heading: "While you wait",
+        paragraphs: [
+          "Keep a copy of the application and payment receipt with your passport. Carry them if you travel within Kenya during the wait. Do not start work or business on a visitor visa extension. If you want to work, apply for the correct permit instead of extending as a visitor.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-alien-id-card-kenya",
+    title: "How to Get an Alien ID Card in Kenya",
+    excerpt: "Foreigners living in Kenya with a valid permit need an alien ID card. Here is how the card is applied for and collected.",
+    category: "eCitizen",
+    date: "2026-12-18",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What the card is for",
+        paragraphs: [
+          "An alien ID card is issued by the Directorate of Immigration Services to foreign nationals who hold a valid permit to live in Kenya. It proves your status when you open a bank account, sign a lease, register a line or deal with offices. It is not a Kenyan national ID.",
+        ],
+      },
+      {
+        heading: "When to apply",
+        paragraphs: [
+          "Apply once your work permit, residence permit or dependant pass is approved. Some passes allow an alien ID, and some short visits do not. Check the conditions on your approval letter. Apply early so the card is ready before you need it.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Log in to the Electronic Foreign Nationals Services portal on eCitizen.",
+          "Open the alien ID card service and enter your passport and permit details.",
+          "Upload a passport photo and attach your permit approval letter and passport bio page.",
+          "Pay the fee shown and book an appointment for biometrics where required.",
+          "Attend the appointment at the Immigration offices with your passport and collect the card when notified.",
+        ],
+      },
+      {
+        heading: "Keep it valid",
+        paragraphs: [
+          "Renew or replace the card when your permit changes or the card expires. If you lose it, report the loss at a police station and apply for a replacement on eFNS with the police abstract. Keep a copy of the front and back in a safe place.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-psv-vehicle-licence-kenya",
+    title: "How to Get a PSV Licence for Your Vehicle in Kenya",
+    excerpt: "Do you want to use your car, van or matatu to carry passengers for pay? Here is how the PSV vehicle licence works.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-17",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Two licences are needed",
+        paragraphs: [
+          "To operate a public service vehicle, both the vehicle and the driver must be licensed. The driver needs a PSV badge, and the vehicle needs a PSV licence from NTSA. Using a private car to carry paying passengers without a PSV licence can lead to fines or impounding.",
+        ],
+      },
+      {
+        heading: "What the vehicle needs",
+        list: [
+          "A current inspection certificate from NTSA.",
+          "A valid logbook in the owner's name.",
+          "Commercial passenger insurance, not private insurance.",
+          "A driver with a valid driving licence and PSV badge for the vehicle class.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Log in to the NTSA portal through eCitizen and choose the PSV vehicle licence service.",
+          "Enter the vehicle registration number and confirm the owner details.",
+          "Upload the inspection certificate and insurance details.",
+          "Pay the fee shown and download the licence or sticker instructions.",
+          "Display the sticker as directed and keep the documents in the vehicle.",
+        ],
+      },
+      {
+        heading: "Keep it current",
+        paragraphs: [
+          "PSV licences, inspections and insurance run for limited periods. Mark the expiry dates on a calendar and renew before they lapse. County and police checks are common, so keep the vehicle documents in a folder. Check the rules for your route or app before you carry passengers.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-annual-income-tax-return-kenya",
+    title: "How to File Your Annual Income Tax Return for Business Income",
+    excerpt: "Self-employed and business owners must file an annual income tax return, not a nil return. Here is how to do it on iTax.",
+    category: "KRA & Tax",
+    date: "2026-12-16",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Do not file a nil return if you earned income",
+        paragraphs: [
+          "Every individual with a KRA PIN must file an annual income tax return for the year. If you earned business income, salary, rent or commission, your return must show it. Filing a nil return when you had income is wrong and can lead to penalties later when KRA compares your records with other data.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your KRA PIN and iTax password.",
+          "Records of all business sales for the year.",
+          "Receipts for business expenses you want to claim.",
+          "Your PAYE or withholding tax certificates, if any tax was deducted.",
+          "The current year's return form on iTax.",
+        ],
+      },
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to iTax and open the returns menu.",
+          "Select the income tax return for an individual or business for the correct year.",
+          "Fill in the business income, expenses and any other income.",
+          "Enter tax already paid through PAYE or withholding tax.",
+          "Submit the return, check the tax payable and generate a payment slip if there is a balance.",
+        ],
+      },
+      {
+        heading: "Pay what is due",
+        paragraphs: [
+          "The individual return is due by 30 June of the following year. If the return shows tax to pay, pay before the due date to avoid interest and penalties. Keep the E-slip and the return acknowledgement for at least five years. If you cannot pay in full, apply for a payment plan early.",
+        ],
+      },
+      {
+        heading: "Get help when records are messy",
+        paragraphs: [
+          "If your sales records are incomplete, start with your M-Pesa and bank statements for the year. A simple list of income and expenses is enough to begin. Ask a qualified accountant for help if you have several income streams or employees.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-change-company-name-kenya",
+    title: "How to Change a Company Name in Kenya",
+    excerpt: "Changing your company name takes a special resolution and a new certificate. Here is the process on the Business Registration Service.",
+    category: "Business",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "You need a special resolution",
+        paragraphs: [
+          "A company can change its name if the members pass a special resolution. This means at least 75% of the members who vote support the change, or the higher level set in your articles. Check your articles first, then call a meeting and record the decision.",
+        ],
+      },
+      {
+        heading: "Choose and search the new name",
+        paragraphs: [
+          "Select a name that is not already taken and does not mislead the public. Do a name search on the Business Registration Service portal on eCitizen before the meeting, so you do not pass a resolution for a rejected name. Reserve it if it is approved for use.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Select the change of company name service for your company.",
+          "Enter the old and new names and upload the special resolution.",
+          "Attach the certificate of incorporation and the name search approval.",
+          "Pay the fee shown and submit the application.",
+          "Download the new certificate of incorporation once it is issued.",
+        ],
+      },
+      {
+        heading: "Update everything after the change",
+        paragraphs: [
+          "Tell KRA, your bank, suppliers, insurers, the county office and the Registrar about the new name. Update your letterheads, invoices, website, signboard and email signatures. Keep the old and new certificates together, because some offices will ask for proof of the change.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-transfer-shares-company-kenya",
+    title: "How to Transfer Shares in a Kenyan Company",
+    excerpt: "Selling or giving shares to a partner or child? Here is the process from board approval to stamp duty and the updated CR12.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check the articles first",
+        paragraphs: [
+          "Before shares change hands, read the company's articles of association. Many companies require existing shareholders to approve a transfer before shares go to an outsider. The directors must also approve the transfer and the new shareholder's entry into the register of members.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "A signed share transfer form with buyer and seller details.",
+          "Board approval or minutes approving the transfer.",
+          "The buyer's ID, KRA PIN and passport photo.",
+          "Supporting valuation or sale agreement if shares are sold for money.",
+        ],
+      },
+      {
+        heading: "Pay stamp duty on iTax",
+        paragraphs: [
+          "Share transfers attract stamp duty with KRA. Use the iTax stamp duty service to declare the transfer, upload the documents and get an assessment. Pay the amount shown and keep the receipt and the stamped transfer form. Without stamp duty, the Registrar may not accept the change.",
+        ],
+      },
+      {
+        heading: "Update the company register",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "File the change of shareholders for the company.",
+          "Upload the stamped transfer form, board resolution and the new shareholder's details.",
+          "Pay the filing fee and download the updated CR12.",
+        ],
+      },
+      {
+        heading: "After the transfer",
+        paragraphs: [
+          "Update the register of members kept at the company office. If the shareholding changed in a big way, tell your bank and update any licences that name the owners. KRA may also need the new shareholder details in your next tax filing.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-hire-first-employee-kenya",
+    title: "How to Hire Your First Employee in Kenya",
+    excerpt: "Taking on staff for your shop or business? Here are the paperwork and registrations you need from day one.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Agree the job in writing",
+        paragraphs: [
+          "Before the employee starts, agree on the job title, duties, pay, working hours, leave and the start date. Under the Employment Act, you must give a written contract or a written statement of the main terms. Keep a signed copy for both of you. Do not take the original ID of an employee.",
+        ],
+      },
+      {
+        heading: "Pay at least the minimum wage",
+        paragraphs: [
+          "Check the current minimum wage for your town and type of work. Paying below it is against the law. Decide how often you pay, for example every month or every two weeks. Give payslips showing gross pay, deductions and net pay, and keep a record of hours worked.",
+        ],
+      },
+      {
+        heading: "Register and remit statutory deductions",
+        list: [
+          "Register as an employer with NSSF and enrol the employee.",
+          "Register with SHA and check the employee's cover.",
+          "Register for PAYE on iTax and file a monthly PAYE return even when the tax is zero.",
+          "Deduct the employee's share of NSSF and SHA, add your share, and remit on time.",
+        ],
+      },
+      {
+        heading: "Keep simple records",
+        paragraphs: [
+          "Keep contracts, IDs, NSSF and SHA numbers, pay records and leave records in a staff file. These protect you if a dispute arises and are needed during tax audits. If you end employment later, follow the notice and final dues rules in the contract and the Employment Act.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-invoice-kenya",
+    title: "How to Write a Proper Invoice for Your Business in Kenya",
+    excerpt: "A clear invoice helps you get paid faster and keeps your records straight for KRA. Here is what to include.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What every invoice needs",
+        list: [
+          "The word Invoice and a unique invoice number.",
+          "Your business name, KRA PIN, phone, email and address.",
+          "The customer's name, address and KRA PIN if they gave it.",
+          "The invoice date and the payment due date.",
+          "A clear description of each item or service, quantity, unit price and total.",
+          "VAT shown separately if your business is VAT registered.",
+          "Your payment details, such as the Paybill or till number and account name.",
+        ],
+      },
+      {
+        heading: "If you are VAT registered",
+        paragraphs: [
+          "VAT registered businesses must issue invoices that meet KRA rules. Many businesses must also use eTIMS to generate or transmit invoices. Check with KRA or your accountant whether eTIMS applies to you. Keep buyer PIN details so the customer can claim input VAT where allowed.",
+        ],
+      },
+      {
+        heading: "Send and follow up",
+        paragraphs: [
+          "Send the invoice as soon as you deliver the goods or finish the work. Use email or WhatsApp and keep proof that you sent it. Write clear payment terms, for example payment within seven days. If the invoice is not paid, send a polite reminder with the invoice number and due date before taking further steps.",
+        ],
+      },
+      {
+        heading: "Keep copies",
+        paragraphs: [
+          "Number your invoices in order and keep a copy of each one. Mark the date you received payment and the payment method. Good invoice records make it easier to file monthly VAT, track unpaid bills and file your annual tax return.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-price-products-small-business",
+    title: "How to Price Your Products for a Small Business",
+    excerpt: "Price too low and you make no profit. Price too high and customers leave. Use these simple steps to set a fair price.",
+    category: "Business",
+    date: "2026-12-11",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know your cost per item",
+        paragraphs: [
+          "Start with what you pay for one item, including transport to your shop, packaging and any processing. That is your direct cost. If you buy a bag of stock, divide its cost by the number of items in the bag so you know the cost of one piece.",
+        ],
+      },
+      {
+        heading: "Add your overheads",
+        paragraphs: [
+          "List your monthly fixed costs such as rent, electricity, airtime, wages, and transport. Divide the total by the number of items you expect to sell in a month. Add that share to each item so every sale helps pay the bills.",
+        ],
+      },
+      {
+        heading: "Choose a profit margin",
+        paragraphs: [
+          "Add a profit on top of your total cost. The right margin depends on the product. Fast-moving cheap items can take a smaller margin, while slow or unique items need more. Check what competitors charge so your price is not far from the market. Do not compete only on cheap prices, because one price cut can wipe out your profit.",
+        ],
+      },
+      {
+        heading: "Test and review",
+        paragraphs: [
+          "Try the price for a few weeks and watch your sales and profit. If items sell fast and you run out often, the price may be too low. If stock stays too long, check whether the price, quality or marketing is the problem. Review prices when supplier costs change instead of keeping the same price for months.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-keep-simple-bookkeeping",
+    title: "How to Keep Simple Books for Your Small Business",
+    excerpt: "You do not need a complex system to know if your business makes money. Here is a simple way to record income and expenses.",
+    category: "Business",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Separate business and personal money",
+        paragraphs: [
+          "Use a separate M-Pesa line, till or bank account for business. Do not mix stock money with school fees, rent or personal shopping. When money is mixed, you cannot tell whether the business is making a profit, and tax filing becomes a guess.",
+        ],
+      },
+      {
+        heading: "Record every sale and expense",
+        list: [
+          "Write down the date, what you sold and the amount received each day.",
+          "Keep receipts for stock, transport, rent, airtime and repairs.",
+          "Save M-Pesa messages and download your monthly statement.",
+          "Note money you take out for personal use and money you put in from your pocket.",
+        ],
+      },
+      {
+        heading: "Use a simple book or sheet",
+        paragraphs: [
+          "A notebook or a simple spreadsheet is enough to start. Have one page or sheet for money in and one for money out. At the end of each week, add them up. At the end of the month, subtract expenses from income to see your profit. Check your cash and M-Pesa balance against your records so mistakes show up early.",
+        ],
+      },
+      {
+        heading: "Make tax filing easy",
+        paragraphs: [
+          "Good records make VAT, PAYE and annual income tax returns much easier and cheaper to prepare. Keep receipts and statements for at least five years. If your business is growing or you have many suppliers, move to accounting software or hire a bookkeeper for a few hours a month.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-change-mpesa-pin",
+    title: "How to Change or Reset Your M-Pesa PIN",
+    excerpt: "Forgot your M-Pesa PIN or think someone knows it? Here is how to change it safely.",
+    category: "M-Pesa & Money",
+    date: "2026-12-09",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "If you know your current PIN",
+        list: [
+          "Dial *334# on your Safaricom line.",
+          "Choose the M-Pesa menu and enter your current PIN.",
+          "Open the settings or PIN option and choose to change your PIN.",
+          "Enter a new PIN that is hard to guess, then confirm it.",
+          "Keep the new PIN to yourself and never write it on your phone or ID.",
+        ],
+      },
+      {
+        heading: "If you forgot your PIN",
+        paragraphs: [
+          "Visit a Safaricom shop with your original national ID. Staff will verify the line is registered in your name and help you reset the PIN. You can also call Safaricom customer care on 100 for guidance. Never send your PIN or the reset code to anyone on WhatsApp or SMS.",
+        ],
+      },
+      {
+        heading: "If someone else knows your PIN",
+        paragraphs: [
+          "Change it at once and check your recent transactions. If money is missing, report to Safaricom on 100 and to the police. Do not use a PIN that is your birth year, phone number or 1234, because these are the first ones thieves try.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-pay-paybill-mpesa",
+    title: "How to Pay a Paybill Number with M-Pesa",
+    excerpt: "Paybills are used for bills, school fees, loans and online orders. Here is the correct way to pay one and avoid mistakes.",
+    category: "M-Pesa & Money",
+    date: "2026-12-08",
+    readTime: "3 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Paybill is not Buy Goods",
+        paragraphs: [
+          "A Paybill has a business number and an account number. A till or Buy Goods number has only a till number. If the bill or seller gives you an account number too, it is a Paybill. Using the wrong menu can send your money to an account that cannot be traced to you.",
+        ],
+      },
+      {
+        heading: "Steps to pay",
+        list: [
+          "Dial *334# on your Safaricom line.",
+          "Choose M-Pesa and enter your PIN.",
+          "Select Lipa na M-Pesa, then Pay Bill.",
+          "Enter the business number given to you.",
+          "Enter the account number, for example your admission number, meter number or invoice number.",
+          "Enter the amount and check the business name on the screen before you confirm.",
+          "Wait for the SMS and keep the transaction code.",
+        ],
+      },
+      {
+        heading: "Check before you confirm",
+        paragraphs: [
+          "Make sure the account number is exactly what the office or seller told you. If the name on the screen is different from the organisation you expected, stop and check the number first. Keep the SMS receipt until the payment reflects in your account or bill.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-mpesa-app",
+    title: "How to Use the M-Pesa App Safely",
+    excerpt: "The M-Pesa app puts sending, paying and statements in one place. Here is how to set it up and use it safely.",
+    category: "M-Pesa & Money",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Download and register",
+        paragraphs: [
+          "Download the official M-Pesa app from the Google Play Store or the App Store. Open it and register with your Safaricom number. The app will send a code to your phone to confirm it is you. Only use the official app, and check the publisher name before you install it.",
+        ],
+      },
+      {
+        heading: "What you can do",
+        list: [
+          "Send and receive money without typing USSD codes.",
+          "Pay Paybill and till numbers and buy bundles or airtime.",
+          "Check your balance and view your transaction history.",
+          "Download your M-Pesa statement when you need it.",
+          "Save or borrow where you have joined those services.",
+        ],
+      },
+      {
+        heading: "Keep it secure",
+        paragraphs: [
+          "Protect the app with your M-Pesa PIN and your phone screen lock. Turn on any biometric login the app offers. Never share the code sent to your phone, because Safaricom staff will not ask for it. If you lose your phone, call 100 to block your line and M-Pesa account at once.",
+        ],
+      },
+      {
+        heading: "Check before you pay",
+        paragraphs: [
+          "Read the name of the business or person shown before you confirm any payment. Be careful with links sent by strangers that look like M-Pesa pages. Type the details in the official app yourself instead of following links in messages.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-request-business-paybill-till",
+    title: "How to Get a Paybill or Till Number for Your Business",
+    excerpt: "Want customers to pay you through M-Pesa like a shop? Here is what Safaricom asks for when you apply for a till or Paybill.",
+    category: "M-Pesa & Money",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Till or Paybill",
+        paragraphs: [
+          "A till number (Buy Goods) is best for a shop, salon or restaurant where customers pay at the counter. A Paybill is better when you need an account number per customer, for example school fees, rent or a membership. Many businesses start with a till and add a Paybill later.",
+        ],
+      },
+      {
+        heading: "What Safaricom will ask for",
+        list: [
+          "Business registration certificate or business name certificate.",
+          "KRA PIN and a tax compliance certificate.",
+          "County single business permit.",
+          "National ID and KRA PIN of the owner or directors.",
+          "Photos of the shop or business premises and its location.",
+          "Bank account details in the business name.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        paragraphs: [
+          "Visit a Safaricom shop or an authorised business partner, or apply through the Safaricom business portal. Complete the application form and hand over the documents. Safaricom may visit the premises to confirm the business exists. Once approved, you get your till or Paybill number and a portal to view payments.",
+        ],
+      },
+      {
+        heading: "Use it to grow",
+        paragraphs: [
+          "Print the till or Paybill number on your receipts, signboard, website and WhatsApp profile. Check payments in your portal daily and match them with sales. Keep your bank details and KYC documents updated so payments are not held. We can connect your new Paybill or till to your website and stock system.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-manage-mpesa-loans",
+    title: "How to Borrow and Repay M-Pesa Loans Safely",
+    excerpt: "Fuliza, M-Shwari and similar loans are quick, but charges add up. Here is how to use them without getting trapped in debt.",
+    category: "M-Pesa & Money",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "How these loans work",
+        paragraphs: [
+          "M-Pesa loans such as Fuliza overdrafts and M-Shwari loans let you borrow quickly from your phone. You pay a fee or interest, and some charge a daily fee until you repay. The charges look small per day but can become large over weeks. Read the charges shown in the app or menu before you borrow.",
+        ],
+      },
+      {
+        heading: "Borrow for the right reasons",
+        list: [
+          "Use a loan for stock or a bill that will bring money back soon, not for daily shopping.",
+          "Borrow only the amount you can repay from the next income.",
+          "Repay early if there is no penalty, because daily fees stop sooner.",
+          "Avoid taking a new loan to pay an old one.",
+        ],
+      },
+      {
+        heading: "Keep your record clean",
+        paragraphs: [
+          "Check your loan balance and charges in the app every week. Pay on time so your limit is not frozen and your credit record stays clean. Lenders share repayment data with credit reference bureaus, so a mobile loan can affect a future bank loan.",
+        ],
+      },
+      {
+        heading: "If you are stuck in debt",
+        paragraphs: [
+          "List all your loans and their charges. Pay the most expensive ones first and talk to your lender about a payment plan. Do not borrow from a stranger or a quick-loan app that asks for a fee upfront to clear your loan. For serious debt, seek free help from a credit counsellor or your SACCO.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-spot-fake-online-shop-kenya",
+    title: "How to Spot a Fake Online Shop in Kenya",
+    excerpt: "Scammers open fake Facebook and Instagram shops every day. Check these warning signs before you send money for goods.",
+    category: "Web & Business",
+    date: "2026-12-04",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "The price is too good",
+        paragraphs: [
+          "A brand new phone, laptop or fridge at half the normal price is the oldest trick. Fake sellers use stolen photos and low prices to make you pay fast. Compare the price with several real shops and ask yourself why this one is much cheaper.",
+        ],
+      },
+      {
+        heading: "Check the page and the seller",
+        list: [
+          "Check when the page was created and whether it has real comments from different people.",
+          "Search the page name and phone number online to see if others have complained.",
+          "Use reverse image search to see if the photos were copied from another shop.",
+          "Ask for the physical shop address and check it on Google Maps.",
+        ],
+      },
+      {
+        heading: "Look at how they ask for money",
+        paragraphs: [
+          "Be careful when a seller asks you to send money to a personal M-Pesa number instead of a till or Paybill in a business name. Be careful too if they refuse cash on delivery, rush you, or ask for a deposit through a link they sent. Check the business name shown before you confirm any payment.",
+        ],
+      },
+      {
+        heading: "Start small",
+        paragraphs: [
+          "If you are not sure about a new seller, buy a cheap item first and see how they handle it. Ask friends who have bought from them. Trusted shops allow you to see the item or pay on delivery. If you are scammed, report to the police and DCI with the chats, phone number and payment code.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-for-tvet-course",
+    title: "How to Apply for a TVET Course in Kenya",
+    excerpt: "Technical colleges teach practical skills that employers need. Here is how to choose a course, apply for a place and get funding.",
+    category: "Education & Funding",
+    date: "2026-12-03",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Choose a course and check accreditation",
+        paragraphs: [
+          "TVET stands for Technical and Vocational Education and Training. Courses include electrical work, plumbing, welding, hair dressing, ICT, catering, automotive mechanics and business. Check that the institution and the course are accredited by the Technical and Vocational Education and Training Authority (TVETA), because an accredited certificate is respected by employers.",
+        ],
+      },
+      {
+        heading: "How placement works",
+        list: [
+          "Government-sponsored places for TVET are placed through KUCCPS when the application window opens.",
+          "You can also apply directly to a TVET institution as a self-sponsored student.",
+          "Check the entry requirements, such as KCSE grade or a specific subject.",
+          "Visit the institution or its website and confirm the course, duration and fee structure.",
+        ],
+      },
+      {
+        heading: "What to take when you apply",
+        list: [
+          "Your KCSE result slip or certificate.",
+          "Your national ID or birth certificate.",
+          "Passport photos.",
+          "The completed application form and the application fee, if any.",
+        ],
+      },
+      {
+        heading: "Funding and after college",
+        paragraphs: [
+          "Students in accredited TVET institutions can apply for HELB or Higher Education Financing support through the official portals. Ask the institution about attachment and apprenticeship links with employers. Keep your certificate, result slip and attachment letters safe, because they help when you look for work or start your own business.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-transfer-learner-school-kenya",
+    title: "How to Transfer a Learner to Another School in Kenya",
+    excerpt: "Moving your child to a new school needs a release letter and an update in NEMIS. Here is the simple process.",
+    category: "Education & Funding",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Find a school with a place first",
+        paragraphs: [
+          "Talk to the new school before you remove your child from the current one. Confirm that they have space in the right class and ask what they need for admission. A transfer is easiest at the end of a term or year, though it can happen mid-term if the family has moved.",
+        ],
+      },
+      {
+        heading: "Get the release letter",
+        paragraphs: [
+          "Ask the current school for a transfer or release letter and your child's records, such as the report form and a leaving certificate. Return school property like books and uniforms, and clear any fee balance or agree on a payment plan. Keep the release letter safe.",
+        ],
+      },
+      {
+        heading: "Admission at the new school",
+        list: [
+          "Take the release letter, birth certificate, previous reports and passport photos to the new school.",
+          "Complete the admission forms and pay the required fees as agreed.",
+          "Give the new school your child's birth certificate number or NEMIS number so they can update the learner record.",
+          "Confirm that the old school has released the learner in NEMIS and the new school has admitted them.",
+        ],
+      },
+      {
+        heading: "If there is a problem",
+        paragraphs: [
+          "If a school refuses to release your child, or NEMIS does not show the transfer, visit the sub-county education office with your documents and ask for help. The education office can direct the school to complete the transfer. Keep copies of every letter and receipt.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-add-website-google-search-console",
+    title: "How to Add Your Website to Google Search Console",
+    excerpt: "Search Console shows how Google sees your site and helps you get new pages indexed. Here is how to set it up for free.",
+    category: "Web & Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Why use Search Console",
+        paragraphs: [
+          "Google Search Console is a free tool from Google for website owners. It shows which pages Google has indexed, which searches bring visitors and any errors that stop pages from appearing. It also lets you submit your sitemap so new pages are found faster.",
+        ],
+      },
+      {
+        heading: "Add your website",
+        list: [
+          "Go to search.google.com/search-console and sign in with a Google account.",
+          "Click Add property and choose the domain option, then type your domain, for example yourbusiness.co.ke.",
+          "Verify the domain by adding the DNS record Google gives you at your domain registrar or host.",
+          "If you cannot edit DNS, use the URL prefix option and verify with an HTML tag on your website.",
+        ],
+      },
+      {
+        heading: "Submit your sitemap",
+        paragraphs: [
+          "In the Sitemaps menu, enter your sitemap address, usually yourdomain.co.ke/sitemap.xml, and submit it. Google will read the list of pages and crawl them over time. Do not submit the same page many times. After you add new pages, Google usually finds them through the sitemap on its next visit.",
+        ],
+      },
+      {
+        heading: "Check it each month",
+        paragraphs: [
+          "Open the Pages report to see which pages are indexed and which have errors. Use the Performance report to see the search words people use to find you. Fix broken links and missing pages early. If Google shows a security or manual action notice, act on it quickly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-renew-domain-hosting-kenya",
+    title: "How to Renew Your Domain and Web Hosting Before They Expire",
+    excerpt: "An expired domain or hosting plan can take your website and email offline. Here is how to renew on time and avoid downtime.",
+    category: "Web & Business",
+    date: "2026-11-30",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Check your expiry dates",
+        paragraphs: [
+          "Your domain name and your hosting plan renew separately. Log in to your domain registrar and your hosting control panel and note both expiry dates. A domain often has a short grace period after expiry, but hosting can be suspended quickly and email may stop at once.",
+        ],
+      },
+      {
+        heading: "Renew early",
+        list: [
+          "Set a reminder 60 days before each expiry date.",
+          "Pay the renewal invoice through the official portal or the payment details on your provider's website.",
+          "Renew for more than one year if the discount is good and you plan to keep the business.",
+          "Check that the contact email on the domain is active, so you receive renewal notices.",
+        ],
+      },
+      {
+        heading: "After you pay",
+        paragraphs: [
+          "Confirm that the new expiry date is shown in your account. Open your website on a phone and a computer and send a test email. If you moved hosts or changed nameservers, allow time for the changes to spread, which can take a few hours.",
+        ],
+      },
+      {
+        heading: "If your site already went offline",
+        paragraphs: [
+          "Contact your registrar or host at once. A domain in the redemption period costs more to recover, and someone else may buy it if you wait too long. Keep all login details in a safe place and enable two-factor login on the accounts. We help businesses with domains, hosting and renewals at Topaz Digital.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
