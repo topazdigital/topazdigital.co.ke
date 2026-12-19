@@ -6116,6 +6116,788 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-replace-lost-passport-kenya",
+    title: "How to Replace a Lost or Stolen Passport in Kenya",
+    excerpt: "Lost your passport? Report it and apply for a replacement on eCitizen. Here is what you need and how the process works.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Report the loss first",
+        paragraphs: [
+          "If your passport is lost or stolen, report it at the nearest police station and get a police abstract. This protects you from anyone who uses your passport fraudulently. Report it right away, even if you think you may find it later. If the loss happens outside Kenya, report to the local police and the Kenyan embassy or consulate.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "The police abstract showing the loss.",
+          "Your national ID or a copy of the lost passport if you have one.",
+          "A birth certificate, where it is asked for.",
+          "A passport photo that meets the eCitizen requirements.",
+          "A short sworn statement explaining how the passport was lost.",
+        ],
+      },
+      {
+        heading: "Apply on eCitizen",
+        list: [
+          "Log in to eCitizen and open the Immigration passport services.",
+          "Choose the option for a lost, stolen or damaged passport.",
+          "Fill in the old passport number and the details of the loss.",
+          "Upload the documents and pay the fee shown.",
+          "Book an appointment, attend for biometrics and submit the originals.",
+        ],
+      },
+      {
+        heading: "While you wait",
+        paragraphs: [
+          "Watch the status on eCitizen and carry your ID and police abstract if you need to prove your identity. Do not travel on a new passport until it is issued. If you plan to travel soon, tell the officer at the appointment. Keep the acknowledgement slip and collect the new passport as instructed.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-company-income-tax-return",
+    title: "How to File a Company Income Tax Return on iTax",
+    excerpt: "Every company must file a corporation tax return each year, even when it made a loss. Here is the general process.",
+    category: "KRA & Tax",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Who must file",
+        paragraphs: [
+          "All registered companies must file a corporation tax return with KRA for each accounting year, even if the company made no sales or made a loss. The return is due within six months after the company's financial year end. Check your company's year end, because many Kenyan companies use 31 December.",
+        ],
+      },
+      {
+        heading: "Prepare the numbers",
+        list: [
+          "The profit and loss statement for the year.",
+          "The balance sheet and fixed asset register.",
+          "Records of expenses with receipts and valid tax invoices.",
+          "Records of tax paid in instalments during the year.",
+          "Tax deduction certificates, such as withholding tax deducted by clients.",
+        ],
+      },
+      {
+        heading: "File on iTax",
+        list: [
+          "Log in to iTax with the company PIN and password.",
+          "Open the corporation tax return for the correct year.",
+          "Enter the turnover, cost of sales, expenses and other income.",
+          "Claim capital allowances and deduct tax already paid.",
+          "Submit the return, check the balance and generate a payment slip if tax is due.",
+        ],
+      },
+      {
+        heading: "Pay and keep records",
+        paragraphs: [
+          "Pay any tax due before the due date to avoid penalties and interest. Keep the return acknowledgement, payment receipts and supporting records for at least five years. If the company has complicated transactions or several directors, have a qualified accountant prepare the return and check it before you submit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-waiver-kra-penalties",
+    title: "How to Apply for a Waiver of KRA Penalties or Interest",
+    excerpt: "Heavy penalties can make a tax debt seem impossible. KRA can waive penalties or interest in some cases. Here is how to apply.",
+    category: "KRA & Tax",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know what a waiver can cover",
+        paragraphs: [
+          "KRA can reduce or remove penalties and interest on tax you owe if you have a good reason, such as illness, a genuine mistake or system problems. The principal tax is usually still payable. A waiver is not automatic; you must apply and give reasons with proof. Check your tax balance on iTax first.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Log in to iTax or visit a KRA office to confirm the exact amount of tax, penalty and interest.",
+          "Write a short application explaining why the debt was not paid on time.",
+          "Attach proof such as a burial program for a bereavement, medical records, or payment receipts you already made.",
+          "State how much you can pay and when, and ask for a payment plan for the rest.",
+          "Submit through the iTax service or the KRA office and keep the acknowledgement.",
+        ],
+      },
+      {
+        heading: "Pay what you agree",
+        paragraphs: [
+          "Keep paying the principal tax or instalments while the waiver is reviewed, because interest keeps growing on unpaid tax. If KRA asks for more documents, reply quickly. Do not stop filing returns while you pay the old debt, because new penalties will follow.",
+        ],
+      },
+      {
+        heading: "If it is refused",
+        paragraphs: [
+          "Ask KRA for the reason in writing. You may reapply with more proof or object through the proper channels. A qualified tax agent can help you present the case clearly. Never pay a middleman who promises to delete your penalty from the system.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-move-money-mpesa-bank",
+    title: "How to Move Money Between M-Pesa and Your Bank Account",
+    excerpt: "You can transfer money from M-Pesa to your bank, and from your bank to M-Pesa, right from your phone. Here is how.",
+    category: "M-Pesa & Money",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "M-Pesa to bank",
+        list: [
+          "Open the M-Pesa app or dial *334#.",
+          "Choose the financial services or bank option in the menu.",
+          "Select your bank from the list.",
+          "Enter the bank account number and confirm the account name shown.",
+          "Enter the amount, check the fee shown and confirm with your M-Pesa PIN.",
+          "Keep the SMS confirmation until the money reflects in your bank account.",
+        ],
+      },
+      {
+        heading: "Bank to M-Pesa",
+        paragraphs: [
+          "Most banks have an option in their mobile banking app, USSD menu or internet banking called M-Pesa transfer or mobile money. Log in, choose the M-Pesa option, enter the phone number and amount, and confirm with your bank PIN or OTP. Check the charges and the daily limit before you start.",
+        ],
+      },
+      {
+        heading: "Check details and limits",
+        paragraphs: [
+          "Always read the account name and phone number on the screen before you confirm. Transfers to the wrong account can take days to reverse. Banks and M-Pesa set daily limits, so a large transfer may need to be split or done at the branch. Fees depend on the amount and the bank.",
+        ],
+      },
+      {
+        heading: "If money does not arrive",
+        paragraphs: [
+          "Wait a few minutes and check both balances again. If the money left M-Pesa but is not in the bank, call Safaricom on 100 or your bank with the transaction code. Do not send money to anyone who calls you claiming they can fix the missing transfer. Keep the SMS or app receipt.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-unclaimed-money-ufaa",
+    title: "How to Check for Unclaimed Money in Kenya (UFAA)",
+    excerpt: "Dormant bank balances, dividends, insurance payouts and pensions may be waiting for you at UFAA. Here is how to search and claim.",
+    category: "M-Pesa & Money",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What are unclaimed financial assets",
+        paragraphs: [
+          "When money sits in a bank account, shares, insurance policy or pension for a long time with no activity, the institution may hand it to the Unclaimed Financial Assets Authority (UFAA). UFAA keeps these assets safe and returns them to the rightful owners. This can include money of relatives who died without heirs claiming it.",
+        ],
+      },
+      {
+        heading: "How to search",
+        list: [
+          "Visit the UFAA website and use the online search for unclaimed assets.",
+          "Enter your full name as it appears on your ID, and your ID number where asked.",
+          "Try former names, married names and the names of late relatives.",
+          "You can also visit a UFAA office for help with the search.",
+        ],
+      },
+      {
+        heading: "How to claim",
+        list: [
+          "Fill in the claim form for the assets found.",
+          "Attach a copy of your national ID, KRA PIN and proof of the name or account, such as a bank statement or share certificate.",
+          "For a dead relative, attach the death certificate and proof that you are the administrator or next of kin.",
+          "Submit the forms and pay any official fee shown, if applicable, then follow up with UFAA.",
+        ],
+      },
+      {
+        heading: "Avoid fake agents",
+        paragraphs: [
+          "UFAA does not ask you to pay a stranger to release your money. Be careful with people who call claiming to help you claim cash for a percentage. Use the official UFAA offices and website, and keep copies of every form you submit. The process can take time, so follow up politely.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-business-insurance",
+    title: "How to Choose Insurance for Your Small Business in Kenya",
+    excerpt: "One fire, theft or accident can close a small business. Here are the insurance covers to consider and how to buy wisely.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Common covers for a small business",
+        list: [
+          "Property or fire cover for your building, stock, equipment and furniture.",
+          "Burglary and theft cover for break-ins.",
+          "Goods in transit cover for stock moving between towns.",
+          "Public liability cover if customers get injured or their property is damaged at your premises.",
+          "WIBA cover for your employees, which is required by law for work injuries.",
+          "Business interruption cover for lost income while you repair after a loss.",
+        ],
+      },
+      {
+        heading: "Buy from a licensed insurer",
+        paragraphs: [
+          "Check that the insurer or broker is licensed by the Insurance Regulatory Authority (IRA). Compare quotes from at least two or three providers. Read what is covered and what is not covered, the excess you must pay when you claim, and the conditions such as locks, alarms or fire extinguishers you must keep.",
+        ],
+      },
+      {
+        heading: "Insure for the right value",
+        paragraphs: [
+          "List your stock, equipment and furniture with their current value before you buy the policy. If you insure for less than the real value, a claim may be reduced. Update the policy when you buy new equipment or move to a bigger shop. Tell the insurer the truth about your business and what you store.",
+        ],
+      },
+      {
+        heading: "Keep the policy and claim fast",
+        paragraphs: [
+          "Keep the policy document, premium receipts and a list of your assets in a safe place, plus photos. If a loss happens, report to the police and call your insurer at once. Do not repair or throw away damaged items before the assessor sees them. Keep copies of every document you send.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-liquor-licence-kenya",
+    title: "How to Apply for a Liquor Licence in Kenya",
+    excerpt: "Selling alcohol needs a licence from your county. Here is the general process, the documents and the rules that come with it.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Licences are issued by counties",
+        paragraphs: [
+          "Each county has a liquor licensing committee that controls the sale of alcohol in bars, wines and spirits shops, clubs, lodges and events. Apply at the county liquor licensing office where your premises are located. The rules, fees and conditions differ from county to county, so confirm the current requirements first.",
+        ],
+      },
+      {
+        heading: "What you usually need",
+        list: [
+          "Business registration and KRA PIN.",
+          "County single business permit.",
+          "A valid tenancy agreement or title for the premises.",
+          "National ID and passport photos of the owner.",
+          "Public health certificate for the premises and food handler certificates for staff.",
+          "Fire safety clearance and a premises inspection report.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Get the application forms from the county liquor licensing office.",
+          "Fill in the form and attach the required documents.",
+          "Pay the application fee and wait for the inspection of the premises.",
+          "Attend any public participation or hearing the committee schedules.",
+          "Pay the licence fee when approved and display the licence at your premises.",
+        ],
+      },
+      {
+        heading: "Follow the conditions",
+        paragraphs: [
+          "The licence states your opening hours, the type of alcohol you may sell and the conditions you must keep. Do not sell to minors or to very drunk customers, and keep your staff trained. Renew before the licence expires. Selling without a valid licence or breaking the conditions can lead to fines, closure or refusal to renew.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-business-proposal",
+    title: "How to Write a Business Proposal That Wins Clients",
+    excerpt: "A proposal shows a client exactly what you will deliver and why you are the right choice. Keep it short, clear and focused on the client.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Start with the client's problem",
+        paragraphs: [
+          "Before you write, find out what the client needs and what pain they want to solve. Open the proposal by repeating their problem in your own words. This shows you listened. Avoid starting with a long history of your company.",
+        ],
+      },
+      {
+        heading: "What to include",
+        list: [
+          "A cover page with the client's name, your business name, date and proposal title.",
+          "The client's problem and what result they will get.",
+          "Your proposed solution and exactly what is included or excluded.",
+          "The steps and timeline for delivery.",
+          "The price, taxes and payment schedule.",
+          "Short proof of your experience, such as past projects or reviews.",
+          "Next steps and how long the quote is valid.",
+        ],
+      },
+      {
+        heading: "Keep it simple and visual",
+        paragraphs: [
+          "Three to six pages is enough for most small jobs. Use clear headings, short paragraphs and a simple table for costs. Add a few photos of past work if it helps. Write in the client's language and mention their business name, not a generic Dear Sir.",
+        ],
+      },
+      {
+        heading: "Send and follow up",
+        paragraphs: [
+          "Send the proposal as a PDF by email and mention the key points in the message. Follow up after two or three days to answer questions. Ask for feedback if you do not win the job, because it helps you improve the next proposal. Keep a copy of every proposal you send.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-handle-customer-complaints",
+    title: "How to Handle Customer Complaints Like a Pro",
+    excerpt: "An unhappy customer can become your best supporter if you handle the complaint well. Here is a simple five-step method.",
+    category: "Business",
+    date: "2026-12-11",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Listen first, do not argue",
+        paragraphs: [
+          "When a customer complains, let them finish without interrupting. Take notes of what happened, when and what they want. Stay calm even if they are angry. Arguing or blaming them only makes the situation worse. Thank them for telling you.",
+        ],
+      },
+      {
+        heading: "Ask questions and repeat back",
+        paragraphs: [
+          "Ask a few questions to understand the real problem, such as when they bought the item and how they used it. Repeat the issue back to them so they know you understood. Apologise for the inconvenience, even if the fault was not yours, because it shows respect.",
+        ],
+      },
+      {
+        heading: "Offer a clear solution",
+        paragraphs: [
+          "Tell the customer what you can do, such as a replacement, repair, refund or discount on the next order. Say what you will do, who will do it and by when. Do not promise what you cannot deliver. If you need time to check with a supplier, tell them when you will call back and keep that promise.",
+        ],
+      },
+      {
+        heading: "Follow up and fix the cause",
+        paragraphs: [
+          "After solving the issue, check that the customer is satisfied. Write down the complaint and how you solved it, so your team can handle similar cases faster. If the same problem keeps coming back, fix the process, supplier or product. Handle complaints in private messages, not in a public argument on social media.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-manage-stock-small-shop",
+    title: "How to Manage Stock in a Small Shop",
+    excerpt: "Money tied up in slow stock and goods missing from the shelves are two common problems. Use these simple methods to control your stock.",
+    category: "Business",
+    date: "2026-12-10",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Know what you have",
+        paragraphs: [
+          "Use a simple stock book or a free spreadsheet to record every item that comes in and goes out. Better still, use a simple stock app. Write down the date, the quantity, the supplier and the selling price. At the end of each week, count the actual items on the shelf and compare with your records.",
+        ],
+      },
+      {
+        heading: "Find your fast and slow items",
+        paragraphs: [
+          "List your products and mark those that sell fast, steady or slow. Keep more stock of fast sellers so you never run out, and stop ordering slow items that sit for months. Money sitting in slow stock could buy more of what customers want. Offer a small discount to clear old or near-expiry items.",
+        ],
+      },
+      {
+        heading: "Set reorder levels",
+        paragraphs: [
+          "For each fast item, decide the lowest quantity at which you must order again. Write it beside the item. Order from reliable suppliers and check every delivery before you sign and pay. A supplier who gives you a receipt and stands by the quality is worth more than a slightly cheaper one who disappears.",
+        ],
+      },
+      {
+        heading: "Reduce theft and losses",
+        paragraphs: [
+          "Keep the store room locked and count stock often. Separate business stock from your personal use and record anything you take home. Check for damaged goods and record them. Watch for unusual discounts or missing items at the till. If you have staff, make one person responsible for stock and check their records regularly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-do-market-research-small-business",
+    title: "How to Do Simple Market Research Before You Start a Business",
+    excerpt: "Do not guess what customers want. A few days of asking questions and watching the market can save you from a costly mistake.",
+    category: "Business",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Know your customer",
+        paragraphs: [
+          "Before you buy stock or open a shop, decide who your customer is. Are they students, families, businesses, boda riders or visitors? What do they buy, how often, and how much can they pay? Talk to at least ten people who fit your customer profile and ask what they think of your idea.",
+        ],
+      },
+      {
+        heading: "Study the competition",
+        list: [
+          "Visit businesses that sell something similar and watch their prices, opening hours and busy times.",
+          "Note what they do well and where they leave customers unhappy.",
+          "Check whether the market is already crowded or if you can offer something different.",
+        ],
+      },
+      {
+        heading: "Test small before you invest big",
+        paragraphs: [
+          "Start with a small stock, a small stall or a trial week. Record how many people ask, how many buy and what they say. Ask buyers why they chose you and ask non-buyers why not. A small test costs less than a full shop that sits with unsold goods.",
+        ],
+      },
+      {
+        heading: "Write down what you learn",
+        paragraphs: [
+          "Put your findings in one page: who your customers are, what they want, what they will pay, what competitors charge and what you will do differently. Use it to set your prices and plan your stock. Review it after three months, because customer needs change.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-market-small-business-low-budget",
+    title: "How to Market Your Small Business on a Small Budget",
+    excerpt: "You do not need a big advertising budget to get customers. Use these free and low-cost methods that work in Kenya.",
+    category: "Business",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Be found online for free",
+        paragraphs: [
+          "Create a Google Business Profile so your shop shows on Google Maps with your phone number, photos and opening hours. Set up a WhatsApp Business account with your catalog and quick replies. Open a Facebook page and post clear photos of your products with prices. All of these are free.",
+        ],
+      },
+      {
+        heading: "Make customers come back",
+        list: [
+          "Collect customers' numbers and send offers on WhatsApp status or broadcasts.",
+          "Give a simple loyalty reward, such as the tenth purchase free or a small discount for a referral.",
+          "Remember regular customers' names and what they like.",
+          "Follow up after a sale and ask for a review or a short testimonial.",
+        ],
+      },
+      {
+        heading: "Use your community",
+        paragraphs: [
+          "Join local business groups, wedding and funeral committees and church or estate events where your customers meet. Partner with another business that serves the same customers, for example a salon and a makeup seller, and refer each other. Good signage with a clear phone number still brings walk-in customers.",
+        ],
+      },
+      {
+        heading: "Spend small and measure",
+        paragraphs: [
+          "When you have a little money, spend it where you can see results, such as boosting a post with your best-selling item or printing a few flyers. Ask every new customer how they heard about you and write it down. Put more effort into the method that brings the most customers, and stop the ones that bring none.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-add-whatsapp-button-website",
+    title: "How to Add a WhatsApp Chat Button to Your Website",
+    excerpt: "Most customers prefer to chat before they buy. A WhatsApp button on your website turns visitors into messages.",
+    category: "Web & Business",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "How WhatsApp links work",
+        paragraphs: [
+          "WhatsApp has a free click-to-chat link. It looks like wa.me/254712345678, using your full number with the country code and no plus sign or spaces. You can add a short pre-filled message at the end, so the customer starts the chat with a question about your product.",
+        ],
+      },
+      {
+        heading: "Create your link",
+        list: [
+          "Write your number in the full format, for example 2547XXXXXXXX.",
+          "Type the link as https://wa.me/2547XXXXXXXX in your browser to test it.",
+          "To add a message, use the link plus ?text=Hello, I would like to ask about your services.",
+          "Test the link on a phone and check that it opens your business chat, not a wrong number.",
+        ],
+      },
+      {
+        heading: "Add the button to your site",
+        paragraphs: [
+          "Add the link as a button in your website header, on product pages and in the mobile menu. On WordPress, use a button block or a floating chat plugin that shows the WhatsApp icon in a corner of the screen. On a custom site, your developer can add a fixed button that stays visible as the page scrolls.",
+        ],
+      },
+      {
+        heading: "Reply fast to win sales",
+        paragraphs: [
+          "Set up a greeting and away message on WhatsApp Business so customers know when you will answer. Save quick replies for price, location, delivery and payment. Answer messages during working hours and keep your catalog updated. We can add WhatsApp chat buttons and order forms to your website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-create-qr-code-business",
+    title: "How to Create a QR Code for Your Business",
+    excerpt: "QR codes let customers open your menu, WhatsApp chat or website by pointing a phone camera. Here is how to make and use one.",
+    category: "Web & Business",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What a QR code can do",
+        paragraphs: [
+          "A QR code is a square pattern you can print or display. When someone points their phone camera at it, the phone opens a link. Use it for your website, WhatsApp chat, Google review page, digital menu, price list, booking form or payment details. It saves the customer from typing a long address.",
+        ],
+      },
+      {
+        heading: "Create your QR code",
+        list: [
+          "Decide the exact link you want the code to open, and test the link first.",
+          "Use a free QR generator, Canva, or a browser tool to turn the link into a QR code.",
+          "Download the image in high quality, preferably as PNG or SVG.",
+          "Add your logo or a short label if you want, but keep the code clear.",
+          "Test the printed code with two different phones before you print many copies.",
+        ],
+      },
+      {
+        heading: "Where to use it",
+        paragraphs: [
+          "Put QR codes on your shop door, table tents, receipts, flyers, business cards, vehicle and delivery bags. In a restaurant, a table QR code can open your menu or WhatsApp ordering chat. Add a short line like Scan to chat with us or Scan to view our offers so people know why they should scan.",
+        ],
+      },
+      {
+        heading: "Keep it working",
+        paragraphs: [
+          "If you change your website or phone number, the old QR code will stop working if it points to the old link. Use a free link shortener with a fixed address or reprint the code when the link changes. Avoid codes that ask people to pay directly to a personal number without a business name, because customers may not trust them.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-backup-whatsapp-chats",
+    title: "How to Back Up and Restore Your WhatsApp Chats",
+    excerpt: "Losing your phone should not mean losing your customer chats. Here is how to back up WhatsApp and restore it on a new phone.",
+    category: "Web & Business",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Back up on Android",
+        list: [
+          "Open WhatsApp and go to Settings, then Chats, then Chat backup.",
+          "Choose how often to back up, for example daily or weekly.",
+          "Select your Google account and decide whether to include videos.",
+          "Tap Back up now and wait for it to finish before you change phones.",
+        ],
+      },
+      {
+        heading: "Back up on iPhone",
+        paragraphs: [
+          "Open WhatsApp Settings, then Chats, then Chat Backup. Tap Back Up Now. Make sure you are signed in to iCloud on the phone and have enough iCloud storage. WhatsApp iCloud backup only restores to an iPhone, so it cannot be used to move chats to an Android phone.",
+        ],
+      },
+      {
+        heading: "Restore on a new phone",
+        paragraphs: [
+          "Install WhatsApp on the new phone and verify your old phone number. If the old phone is still on, you may need to switch off WhatsApp there first so the code goes to the new phone. When asked, choose Restore. Keep the phone connected to Wi-Fi until the chats and media finish loading.",
+        ],
+      },
+      {
+        heading: "Keep business chats safe",
+        paragraphs: [
+          "Back up your WhatsApp Business chats too, and keep the password of the Google or iCloud account safe with two-factor login. For important customer records such as orders and payments, do not rely on chats alone; write them in your order book or spreadsheet. If you lose your phone, block your SIM and WhatsApp account at once.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-two-factor-authentication",
+    title: "How to Turn On Two-Factor Authentication for Your Accounts",
+    excerpt: "A password alone is not enough. Two-factor authentication blocks most hackers even if they steal your password. Here is how to set it up.",
+    category: "Web & Business",
+    date: "2026-12-04",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What two-factor authentication is",
+        paragraphs: [
+          "Two-factor authentication, or 2FA, asks for two things when you log in: your password and a second proof. The second proof is usually a code from an authenticator app or an SMS. Even if someone learns your password, they cannot enter without the second step.",
+        ],
+      },
+      {
+        heading: "Turn it on for important accounts",
+        list: [
+          "Start with your email account, because most other accounts reset through it.",
+          "Turn it on for Facebook, Instagram, WhatsApp, your bank and M-Pesa app.",
+          "Use Google Authenticator or a similar app where the service offers it, because it works even without network.",
+          "Follow the account's security settings and confirm with your password or code.",
+        ],
+      },
+      {
+        heading: "Save your backup codes",
+        paragraphs: [
+          "Most services give you backup codes to use if you lose your phone. Print them or write them down and keep them in a safe place away from the phone. Save the recovery email and phone number and keep them current. If you use an authenticator app, back up or transfer it when you change phones.",
+        ],
+      },
+      {
+        heading: "Never share codes",
+        paragraphs: [
+          "No bank, Safaricom, Google or government office will ask you to send your OTP code by message or read it out on a call. Scammers may call pretending to be support staff. Keep codes to yourself. If you lose your phone, use the backup codes or account recovery, and block your SIM quickly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-manage-passwords-safely",
+    title: "How to Manage Your Passwords Safely",
+    excerpt: "Using the same password everywhere makes all your accounts easy to hack. Use a password manager to create strong, different passwords.",
+    category: "Web & Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why one password is dangerous",
+        paragraphs: [
+          "If one website leaks your password, thieves try the same email and password on other sites, such as email, Facebook and your bank. Using the same short password everywhere means one leak can open many doors. Use a different, long password for every important account.",
+        ],
+      },
+      {
+        heading: "Use a password manager",
+        paragraphs: [
+          "A password manager is an app that creates, stores and fills strong passwords for you. You only remember one strong master password. Good options include the built-in manager in your browser or a reputable app such as Bitwarden. Install the official app, create a long master passphrase of several words, and turn on two-factor login for the manager itself.",
+        ],
+      },
+      {
+        heading: "Make strong passwords",
+        list: [
+          "Use at least 12 characters, with a mix of words, letters, numbers and symbols.",
+          "A passphrase of three or four random words is easy for you to remember and hard to guess.",
+          "Do not use your name, birth date, phone number, vehicle registration or team name.",
+          "Let the password manager generate random passwords for bank and email accounts.",
+        ],
+      },
+      {
+        heading: "Keep everything safe",
+        paragraphs: [
+          "Do not save passwords in a plain notebook or in a WordPress file on your phone. If you must write the master password down, keep it locked at home, not in your wallet or phone gallery. Change a password right away if a site reports a data breach. Keep your email account the most protected, because it can reset all your other accounts.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-medical-report-kenya",
+    title: "How to Get a Medical Report from a Hospital in Kenya",
+    excerpt: "Insurance, courts, employers and schools sometimes ask for a medical report. Here is how to request one at a hospital.",
+    category: "Health & SHA",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "When a medical report is needed",
+        paragraphs: [
+          "A medical report is a written summary of a patient's health, treatment or injury, signed by a doctor. People need it for insurance claims, court cases, work injury claims, school or job requirements, and applications for disability support. It is different from a sick note, which only covers a short absence from work.",
+        ],
+      },
+      {
+        heading: "Ask at the hospital records office",
+        list: [
+          "Go to the hospital where the patient was treated and ask for the medical records or medical report desk.",
+          "Explain who needs the report and why, for example for an insurance claim or court case.",
+          "Show the patient's national ID and, if you are a relative, proof of relationship.",
+          "Fill in the request form and pay the fee set by the hospital.",
+        ],
+      },
+      {
+        heading: "What the doctor needs",
+        paragraphs: [
+          "The doctor may need to examine the patient or review the file. Bring old records, X-rays, lab results, discharge summaries and the police abstract if the report is about an injury. Tell the doctor all the facts. Do not ask the doctor to write something that is not true, because a false report is a serious offence.",
+        ],
+      },
+      {
+        heading: "Collect and keep copies",
+        paragraphs: [
+          "Check that the report has the patient's correct name, ID, date and the doctor's signature and stamp. Ask for certified copies if several offices need it. Keep the original safe and send copies, not the original, to insurance or court. Follow up with the hospital if it takes longer than they promised.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-hire-househelp-safely-kenya",
+    title: "How to Hire a House Help Safely in Kenya",
+    excerpt: "Bringing someone into your home needs care. Check identity, references and terms before you hand over keys or valuables.",
+    category: "Business",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Meet and interview",
+        paragraphs: [
+          "Meet the person in a safe, neutral place or at home with a friend present. Ask about their experience, skills and why they left the last job. Ask for their original national ID and take a copy. Be clear about the duties, working hours, days off and pay from the start.",
+        ],
+      },
+      {
+        heading: "Check references",
+        paragraphs: [
+          "Ask for at least two referees, including a former employer, and call them. Ask whether the person was honest, reliable and good with children. If you can, get a good conduct certificate from the DCI. Be wary of a candidate who has no referee or asks for a high salary without experience.",
+        ],
+      },
+      {
+        heading: "Put terms in writing",
+        list: [
+          "The duties and working hours.",
+          "The salary, when it is paid and any extra for overtime.",
+          "Days off, public holidays and leave.",
+          "How much notice either side must give.",
+          "House rules about visitors, phones and personal items.",
+        ],
+      },
+      {
+        heading: "Start with trust and care",
+        paragraphs: [
+          "Introduce the person to neighbours and the estate security, and give them a copy of the gate pass. Keep valuables and important documents locked and check the house inventory with them. Treat your worker fairly and respect their rights. Give clear feedback early if something is wrong rather than letting anger build up.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-small-shop-kenya",
+    title: "How to Start a Small Shop in Kenya",
+    excerpt: "A physical shop can still be a good business if you choose the right location and stock. Here are the key steps before you open.",
+    category: "Business",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Choose what to sell and where",
+        paragraphs: [
+          "Start with one product line you understand, such as groceries, salon products, phone accessories or stationery. Look for a location with steady foot traffic, easy access and fair rent. Walk around before you sign a lease and count the people who pass by. Check what other shops nearby sell so you do not open a copy with no advantage.",
+        ],
+      },
+      {
+        heading: "Register and licence the shop",
+        paragraphs: [
+          "Register a business name on eCitizen and get a KRA PIN. Apply for a single business permit from the county where the shop is. If you sell food or run a salon, check the public health or county inspection requirements. Put the permit on display and keep copies at home.",
+        ],
+      },
+      {
+        heading: "Plan your stock and money",
+        list: [
+          "Estimate your startup costs: deposit, rent, shelves, stock, signage and a small cash reserve.",
+          "Start with a modest stock of fast-moving items and leave money for restocking.",
+          "Agree prices and credit terms with suppliers in writing and get receipts for every delivery.",
+          "Set selling prices that cover both the stock cost and your rent and bills.",
+        ],
+      },
+      {
+        heading: "Open and attract customers",
+        paragraphs: [
+          "Make the shop clean, well lit and easy to see, with a clear sign and your phone number. Hold a simple opening offer and message your neighbours on WhatsApp. Record every sale in a cash book and check stock regularly. Be polite and honest, give receipts, and listen to what customers ask for. You can grow slowly by adding products they request.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
