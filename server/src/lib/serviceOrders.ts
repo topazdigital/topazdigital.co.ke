@@ -102,18 +102,26 @@ function normalizeDomain(raw: string) {
   return String(raw || "").trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
 }
 
+function addMonths(date: Date, months: number) {
+  const d = new Date(date.getTime());
+  d.setMonth(d.getMonth() + months);
+  return d.toISOString().slice(0, 10);
+}
+
 async function provisionHosting(o: any, item: Record<string, any>) {
+  const months = Math.max(1, Number(item.months) || 1);
+  const term = months === 12 ? "12 months" : "1 month";
   if (!whm.whmConfigured()) {
-    await waitForManual(o.id, "Waiting for manual setup. Add WHM_HOST, WHM_USER and WHM_TOKEN to server/.env, then click Retry automatic setup.");
+    await waitForManual(o.id, `Waiting for manual setup. The order covers ${term}. Add WHM_HOST, WHM_USER and WHM_TOKEN to server/.env, then click Retry automatic setup.`);
     return;
   }
   if (String(item.slug || "") === "vps") {
-    await waitForManual(o.id, "VPS orders are set up by hand. Create the VPS, add the login details below, then mark this order Active.");
+    await waitForManual(o.id, `VPS orders are set up by hand. The order covers ${term}. Create the VPS, add the login details below, then mark this order Active.`);
     return;
   }
   const domain = normalizeDomain(item.domain || "");
   if (!domain) {
-    await waitForManual(o.id, "The customer did not give a domain name. Ask them on WhatsApp, create the account in WHM, then add the login details below and mark this order Active.");
+    await waitForManual(o.id, `The customer did not give a domain name. The order covers ${term}. Ask them on WhatsApp, create the account in WHM, then add the login details below and mark this order Active.`);
     return;
   }
   const acct = await whm.createAccount({
@@ -123,10 +131,11 @@ async function provisionHosting(o: any, item: Record<string, any>) {
     name: String(o.customer_name || ""),
   });
   const secret = JSON.stringify({ username: acct.username, password: acct.password, server: acct.server, domain });
-  const message = `cPanel account created on ${acct.server} for ${domain}.`;
+  const expires = addMonths(new Date(), months);
+  const message = `cPanel account created on ${acct.server} for ${domain}. Paid for ${term} (until ${expires}).`;
   await run(
-    "UPDATE service_orders SET status = 'active', provision_ref = ?, provision_message = ?, provision_secret = ?, completed_at = NOW() WHERE id = ?",
-    [acct.username, message, secret, o.id]
+    "UPDATE service_orders SET status = 'active', provision_ref = ?, provision_message = ?, provision_secret = ?, expires_at = ?, completed_at = NOW() WHERE id = ?",
+    [acct.username, message, secret, expires, o.id]
   );
 }
 

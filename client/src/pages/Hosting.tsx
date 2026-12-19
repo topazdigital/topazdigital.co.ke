@@ -171,6 +171,7 @@ export default function Hosting() {
                     <span className={`pb-1 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>/{h.period || "month"}</span>
                   </div>
                   <p className={`mt-2 text-xs font-semibold ${popular ? "text-brand-100" : "text-navy-500"}`}>{h.storage} · {h.bandwidth}</p>
+                  <p className={`mt-1 text-[11px] font-extrabold ${popular ? "text-topaz-200" : "text-brand-700"}`}>or KES {(Number(h.price) * 12).toLocaleString()} for 12 months</p>
 
                   <ul className="mt-6 flex-1 space-y-3">
                     {features.map((f) => (
@@ -200,7 +201,7 @@ export default function Hosting() {
           </div>
 
           <p className="mt-7 text-center text-xs font-medium text-navy-500">
-            All prices are in Kenyan Shillings per month. You pay the first month by M-Pesa. A domain name is sold separately.
+            All prices are in Kenyan Shillings per month. Pay for 1 month or 12 months by M-Pesa. A domain name is sold separately.
           </p>
         </div>
       </section>

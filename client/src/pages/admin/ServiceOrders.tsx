@@ -125,7 +125,7 @@ export default function AdminServiceOrders() {
   const itemLine = (o: any) =>
     o.kind === "domain"
       ? `${o.item?.domain || ""} · ${o.item?.years || 1} year`
-      : `${o.item?.name || "Plan"} · 1 ${o.item?.period || "month"}${o.item?.domain ? ` · ${o.item.domain}` : ""}`;
+      : `${o.item?.name || "Plan"} · ${Number(o.item?.months) === 12 ? "12 months" : "1 month"}${o.item?.domain ? ` · ${o.item.domain}` : ""}`;
 
   return (
     <AdminLayout>

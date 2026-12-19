@@ -33,24 +33,29 @@ router.post("/orders", async (req, res) => {
   }
   const price = Number(plan.price);
   if (!(price > 0)) return res.status(500).json({ error: "This plan has no price yet. Please contact us." });
+  const months = Number(b.months);
+  if (months !== 1 && months !== 12) return res.status(400).json({ error: "Choose 1 month or 12 months." });
+  const amount = price * months;
   try {
     const order = await createServiceOrder({
       kind: "hosting",
       customerName: name.slice(0, 190),
       customerEmail: email.slice(0, 190),
       customerPhone: phone.slice(0, 50),
-      amount: price,
+      amount,
       item: {
         plan_id: plan.id,
         slug: plan.slug,
         name: plan.name,
         price,
+        unit_price: price,
         period: plan.period || "month",
+        months,
         domain,
         notes: String(b.notes || "").trim().slice(0, 500),
       },
     });
-    res.json({ ok: true, ref: order.ref, amount: price, plan: plan.name });
+    res.json({ ok: true, ref: order.ref, amount, months, plan: plan.name });
   } catch (e: any) {
     res.status(500).json({ error: e?.message || "Could not save your order. Please try again." });
   }

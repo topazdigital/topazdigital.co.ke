@@ -21,12 +21,16 @@ const empty = { name: "", email: "", phone: "", company: "", city: "Nairobi", ad
 export default function OrderModal({ kind, title, lines, total, sld, tld, plan, onClose }: Props) {
   const [form, setForm] = useState(empty);
   const [step, setStep] = useState<Step>("form");
+  const monthly = kind === "hosting" ? Number(plan?.price || total) : Number(total);
+  const [months, setMonths] = useState<number>(kind === "hosting" && plan?.slug !== "vps" ? 12 : 1);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [info, setInfo] = useState("");
   const [ref, setRef] = useState("");
   const [amount, setAmount] = useState(total);
   const [orderStatus, setOrderStatus] = useState("");
+  const displayAmount = ref ? amount : kind === "hosting" ? monthly * months : Number(total);
+  const shownLines = lines.map((l) => (l.label === "Billing" ? { ...l, value: months === 12 ? "12 months" : "1 month" } : l));
   const timer = useRef<number | null>(null);
   const stopped = useRef(false);
   const pollCount = useRef(0);
@@ -139,6 +143,7 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
           phone: form.phone.trim(),
           domain: form.domain.trim(),
           notes: form.notes.trim(),
+          months,
         });
       }
       setRef(d.ref);
@@ -157,7 +162,8 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
     "",
     `Reference: ${ref || "(not created yet)"}`,
     `Item: ${title}`,
-    `Amount: KES ${amount.toLocaleString()}`,
+    `Amount: KES ${displayAmount.toLocaleString()}`,
+    kind === "hosting" ? `Paid for: ${months === 12 ? "12 months" : "1 month"}` : "",
     form.name ? `Name: ${form.name.trim()}` : "",
     form.phone ? `Phone: ${form.phone.trim()}` : "",
     "",
@@ -182,7 +188,7 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
         <div className="px-5 py-5 sm:px-6">
           <div className="rounded-2xl border border-navy-100 bg-[#f8faff] p-4">
             <ul className="space-y-1.5 text-sm">
-              {lines.map((l) => (
+              {shownLines.map((l) => (
                 <li key={l.label} className="flex items-start justify-between gap-3">
                   <span className="text-navy-600">{l.label}</span>
                   <span className="text-right font-bold text-navy-950">{l.value}</span>
@@ -191,12 +197,42 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
             </ul>
             <div className="mt-3 flex items-center justify-between border-t border-dashed border-navy-200 pt-3 text-sm font-extrabold text-navy-950">
               <span>Pay today</span>
-              <span>KES {amount.toLocaleString()}</span>
+              <span>KES {displayAmount.toLocaleString()}</span>
             </div>
           </div>
 
           {step === "form" && (
             <form onSubmit={submit} className="mt-5 space-y-3.5">
+              {kind === "hosting" && (
+                <div>
+                  <p className="mb-2 text-xs font-extrabold text-navy-800">How long do you want to pay for?</p>
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setMonths(12)}
+                      aria-pressed={months === 12}
+                      className={`rounded-2xl border p-3 text-left transition ${months === 12 ? "border-brand-600 bg-brand-50 ring-2 ring-brand-200" : "border-navy-100 bg-white hover:border-brand-200"}`}
+                    >
+                      <span className="block text-xs font-extrabold text-navy-950">12 months</span>
+                      <span className="mt-0.5 block font-display text-base font-extrabold text-topaz-600">KES {(monthly * 12).toLocaleString()}</span>
+                      <span className="mt-0.5 block text-[10px] font-semibold text-navy-500">One full year, paid once</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setMonths(1)}
+                      aria-pressed={months === 1}
+                      className={`rounded-2xl border p-3 text-left transition ${months === 1 ? "border-brand-600 bg-brand-50 ring-2 ring-brand-200" : "border-navy-100 bg-white hover:border-brand-200"}`}
+                    >
+                      <span className="block text-xs font-extrabold text-navy-950">1 month</span>
+                      <span className="mt-0.5 block font-display text-base font-extrabold text-topaz-600">KES {monthly.toLocaleString()}</span>
+                      <span className="mt-0.5 block text-[10px] font-semibold text-navy-500">One month at a time</span>
+                    </button>
+                  </div>
+                  <p className="mt-2 text-[11px] font-medium leading-relaxed text-navy-500">
+                    12 months covers a full year of hosting. You pay the full amount once by M-Pesa.
+                  </p>
+                </div>
+              )}
               <div>
                 <label htmlFor="om-name" className="mb-1.5 block text-xs font-extrabold text-navy-800">Full name *</label>
                 <input id="om-name" required value={form.name} onChange={set("name")} placeholder="e.g. Jane Wanjiku" className="input-base" autoComplete="name" />
@@ -252,7 +288,7 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
               {err && <p className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700">{err}</p>}
 
               <button type="submit" disabled={busy} className="btn-primary w-full !py-3.5">
-                {busy ? "Starting your order…" : `Pay KES ${amount.toLocaleString()} with M-Pesa`} <ArrowRight size={16} />
+                {busy ? "Starting your order…" : `Pay KES ${displayAmount.toLocaleString()} with M-Pesa`} <ArrowRight size={16} />
               </button>
               <p className="flex items-start justify-center gap-1.5 text-center text-[11px] font-medium text-navy-500">
                 <ShieldCheck size={14} className="mt-0.5 shrink-0 text-brand-500" />

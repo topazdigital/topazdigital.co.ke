@@ -110,7 +110,7 @@ Without these values, checkout still works: the order is saved and the customer 
 
 ## Selling domains and hosting (December 2026)
 
-Domain search and hosting plans now take real orders. A customer checks a domain, clicks **Buy Now**, pays the first year (or first hosting month) by M-Pesa through PayHero, and gets a `TZD-D-...` or `TZD-H-...` reference. Each order is saved in the `service_orders` table and appears in **Admin > Domains & Hosting**.
+Domain search and hosting plans now take real orders. A customer checks a domain, clicks **Buy Now**, pays for the domain (1 year) or hosting (1 month or 12 months) by M-Pesa through PayHero, and gets a `TZD-D-...` or `TZD-H-...` reference. Each order is saved in the `service_orders` table and appears in **Admin > Domains & Hosting**.
 
 ### Database (run once on an existing database)
 ```
@@ -137,7 +137,7 @@ WHM_USER=your WHM username
 WHM_TOKEN=api-token
 WHM_PLAN_MAP={"starter":"starter","business":"business","premium":"premium"}
 ```
-After payment, the site creates the cPanel account, stores the login in the admin page, and marks the order Active. VPS orders and orders with no domain name are set up by hand: create them, add the details under **Edit details**, then mark the order Active.
+Customers choose 1 month or 12 months at checkout and pay the full amount once by M-Pesa. After payment, the site creates the cPanel account, stores the login in the admin page, sets the expiry date, and marks the order Active. VPS orders and orders with no domain name are set up by hand: create them, add the details under **Edit details**, then mark the order Active.
 
 ### M-Pesa for these orders
 The same PayHero keys used by the shop (`PAYHERO_USERNAME`, `PAYHERO_PASSWORD`, `PAYHERO_CHANNEL_ID`) handle domain and hosting payments.
