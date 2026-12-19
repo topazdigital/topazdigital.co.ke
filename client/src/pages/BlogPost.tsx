@@ -114,7 +114,7 @@ export default function BlogPost() {
       <section className="pb-4">
         <div className="container-x">
           <div className="mx-auto max-w-4xl overflow-hidden rounded-[2rem] border-[6px] border-white bg-brand-50 shadow-soft">
-            <img src={postImage} alt={post.title} className="aspect-[16/8] w-full object-cover" width={1184} height={592} />
+            <img src={postImage} alt={post.title} className="aspect-[16/8] w-full object-cover" width={1184} height={592} decoding="async" />
           </div>
           {credit && <p className="mx-auto mt-2 max-w-4xl text-right text-[10px] font-semibold text-navy-400">{credit}</p>}
         </div>

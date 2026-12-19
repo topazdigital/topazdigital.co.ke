@@ -70,6 +70,7 @@ function HeroVisual() {
                 loading="lazy"
                 width={1184}
                 height={740}
+              decoding="async"
               />
               <div className="px-2.5 py-2">
                 <p className="truncate text-[11px] font-extrabold text-navy-900">{w.title}</p>
@@ -330,6 +331,7 @@ export default function Work() {
                         loading="lazy"
                         width={1184}
                         height={740}
+                      decoding="async"
                       />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center text-white/90">

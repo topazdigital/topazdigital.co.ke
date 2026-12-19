@@ -134,6 +134,7 @@ function WorkCard({ w }: { w: Work }) {
             loading="lazy"
             width={1184}
             height={740}
+          decoding="async"
           />
         ) : (
           <>
@@ -287,12 +288,13 @@ export default function Home() {
             <div className="absolute -inset-3 -rotate-2 rounded-[2.75rem] border border-brand-200/70" aria-hidden="true" />
             <div className="relative overflow-hidden rounded-[2.5rem] rounded-tr-[5.5rem] border-[6px] border-white bg-brand-100 shadow-soft">
               <img
-                src="/images/hero-woman.jpg"
+                src="/images/hero-woman.webp"
                 alt="A smiling Kenyan businesswoman working on her laptop with the Nairobi skyline behind her"
                 className="aspect-[1/1.02] w-full object-cover"
-                width={1024}
-                height={1024}
+                width={800}
+                height={800}
                 fetchPriority="high"
+                decoding="async"
               />
               <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-navy-950/45 to-transparent" aria-hidden="true" />
             </div>
@@ -389,12 +391,13 @@ export default function Home() {
 
             <div className="relative ml-auto w-[91%] overflow-hidden rounded-[2.5rem] rounded-tl-[6rem] border-[7px] border-white bg-brand-50 shadow-soft">
               <img
-                src="/images/workspace.jpg"
+                src="/images/workspace.webp"
                 alt="A modern workspace with a laptop showing a blue and orange brand design"
                 className="aspect-[16/10] w-full object-cover sm:aspect-[4/3]"
                 loading="lazy"
-                width={1184}
-                height={880}
+                width={900}
+                height={669}
+              decoding="async"
               />
             </div>
 
@@ -634,12 +637,13 @@ export default function Home() {
           <div className="relative">
             <div className="relative mb-3 hidden overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-card sm:mb-5 sm:block sm:rounded-[2.25rem]">
               <img
-                src="/images/hero-woman.jpg"
+                src="/images/hero-woman.webp"
                 alt="A smiling Kenyan businesswoman using a laptop in Nairobi, ready to help with cyber services"
                 className="h-36 w-full object-cover object-[50%_22%] sm:h-52"
                 loading="lazy"
-                width={1024}
-                height={1024}
+                width={800}
+                height={800}
+              decoding="async"
               />
               <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-navy-950/75 to-transparent" aria-hidden="true" />
               <p className="absolute bottom-4 left-5 text-xs font-extrabold text-white sm:text-sm">Real people. Real help. Right here in Kenya.</p>
@@ -719,6 +723,7 @@ export default function Home() {
                     alt={p.title}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                     loading="lazy"
+                  decoding="async"
                   />
                   <span className="absolute left-3 top-3 rounded-full bg-navy-950/80 px-2.5 py-1 text-[10px] font-bold capitalize text-topaz-300 backdrop-blur">
                     {String(p.category || "product").replace("-", " ")}
@@ -764,12 +769,13 @@ export default function Home() {
             {/* Domain card with real Nairobi skyline */}
             <div className="relative flex flex-col overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-700 via-brand-600 to-brand-800 p-5 text-white shadow-blue sm:rounded-[2.25rem] sm:p-9">
               <img
-                src="/images/skyline.jpg"
+                src="/images/skyline.webp"
                 alt="Nairobi skyline at sunset"
                 className="absolute inset-0 h-full w-full object-cover opacity-35"
                 loading="lazy"
-                width={1400}
-                height={766}
+                width={1200}
+                height={648}
+              decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-br from-brand-800/90 via-brand-700/70 to-navy-950/85" aria-hidden="true" />
               <div className="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -882,7 +888,7 @@ export default function Home() {
                 <Link to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
                   <div className={`relative aspect-[16/9] overflow-hidden bg-gradient-to-br ${p.accent}`}>
                     {p.image ? (
-                      <img src={p.image} alt={p.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                      <img src={p.image} alt={p.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" decoding="async" />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center text-white/90"><BookOpen size={40} /></div>
                     )}

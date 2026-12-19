@@ -44,11 +44,14 @@ export default function CtaBanner({
       <div className="container-x">
         <div className="relative overflow-hidden rounded-[2rem] bg-navy-950 px-5 py-8 sm:rounded-[2.75rem] sm:px-10 sm:py-14 lg:px-16 lg:py-16">
           <img
-            src="/images/skyline.jpg"
+            src="/images/skyline.webp"
             alt=""
             aria-hidden="true"
             className="absolute inset-0 h-full w-full object-cover opacity-40"
             loading="lazy"
+            decoding="async"
+            width={1200}
+            height={648}
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/90 to-brand-900/55" aria-hidden="true" />
           <div className="absolute -right-16 -top-24 h-72 w-72 rounded-full bg-topaz-500/40 blur-3xl" aria-hidden="true" />

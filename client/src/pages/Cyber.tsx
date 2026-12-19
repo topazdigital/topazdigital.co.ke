@@ -37,7 +37,7 @@ function CyberVisual() {
       <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-topaz-100 via-white to-brand-100" aria-hidden="true" />
       <div className="relative grid grid-cols-2 gap-3 sm:gap-4">
         <div className="col-span-2 overflow-hidden rounded-[1.65rem] border-4 border-white bg-brand-100 shadow-card">
-          <img src="/images/hero-woman.jpg" alt="A smiling Kenyan businesswoman using her laptop in Nairobi" className="h-36 w-full object-cover object-[50%_22%]" loading="lazy" width={1024} height={1024} />
+          <img src="/images/hero-woman.webp" alt="A smiling Kenyan businesswoman using her laptop in Nairobi" className="h-36 w-full object-cover object-[50%_22%]" loading="lazy" decoding="async" width={800} height={800} />
         </div>
         {tiles.map((t, i) => (
           <div key={t.title} className={`rounded-[1.65rem] border border-navy-100 bg-white p-4 shadow-card sm:p-5 ${i % 2 ? "translate-y-4" : ""}`}>

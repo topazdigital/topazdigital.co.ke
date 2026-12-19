@@ -148,3 +148,6 @@ The same PayHero keys used by the shop (`PAYHERO_USERNAME`, `PAYHERO_PASSWORD`, 
 
 ### Order statuses
 `pending` (no payment) → `paid` (payment confirmed) → `provisioning` → `active`. If automatic setup fails, the order shows `provisioning_failed` with the reason. Click **Retry auto-setup** after fixing the problem, or finish the setup by hand.
+
+### Images and speed
+Site photos in `client/public/images` are WebP (max 1200 px wide). Blog covers in `client/public/images/blog` are compressed JPEG (900 px wide) so existing links keep working. All images use lazy loading and async decoding, and the home hero photo is preloaded in `index.html`. Keep new images under 150 KB. `client/public/.htaccess` sets long cache times for images and hashed build files; it is copied to `dist` on build and needs Apache `AllowOverride All` (or the same rules in the site config). Check after deploy with `curl -sI https://topazdigital.co.ke/assets/index-*.js | grep -i cache-control` (should show `max-age=31536000`).

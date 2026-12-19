@@ -73,7 +73,7 @@ export default function ProductDetail() {
       <div className="relative overflow-hidden rounded-[2rem] border-[6px] border-white bg-white shadow-soft">
         <div className="aspect-[16/11] overflow-hidden bg-brand-50">
           {p.image_url ? (
-            <img src={productImage(p.image_url)} alt={p.title} className="h-full w-full object-cover" width={1184} height={880} />
+            <img src={productImage(p.image_url)} alt={p.title} className="h-full w-full object-cover" width={1184} height={880} decoding="async" />
           ) : (
             <div className="flex h-full w-full items-center justify-center text-brand-300"><Download size={48} /></div>
           )}
@@ -244,7 +244,7 @@ export default function ProductDetail() {
               {related.map((r) => (
                 <Link key={r.id || r.slug} to={`/shop/${r.slug}`} className="card card-hover group overflow-hidden">
                   <div className="aspect-[16/10] overflow-hidden bg-brand-50">
-                    <img src={productImage(r.image_url)} alt={r.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                    <img src={productImage(r.image_url)} alt={r.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" decoding="async" />
                   </div>
                   <div className="p-4">
                     <h3 className="line-clamp-2 min-h-[2.5rem] text-[13px] font-extrabold leading-snug text-navy-950 group-hover:text-brand-700">{r.title}</h3>

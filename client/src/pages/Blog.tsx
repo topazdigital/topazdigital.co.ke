@@ -169,7 +169,7 @@ export default function Blog() {
             >
               <div className="relative min-h-[10rem] overflow-hidden bg-gradient-to-br from-brand-600 to-brand-900 sm:min-h-[15rem]">
                 {featured.image ? (
-                  <img src={featured.image} alt={featured.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                  <img src={featured.image} alt={featured.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" decoding="async" />
                 ) : (
                   <div className="flex h-full items-center justify-center p-10 text-white"><BookOpen size={64} className="opacity-80" /></div>
                 )}
@@ -199,7 +199,7 @@ export default function Blog() {
               <Link key={p.slug} to={`/blog/${p.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[1.85rem] border border-navy-100 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-soft">
                 <div className={`relative aspect-[16/10] overflow-hidden bg-gradient-to-br ${p.accent}`}>
                   {p.image ? (
-                    <img src={p.image} alt={p.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                    <img src={p.image} alt={p.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" decoding="async" />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center text-white/90"><BookOpen size={40} /></div>
                   )}

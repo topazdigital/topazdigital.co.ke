@@ -45,7 +45,7 @@ function ShopVisual({ total }: { total: number }) {
           <div className="col-span-2 overflow-hidden rounded-2xl border border-navy-100 bg-[#f8faff]">
             <div className="aspect-[16/8] overflow-hidden bg-brand-100">
               {preview[0]?.image_url && (
-                <img src={productImage(preview[0].image_url)} alt="" className="h-full w-full object-cover" loading="lazy" />
+                <img src={productImage(preview[0].image_url)} alt="" className="h-full w-full object-cover" loading="lazy" decoding="async" />
               )}
             </div>
             <div className="flex items-center justify-between gap-2 p-3">
@@ -256,6 +256,7 @@ export default function Shop() {
                         alt={p.title}
                         className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                         loading="lazy"
+                      decoding="async"
                       />
                     ) : (
                       <div className="flex h-full w-full items-center justify-center text-brand-300"><Package size={40} /></div>

@@ -29,18 +29,24 @@ function AboutVisual() {
       <div className="relative grid grid-cols-2 gap-3">
         <div className="col-span-2 overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-soft">
           <img
-            src="/images/hero-woman.jpg"
+            src="/images/hero-woman.webp"
             alt="A Topaz Digital team member smiling while working on a laptop"
             className="aspect-[16/9] w-full object-cover object-[50%_28%]"
             loading="lazy"
+            decoding="async"
+            width={800}
+            height={800}
           />
         </div>
         <div className="overflow-hidden rounded-[1.5rem] border-[5px] border-white bg-brand-50 shadow-card">
           <img
-            src="/images/workspace.jpg"
+            src="/images/workspace.webp"
             alt="A bright workspace with a laptop showing a blue and orange design"
             className="aspect-[4/3.2] h-full w-full object-cover"
             loading="lazy"
+            decoding="async"
+            width={900}
+            height={669}
           />
         </div>
         <div className="flex flex-col justify-center rounded-[1.5rem] bg-topaz-500 p-5 text-white shadow-orange">

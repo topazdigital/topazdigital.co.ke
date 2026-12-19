@@ -98,7 +98,7 @@ export const blogPosts: BlogPost[] = [
     category: "KRA & Tax",
     date: "2026-11-18",
     readTime: "5 min read",
-    image: "/images/hero-woman.jpg",
+    image: "/images/hero-woman.webp",
     accent: "from-brand-600 to-brand-800",
     sections: [
       {
@@ -144,7 +144,7 @@ export const blogPosts: BlogPost[] = [
     category: "eCitizen",
     date: "2026-11-04",
     readTime: "6 min read",
-    image: "/images/skyline.jpg",
+    image: "/images/skyline.webp",
     accent: "from-topaz-500 to-brand-700",
     sections: [
       {
@@ -188,7 +188,7 @@ export const blogPosts: BlogPost[] = [
     category: "Web & Business",
     date: "2026-10-21",
     readTime: "6 min read",
-    image: "/images/workspace.jpg",
+    image: "/images/workspace.webp",
     accent: "from-brand-600 to-topaz-500",
     sections: [
       {

@@ -49,7 +49,7 @@ function HostingVisual() {
     <div className="relative mx-auto w-full max-w-md">
       <div className="absolute -inset-4 -rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
       <div className="relative mb-4 overflow-hidden rounded-[2rem] border-[5px] border-white bg-brand-50 shadow-soft">
-        <img src="/images/skyline.jpg" alt="Nairobi skyline at sunset, home of our hosting support team" className="h-36 w-full object-cover" loading="lazy" width={1400} height={766} />
+        <img src="/images/skyline.webp" alt="Nairobi skyline at sunset, home of our hosting support team" className="h-36 w-full object-cover" loading="lazy" decoding="async" width={1200} height={648} />
         <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-navy-950/85 px-3 py-1.5 text-[10px] font-extrabold text-white backdrop-blur">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" /> Proudly hosted & supported from Nairobi
         </span>
