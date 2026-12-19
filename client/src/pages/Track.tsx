@@ -260,7 +260,7 @@ export default function Track() {
               <div>
                 <span className="eyebrow">Check status</span>
                 <h2 className="mt-1 font-display text-2xl font-extrabold tracking-tight text-navy-950">Track an application or order</h2>
-                <p className="mt-1.5 text-sm text-navy-600">Enter the reference from your application (starts with TZA-) or your shop order (starts with TZD-).</p>
+                <p className="mt-1.5 text-sm text-navy-600">Enter the reference from your application (starts with TZA-) or your order (starts with TZD-, TZD-D- or TZD-H-).</p>
               </div>
             </div>
 
@@ -297,18 +297,26 @@ export default function Track() {
               <div className="mt-6">
                 <div className="flex flex-wrap items-start justify-between gap-3 rounded-2xl bg-navy-950 p-5 text-white">
                   <div>
-                    <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-topaz-300">{result.kind === "application" ? "Cyber application" : "Shop order"}</p>
+                    <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-topaz-300">{result.kind === "application" ? "Cyber application" : result.service === "domain" ? "Domain order" : result.service === "hosting" ? "Hosting order" : "Shop order"}</p>
                     <p className="mt-1 font-display text-xl font-extrabold">{result.ref}</p>
                     <p className="mt-0.5 text-sm text-navy-200">{result.title}{result.name ? ` · ${result.name}` : ""}</p>
                   </div>
-                  <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-extrabold ${result.status === "collected" || result.status === "delivered" || result.status === "paid" ? "bg-emerald-500 text-white" : result.status === "payment_failed" || result.status === "cancelled" ? "bg-rose-500 text-white" : "bg-topaz-500 text-white"}`}>
+                  <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-extrabold ${result.status === "collected" || result.status === "delivered" || result.status === "paid" || result.status === "active" ? "bg-emerald-500 text-white" : result.status === "payment_failed" || result.status === "cancelled" ? "bg-rose-500 text-white" : "bg-topaz-500 text-white"}`}>
                     <Clock3 size={13} /> {statusLabel(result.status)}
                   </span>
                 </div>
 
                 <div className="mt-4 rounded-2xl border border-navy-100 bg-[#f8faff] p-4">
                   {result.kind === "order" ? (
-                    <Timeline steps={ORDER_STATUSES} current={result.status} kind="order" />
+                    result.service ? (
+                      <Timeline
+                        steps={["pending", "paid", "active"]}
+                        current={result.status === "provisioning" || result.status === "provisioning_failed" ? "paid" : result.status}
+                        kind="order"
+                      />
+                    ) : (
+                      <Timeline steps={ORDER_STATUSES} current={result.status} kind="order" />
+                    )
                   ) : (
                     <Timeline steps={APP_STATUSES} current={result.status} kind="application" />
                   )}
@@ -321,11 +329,11 @@ export default function Track() {
                       {(result.items || []).map((it, i) => (
                         <li key={i} className="flex items-start justify-between gap-3">
                           <span className="text-navy-700">{it.qty} × {it.title}</span>
-                          <span className="shrink-0 font-bold text-navy-950">${(it.price * it.qty).toFixed(2)}</span>
+                          <span className="shrink-0 font-bold text-navy-950">{result.currency === "KES" ? `KES ${Number(it.price * it.qty).toLocaleString()}` : `$${(it.price * it.qty).toFixed(2)}`}</span>
                         </li>
                       ))}
                     </ul>
-                    {result.total ? (
+                    {result.total && result.currency !== "KES" ? (
                       <p className="mt-3 flex items-center justify-between border-t border-dashed border-navy-200 pt-2.5 text-sm font-extrabold text-navy-950">
                         <span>Total</span><span>KES {Number(result.total).toLocaleString()}</span>
                       </p>

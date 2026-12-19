@@ -33,6 +33,7 @@ import AdminCyber from "./pages/admin/Cyber";
 import AdminMessages from "./pages/admin/Messages";
 import AdminSeo from "./pages/admin/Seo";
 import AdminSettings from "./pages/admin/Settings";
+import AdminServiceOrders from "./pages/admin/ServiceOrders";
 
 const guarded = (page: JSX.Element) => <AdminGuard>{page}</AdminGuard>;
 
@@ -67,6 +68,7 @@ export default function App() {
       <Route path="/admin/login" element={<AdminLogin />} />
       <Route path="/admin" element={guarded(<AdminDashboard />)} />
       <Route path="/admin/orders" element={guarded(<AdminOrders />)} />
+      <Route path="/admin/service-orders" element={guarded(<AdminServiceOrders />)} />
       <Route path="/admin/applications" element={guarded(<AdminApplications />)} />
       <Route path="/admin/blogs" element={guarded(<AdminBlogs />)} />
       <Route path="/admin/products" element={guarded(<AdminProducts />)} />

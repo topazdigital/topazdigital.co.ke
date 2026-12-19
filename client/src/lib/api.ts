@@ -58,11 +58,13 @@ export const categoriesApi = {
 
 export const hostingApi = {
   list: () => api.get("/hosting").then((r) => r.data),
+  order: (data: any) => api.post("/hosting/orders", data).then((r) => r.data),
 };
 
 export const domainsApi = {
   list: () => api.get("/domains").then((r) => r.data),
   check: (name: string, tld: string) => api.get("/domains/check", { params: { name, tld } }).then((r) => r.data),
+  order: (data: any) => api.post("/domains/orders", data).then((r) => r.data),
 };
 
 export const contactApi = {

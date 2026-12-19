@@ -9,6 +9,7 @@ import { Squiggle } from "@/components/Brand";
 import { fallbackHosting, parseFeatures } from "@/lib/fallback";
 import { hostingFaqs } from "@/lib/content";
 import { Helmet } from "react-helmet-async";
+import OrderModal from "@/components/OrderModal";
 
 const perks = [
   { icon: Zap, title: "Fast SSD storage", desc: "Your pages load quickly, even at busy times." },
@@ -99,6 +100,7 @@ function HostingVisual() {
 
 export default function Hosting() {
   const [plans, setPlans] = useState<any[]>(fallbackHosting);
+  const [buying, setBuying] = useState<any>(null);
 
   useEffect(() => {
     hostingApi.list().then((d: any) => { if (Array.isArray(d) && d.length) setPlans(d); }).catch(() => {});
@@ -178,16 +180,17 @@ export default function Hosting() {
                     ))}
                   </ul>
 
-                  <Link
-                    to={`/contact?service=hosting-${encodeURIComponent(h.slug || h.name.toLowerCase())}`}
+                  <button
+                    type="button"
+                    onClick={() => setBuying(h)}
                     className={`mt-7 inline-flex w-full items-center justify-center gap-1.5 rounded-full px-5 py-3 text-sm font-extrabold transition ${
                       popular
                         ? "bg-topaz-500 text-white shadow-orange hover:bg-topaz-600"
                         : "bg-navy-950 text-white hover:bg-brand-700"
                     }`}
                   >
-                    Get Started <ArrowRight size={15} />
-                  </Link>
+                    Order Now <ArrowRight size={15} />
+                  </button>
                   <a href="tel:+254723744915" className={`mt-3 text-center text-[11px] font-bold ${popular ? "text-brand-100 hover:text-white" : "text-navy-500 hover:text-brand-700"}`}>
                     Or call +254 723 744 915
                   </a>
@@ -197,7 +200,7 @@ export default function Hosting() {
           </div>
 
           <p className="mt-7 text-center text-xs font-medium text-navy-500">
-            All prices are in Kenyan Shillings. Annual billing is available. Prices exclude the cost of a domain name.
+            All prices are in Kenyan Shillings per month. You pay the first month by M-Pesa. A domain name is sold separately.
           </p>
         </div>
       </section>
@@ -260,6 +263,22 @@ export default function Hosting() {
         text="Tell us about your website and how many visitors you expect. We will recommend the right plan and help you move."
         primaryLabel="Get Hosting Advice"
       />
+
+      {buying && (
+        <OrderModal
+          kind="hosting"
+          title={`${buying.name} hosting`}
+          lines={[
+            { label: "Plan", value: buying.name },
+            { label: "Billing", value: `1 ${buying.period || "month"}` },
+            ...(buying.storage ? [{ label: "Storage", value: buying.storage }] : []),
+            ...(buying.bandwidth ? [{ label: "Bandwidth", value: buying.bandwidth }] : []),
+          ]}
+          total={Number(buying.price)}
+          plan={{ slug: buying.slug, name: buying.name, price: Number(buying.price), period: buying.period }}
+          onClose={() => setBuying(null)}
+        />
+      )}
     </>
   );
 }

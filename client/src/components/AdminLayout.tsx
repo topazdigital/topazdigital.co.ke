@@ -15,6 +15,7 @@ import {
   ShoppingCart,
   ClipboardList,
   BookOpen,
+  Globe2,
 } from "lucide-react";
 import Brand from "./Brand";
 import { setToken } from "@/lib/api";
@@ -22,6 +23,7 @@ import { setToken } from "@/lib/api";
 const items = [
   { to: "/admin", label: "Dashboard", icon: LayoutDashboard },
   { to: "/admin/orders", label: "Orders", icon: ShoppingCart },
+  { to: "/admin/service-orders", label: "Domains & Hosting", icon: Globe2 },
   { to: "/admin/applications", label: "Applications", icon: ClipboardList },
   { to: "/admin/blogs", label: "Blogs", icon: BookOpen },
   { to: "/admin/products", label: "Products", icon: Package },

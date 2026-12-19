@@ -1,12 +1,59 @@
 import { Router } from "express";
 import { query, run } from "../db.js";
 import { authMiddleware, AuthRequest } from "../middleware/auth.js";
+import { createServiceOrder } from "../lib/serviceOrders.js";
 
 const router = Router();
+const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 router.get("/", async (_req, res) => {
   const rows = await query("SELECT * FROM hosting_plans ORDER BY sort_order ASC, id ASC");
   res.json(rows);
+});
+
+// Create a hosting order. The price comes from the database, not from the browser.
+router.post("/orders", async (req, res) => {
+  const b = req.body || {};
+  const name = String(b.name || "").trim();
+  const email = String(b.email || "").trim();
+  const phone = String(b.phone || "").trim();
+  const slug = String(b.slug || "").trim().toLowerCase();
+  const planId = Number(b.plan_id) || 0;
+  if (name.length < 2) return res.status(400).json({ error: "Please enter your full name." });
+  if (!EMAIL_RE.test(email)) return res.status(400).json({ error: "Please enter a valid email address." });
+  if (phone.replace(/\D/g, "").length < 9) return res.status(400).json({ error: "Please enter a valid phone number." });
+  const rows = planId
+    ? await query("SELECT * FROM hosting_plans WHERE id = ?", [planId])
+    : await query("SELECT * FROM hosting_plans WHERE slug = ?", [slug]);
+  if (!rows.length) return res.status(400).json({ error: "That hosting plan was not found." });
+  const plan = rows[0];
+  let domain = String(b.domain || "").trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
+  if (domain && !/^[a-z0-9.-]+\.[a-z]{2,}$/.test(domain)) {
+    return res.status(400).json({ error: "Enter a valid domain name, for example yourbrand.co.ke, or leave it blank." });
+  }
+  const price = Number(plan.price);
+  if (!(price > 0)) return res.status(500).json({ error: "This plan has no price yet. Please contact us." });
+  try {
+    const order = await createServiceOrder({
+      kind: "hosting",
+      customerName: name.slice(0, 190),
+      customerEmail: email.slice(0, 190),
+      customerPhone: phone.slice(0, 50),
+      amount: price,
+      item: {
+        plan_id: plan.id,
+        slug: plan.slug,
+        name: plan.name,
+        price,
+        period: plan.period || "month",
+        domain,
+        notes: String(b.notes || "").trim().slice(0, 500),
+      },
+    });
+    res.json({ ok: true, ref: order.ref, amount: price, plan: plan.name });
+  } catch (e: any) {
+    res.status(500).json({ error: e?.message || "Could not save your order. Please try again." });
+  }
 });
 
 router.post("/", authMiddleware, async (req: AuthRequest, res) => {

@@ -7,10 +7,11 @@ import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
 import { Squiggle } from "@/components/Brand";
 import { fallbackDomains } from "@/lib/fallback";
+import OrderModal from "@/components/OrderModal";
 
 const included = [
   { icon: Search, title: "Free domain search", desc: "Check availability across popular Kenyan and global endings." },
-  { icon: ShieldCheck, title: "Free DNS management", desc: "Point your domain to your website, email or app with ease." },
+  { icon: ShieldCheck, title: "Nameserver setup", desc: "We point your domain to your website, email or app." },
   { icon: RefreshCw, title: "Renewal reminders", desc: "We remind you before your domain expires so you never lose it." },
   { icon: Headphones, title: "Human support", desc: "Call or WhatsApp us when you need help connecting things." },
 ];
@@ -18,7 +19,7 @@ const included = [
 const steps = [
   { no: "01", title: "Search for your name", desc: "Type your business name and pick an ending like .co.ke or .com." },
   { no: "02", title: "Confirm availability", desc: "We check the registry and confirm the price and renewal cost." },
-  { no: "03", title: "Register & go live", desc: "Pay by M-Pesa or bank transfer. We set up DNS and connect your site." },
+  { no: "03", title: "Register & go live", desc: "Pay by M-Pesa. We register the domain in minutes and set up nameservers for you." },
 ];
 
 function DomainsVisual() {
@@ -30,7 +31,7 @@ function DomainsVisual() {
           <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand-600 text-white"><Globe2 size={20} /></span>
           <div>
             <p className="text-sm font-extrabold text-navy-950">Find your domain</p>
-            <p className="text-[11px] font-medium text-navy-500">Free DNS and email forwarding</p>
+            <p className="text-[11px] font-medium text-navy-500">Nameservers set up for you</p>
           </div>
         </div>
 
@@ -66,7 +67,7 @@ function DomainsVisual() {
       <div className="absolute -bottom-5 -right-2 flex animate-float items-center gap-2 rounded-2xl border border-white bg-white px-3 py-2.5 shadow-soft sm:-right-5">
         <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-topaz-500 text-white"><BadgeCheck size={16} /></span>
         <div>
-          <p className="text-[9px] font-bold text-navy-500">Free with hosting</p>
+          <p className="text-[9px] font-bold text-navy-500">Every domain</p>
           <p className="text-[11px] font-extrabold text-navy-950">DNS setup</p>
         </div>
       </div>
@@ -81,6 +82,7 @@ export default function Domains() {
   const [result, setResult] = useState<any>(null);
   const [error, setError] = useState("");
   const [checking, setChecking] = useState(false);
+  const [buying, setBuying] = useState<any>(null);
 
   useEffect(() => {
     domainsApi.list().then((d: any) => { if (Array.isArray(d) && d.length) { setTlds(d); if (!d.some((t: any) => t.tld === ".co.ke")) setTld(d[0].tld); } }).catch(() => {});
@@ -99,9 +101,9 @@ export default function Domains() {
     setResult(null);
     try {
       const r = await domainsApi.check(clean, tld);
-      setResult(r);
-    } catch {
-      setError("We couldn’t check that domain right now. Please try again, or call us on +254 723 744 915.");
+      setResult({ ...r, sld: clean, tld });
+    } catch (e: any) {
+      setError(e?.response?.data?.error || "We couldn’t check that domain right now. Please try again, or call us on +254 723 744 915.");
     }
     setChecking(false);
   };
@@ -125,7 +127,7 @@ export default function Domains() {
             </span>
           </>
         }
-        description="Your domain is your home online. Search .co.ke, .com, .org, .africa and more, then register in minutes with free DNS and email forwarding."
+        description="Your domain is your home online. Search .co.ke, .com, .org, .africa and more, check live availability, then register in minutes. We set up nameservers for you."
         visual={<DomainsVisual />}
       >
         <a href="#domain-search" className="btn-primary">Search Domains <ArrowRight size={17} /></a>
@@ -186,15 +188,20 @@ export default function Domains() {
                     </div>
                   </div>
                   {result.available && (
-                    <a href={`https://wa.me/254723744915?text=${encodeURIComponent(`Hi Topaz Digital, I would like to register ${result.domain}.`)}`} target="_blank" rel="noopener noreferrer" className="btn-primary w-full shrink-0 sm:w-auto">
-                      Register Now <ArrowRight size={16} />
-                    </a>
+                    <div className="flex w-full shrink-0 flex-col items-stretch gap-2 sm:w-auto sm:items-end">
+                      <button type="button" onClick={() => setBuying(result)} className="btn-primary w-full sm:w-auto">
+                        Buy Now — KES {Number(result.price).toLocaleString()} <ArrowRight size={16} />
+                      </button>
+                      <a href={`https://wa.me/254723744915?text=${encodeURIComponent(`Hi Topaz Digital, I have a question about registering ${result.domain}.`)}`} target="_blank" rel="noopener noreferrer" className="text-center text-[11px] font-bold text-navy-600 underline hover:text-brand-700">
+                        Ask a question on WhatsApp
+                      </a>
+                    </div>
                   )}
                 </div>
               )}
 
               <p className="mt-4 text-center text-xs font-medium text-navy-500">
-                Prices are per year. Availability is confirmed with the registrar before payment.
+                Prices are per year. Availability is checked live with the registrar before you pay.
               </p>
             </div>
           </div>
@@ -280,6 +287,22 @@ export default function Domains() {
         text="We can register your domain, set up hosting and build a website that makes your brand shine."
         primaryLabel="Get a Bundle Quote"
       />
+
+      {buying && (
+        <OrderModal
+          kind="domain"
+          title={`Register ${buying.domain}`}
+          lines={[
+            { label: "Domain", value: buying.domain },
+            { label: "Registration", value: "1 year" },
+            { label: "Renewal after 1 year", value: `KES ${Number(buying.renewal || buying.price).toLocaleString()}/year` },
+          ]}
+          total={Number(buying.price)}
+          sld={buying.sld}
+          tld={buying.tld}
+          onClose={() => setBuying(null)}
+        />
+      )}
     </>
   );
 }

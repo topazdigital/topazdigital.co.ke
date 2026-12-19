@@ -107,3 +107,40 @@ Without these values, checkout still works: the order is saved and the customer 
 - `POST /api/blogs/scrape` fetches a URL, extracts title, description, image and content, and saves it as a draft.
 - `POST /api/blogs/import-rss` imports all items from an RSS/Atom feed URL as drafts.
 - Public blog pages read published posts from the API and fall back to the built-in guides if the API is unavailable.
+
+## Selling domains and hosting (December 2026)
+
+Domain search and hosting plans now take real orders. A customer checks a domain, clicks **Buy Now**, pays the first year (or first hosting month) by M-Pesa through PayHero, and gets a `TZD-D-...` or `TZD-H-...` reference. Each order is saved in the `service_orders` table and appears in **Admin > Domains & Hosting**.
+
+### Database (run once on an existing database)
+```
+mysql -u USER -p admin_topazdigital < database/migrations/004_service_orders.sql
+```
+
+### Domain registration (Truehost Domains Reseller API)
+Open a reseller account on truehost.co.ke, ask support to switch on domain reselling, top up your reseller balance, and create an API key under **Domains Reseller > API settings**. Then add to `server/.env`:
+```
+TRUEHOST_SITE=truehost.co.ke
+TRUEHOST_API_USER=your-login-email
+TRUEHOST_API_KEY=your-api-key
+HOSTING_NS1=ns1.your-nameservers.co.ke
+HOSTING_NS2=ns2.your-nameservers.co.ke
+```
+The site then checks live availability and registers the domain automatically after payment. Without the keys, the check says it is not set up yet and domain orders cannot be paid.
+
+### Hosting setup (WHM / cPanel)
+Buy a reseller hosting plan with WHM, create an API token in **WHM > Development > Manage API Tokens**, and add to `server/.env`:
+```
+WHM_HOST=server hostname from your host
+WHM_PORT=2087
+WHM_USER=your WHM username
+WHM_TOKEN=api-token
+WHM_PLAN_MAP={"starter":"starter","business":"business","premium":"premium"}
+```
+After payment, the site creates the cPanel account, stores the login in the admin page, and marks the order Active. VPS orders and orders with no domain name are set up by hand: create them, add the details under **Edit details**, then mark the order Active.
+
+### M-Pesa for these orders
+The same PayHero keys used by the shop (`PAYHERO_USERNAME`, `PAYHERO_PASSWORD`, `PAYHERO_CHANNEL_ID`) handle domain and hosting payments.
+
+### Order statuses
+`pending` (no payment) → `paid` (payment confirmed) → `provisioning` → `active`. If automatic setup fails, the order shows `provisioning_failed` with the reason. Click **Retry auto-setup** after fixing the problem, or finish the setup by hand.

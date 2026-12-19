@@ -41,28 +41,62 @@ router.post("/", async (req, res) => {
   res.json({ ok: true, ref, total: kes, totalUsd: usd, items: prepared });
 });
 
-// Public: track an order by its reference.
+// Public: track a shop order, domain order or hosting order by its reference.
 router.get("/track/:ref", async (req, res) => {
+  const ref = String(req.params.ref || "").trim().toUpperCase();
   const rows = await query(
-    "SELECT ref, status, amount, items_json, payment_method, payment_ref, created_at FROM orders WHERE ref = ?",
-    [String(req.params.ref || "").trim().toUpperCase()]
+    "SELECT ref, status, amount, items_json, payment_method, payment_ref, customer_name, created_at FROM orders WHERE ref = ?",
+    [ref]
   );
-  if (!rows.length) return res.status(404).json({ error: "Order not found" });
-  const o = rows[0];
-  let items: any[] = [];
-  try {
-    items = JSON.parse(o.items_json || "{}").items || [];
-  } catch {
-    items = [];
+  if (rows.length) {
+    const o = rows[0];
+    let items: any[] = [];
+    try {
+      items = JSON.parse(o.items_json || "{}").items || [];
+    } catch {
+      items = [];
+    }
+    return res.json({
+      ref: o.ref,
+      status: o.status,
+      total: Number(o.amount),
+      customer_name: o.customer_name,
+      payment_method: o.payment_method,
+      receipt: o.status === "paid" ? o.payment_ref || null : null,
+      created_at: o.created_at,
+      items,
+      currency: "USD",
+    });
   }
+
+  const srows = await query(
+    "SELECT ref, kind, status, amount, item_json, payment_method, payment_ref, customer_name, created_at, expires_at FROM service_orders WHERE ref = ?",
+    [ref]
+  );
+  if (!srows.length) return res.status(404).json({ error: "Order not found" });
+  const o = srows[0];
+  let item: any = {};
+  try {
+    item = JSON.parse(o.item_json || "{}");
+  } catch {
+    item = {};
+  }
+  const title =
+    o.kind === "domain"
+      ? `Domain: ${item.domain || ""}`
+      : `Hosting: ${item.name || "Plan"}${item.domain ? ` (${item.domain})` : ""}`;
   res.json({
     ref: o.ref,
+    kind: o.kind,
     status: o.status,
     total: Number(o.amount),
+    customer_name: o.customer_name,
     payment_method: o.payment_method,
-    receipt: o.status === "paid" ? o.payment_ref || null : null,
+    receipt: ["paid", "provisioning", "active", "provisioning_failed"].includes(o.status) ? o.payment_ref || null : null,
     created_at: o.created_at,
-    items,
+    expires_at: o.expires_at,
+    items: [{ title, qty: 1, price: Number(o.amount) }],
+    currency: "KES",
   });
 });
 

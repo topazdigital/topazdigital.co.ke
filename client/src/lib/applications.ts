@@ -23,6 +23,8 @@ export type TrackResult = {
   items?: { title: string; qty: number; price: number }[];
   createdAt: string;
   local?: boolean;
+  currency?: "KES" | "USD";
+  service?: "domain" | "hosting";
 };
 
 const KEY = "topaz_applications";
@@ -39,6 +41,9 @@ export const statusLabels: Record<string, string> = {
   paid: "Paid",
   processing: "Processing",
   delivered: "Delivered",
+  provisioning: "Setting up",
+  active: "Active",
+  provisioning_failed: "Paid — setup in progress",
   cancelled: "Cancelled",
   payment_failed: "Payment failed",
 };
@@ -152,13 +157,19 @@ export async function trackReference(raw: string): Promise<TrackResult | null> {
   }
   try {
     const o: any = await ordersApi.track(ref);
+    const isService = o.kind === "domain" || o.kind === "hosting";
     return {
       kind: "order",
       ref: o.ref,
-      title: `${(o.items || []).length} product${(o.items || []).length === 1 ? "" : "s"}`,
+      title: isService
+        ? o.items?.[0]?.title || (o.kind === "domain" ? "Domain order" : "Hosting order")
+        : `${(o.items || []).length} product${(o.items || []).length === 1 ? "" : "s"}`,
+      name: o.customer_name,
       status: o.status,
       total: o.total,
       items: o.items,
+      currency: o.currency || "USD",
+      service: isService ? o.kind : undefined,
       createdAt: o.created_at,
     };
   } catch {
