@@ -126,7 +126,7 @@ TRUEHOST_API_KEY=your-api-key
 HOSTING_NS1=ns1.your-nameservers.co.ke
 HOSTING_NS2=ns2.your-nameservers.co.ke
 ```
-The site then checks live availability and registers the domain automatically after payment. Without the keys, the check says it is not set up yet and domain orders cannot be paid.
+Availability is always checked live: with the Truehost API when the keys are set, and with official registry RDAP services (KENIC for .ke and .co.ke, Verisign for .com and .net, and so on) when they are not. Without keys, paid domain orders wait in Admin > Domains & Hosting for manual registration. With keys, the domain registers automatically after payment.
 
 ### Hosting setup (WHM / cPanel)
 Buy a reseller hosting plan with WHM, create an API token in **WHM > Development > Manage API Tokens**, and add to `server/.env`:

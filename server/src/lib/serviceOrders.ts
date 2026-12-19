@@ -64,7 +64,7 @@ async function waitForManual(id: number, message: string) {
 
 async function provisionDomain(o: any, item: Record<string, any>) {
   if (!truehost.truehostConfigured()) {
-    await waitForManual(o.id, "Waiting for manual registration. Add TRUEHOST_API_USER and TRUEHOST_API_KEY to server/.env, then click Retry automatic setup.");
+    await waitForManual(o.id, "Paid — waiting for manual registration. Register the domain at Truehost, then add the expiry date under Edit details and set the status to Active.");
     return;
   }
   const domain = String(item.domain || "").toLowerCase();

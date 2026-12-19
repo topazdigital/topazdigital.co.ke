@@ -201,7 +201,7 @@ export default function Domains() {
               )}
 
               <p className="mt-4 text-center text-xs font-medium text-navy-500">
-                Prices are per year. Availability is checked live with the registrar before you pay.
+                Prices are per year. Availability is checked live before you pay.
               </p>
             </div>
           </div>

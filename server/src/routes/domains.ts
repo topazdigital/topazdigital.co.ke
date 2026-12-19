@@ -2,11 +2,25 @@ import { Router } from "express";
 import { query, run } from "../db.js";
 import { authMiddleware, AuthRequest } from "../middleware/auth.js";
 import * as truehost from "../lib/truehost.js";
+import { rdapLookup } from "../lib/rdap.js";
 import { createServiceOrder } from "../lib/serviceOrders.js";
 
 const router = Router();
 const SLD_RE = /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/;
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+// Check availability with the Truehost API when it is set up, otherwise with the
+// official registry RDAP service. Both are real-time registry data.
+async function checkAvailability(sld: string, tld: string) {
+  if (truehost.truehostConfigured()) {
+    try {
+      return await truehost.lookupDomain(sld, tld);
+    } catch (e: any) {
+      console.error("Truehost lookup failed, trying RDAP:", e?.message || e);
+    }
+  }
+  return rdapLookup(sld + tld);
+}
 
 router.get("/", async (_req, res) => {
   const rows = await query("SELECT * FROM domain_tlds ORDER BY popular DESC, tld ASC");
@@ -22,24 +36,16 @@ router.get("/check", async (req, res) => {
   }
   const rows = await query("SELECT * FROM domain_tlds WHERE tld = ?", [tld]);
   if (!rows.length) return res.status(400).json({ error: "That domain ending is not sold here." });
-  if (!truehost.truehostConfigured()) {
-    return res.status(503).json({ error: "Live domain check is not set up yet. Call or WhatsApp +254 723 744 915 and we will check it for you." });
+  const r = await checkAvailability(name, tld);
+  if (r.unknown) {
+    return res.status(502).json({ error: "We could not confirm that domain right now. Please try again in a moment." });
   }
-  try {
-    const r = await truehost.lookupDomain(name, tld);
-    if (r.unknown) {
-      return res.status(502).json({ error: "We could not confirm that domain right now. Please try again in a moment." });
-    }
-    res.json({
-      domain: name + tld,
-      available: r.available,
-      price: Number(rows[0].price),
-      renewal: Number(rows[0].renewal),
-    });
-  } catch (e: any) {
-    console.error("Domain check failed:", e?.message || e);
-    res.status(502).json({ error: "We could not check that domain right now. Please try again in a moment." });
-  }
+  res.json({
+    domain: name + tld,
+    available: r.available,
+    price: Number(rows[0].price),
+    renewal: Number(rows[0].renewal),
+  });
 });
 
 // Create a domain order. The price comes from the database, not from the browser.
@@ -56,18 +62,10 @@ router.post("/orders", async (req, res) => {
   if (!SLD_RE.test(sld)) return res.status(400).json({ error: "Enter a valid domain name." });
   const rows = await query("SELECT * FROM domain_tlds WHERE tld = ?", [tld]);
   if (!rows.length) return res.status(400).json({ error: "That domain ending is not sold here." });
-  if (!truehost.truehostConfigured()) {
-    return res.status(503).json({ error: "Online domain registration is not switched on yet. Call or WhatsApp +254 723 744 915 and we will register it for you." });
-  }
   const full = sld + tld;
-  try {
-    const check = await truehost.lookupDomain(sld, tld);
-    if (check.unknown) return res.status(502).json({ error: "We could not confirm that domain right now. Please try again." });
-    if (!check.available) return res.status(409).json({ error: `${full} is already taken. Please try another name or ending.` });
-  } catch (e: any) {
-    console.error("Domain order check failed:", e?.message || e);
-    return res.status(502).json({ error: "We could not confirm that domain right now. Please try again." });
-  }
+  const check = await checkAvailability(sld, tld);
+  if (check.unknown) return res.status(502).json({ error: "We could not confirm that domain right now. Please try again." });
+  if (!check.available) return res.status(409).json({ error: `${full} is already taken. Please try another name or ending.` });
   const price = Number(rows[0].price);
   if (!(price > 0)) return res.status(500).json({ error: "This domain has no price yet. Please contact us." });
   try {

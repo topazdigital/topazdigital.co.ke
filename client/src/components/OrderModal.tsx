@@ -76,11 +76,9 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
           stopPolling();
         } else if (st === "paid" || st === "provisioning") {
           setOrderStatus(st);
-          // Give automatic setup a short window to finish, then show the paid message.
-          if (pollCount.current >= 8) {
-            setStep("done");
-            stopPolling();
-          }
+          // Payment is confirmed. Keep checking for a short while in case setup finishes.
+          setStep("done");
+          if (pollCount.current >= 12) stopPolling();
         } else if (st === "payment_failed") {
           setOrderStatus(st);
           setErr("The M-Pesa request was cancelled or timed out. You can try again.");
@@ -260,7 +258,7 @@ export default function OrderModal({ kind, title, lines, total, sld, tld, plan, 
                       <input id="om-city" value={form.city} onChange={set("city")} placeholder="Nairobi" className="input-base" />
                     </div>
                   </div>
-                  <p className="text-[11px] font-medium leading-relaxed text-navy-500">The registrar needs a contact name, email, phone and town for the domain record. Your details are not shown publicly.</p>
+                  <p className="text-[11px] font-medium leading-relaxed text-navy-500">We need a contact name, email, phone and town for the domain record. Your details are not shown publicly.</p>
                 </>
               )}
 
