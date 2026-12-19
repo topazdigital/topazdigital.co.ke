@@ -2920,6 +2920,827 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-register-late-birth-kenya",
+    title: "How to Register a Birth Late in Kenya",
+    excerpt: "Many adults and older children were never registered at birth. Here is how late birth registration works and what proof you need.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What late registration means",
+        paragraphs: [
+          "Every birth in Kenya should be recorded with the Civil Registration Services. When a birth was not recorded soon after it happened, you apply for late registration. This is common for people born at home, in villages or many years ago. A birth certificate is needed for school, jobs, IDs and passports.",
+        ],
+      },
+      {
+        heading: "Proof to collect",
+        list: [
+          "A birth notification or clinic card, if you have one.",
+          "A baptism card, school admission letter or primary school records.",
+          "Your parents' national IDs or their death certificates.",
+          "A letter from the chief or assistant chief confirming the birth.",
+          "Sworn affidavits from relatives or witnesses who know the birth.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to eCitizen and open Civil Registration Services.",
+          "Choose late registration of birth and fill in the details of the person.",
+          "Enter the parents' names and the place and date of birth as best you know them.",
+          "Pay the fee shown and book an appointment at a registrar or Huduma Centre.",
+          "Attend the appointment with all your original documents and witnesses if asked.",
+        ],
+      },
+      {
+        heading: "After you apply",
+        paragraphs: [
+          "Officers may interview you or visit the stated place of birth to confirm the facts. Keep the waiting slip and answer any calls from the registrar. When the birth is entered in the register, you can collect the certificate. Start early because verification can take weeks.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-death-certificate-kenya",
+    title: "How to Get a Death Certificate in Kenya",
+    excerpt: "A death certificate is needed for succession, insurance and pension claims. Here is how to register a death and get the certificate.",
+    category: "eCitizen",
+    date: "2026-12-18",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why register a death",
+        paragraphs: [
+          "Civil Registration Services keeps the official record of deaths in Kenya. The death certificate proves the death for burial arrangements, bank accounts, insurance claims, pension benefits and succession in court. Without it, these processes can stall for a long time.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "The burial permit from the hospital, registrar or chief.",
+          "The national ID or passport of the person who died.",
+          "The national ID of the person reporting the death, usually a close relative.",
+          "A medical certificate showing the cause of death from a hospital or doctor.",
+          "A letter from the chief for a death at home, where needed.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to eCitizen and open Civil Registration Services.",
+          "Choose death registration and enter the details of the person who died.",
+          "Enter the date, place and cause of death and the informant's details.",
+          "Pay the fee shown and book an appointment at a registrar or Huduma Centre.",
+          "Carry the original documents to the appointment and collect the certificate when it is ready.",
+        ],
+      },
+      {
+        heading: "Practical reminders",
+        paragraphs: [
+          "Register the death as soon as you can, before other paperwork piles up. Get several certified copies of the certificate, because banks and insurers may each keep one. If the death happened abroad, contact the nearest Kenyan embassy or consulate for guidance on the documents needed.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-work-permit-kenya",
+    title: "How to Apply for a Work Permit in Kenya",
+    excerpt: "Foreigners need a valid work permit to work in Kenya. Learn the classes, the eFNS application and what your employer must provide.",
+    category: "eCitizen",
+    date: "2026-12-17",
+    readTime: "6 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "You cannot work on a visitor visa",
+        paragraphs: [
+          "A visitor visa or permit does not allow you to work in Kenya. If you want to work or do business, you need the right permit from the Directorate of Immigration Services. Permits are linked to a specific job, employer or activity, so they are not freely transferable.",
+        ],
+      },
+      {
+        heading: "Common permit classes",
+        list: [
+          "Class D for skilled and professional workers, such as engineers, teachers and IT staff.",
+          "Class B for foreign investors going into business in Kenya.",
+          "Class G for owners of property or investors in Kenya.",
+          "Class C for refugees, and other special classes for dependants, missionaries and researchers.",
+        ],
+      },
+      {
+        heading: "How to apply on eFNS",
+        list: [
+          "Create an account on the Electronic Foreign Nationals Services portal through eCitizen.",
+          "The employer or host usually opens the application for the worker and chooses the correct class.",
+          "Fill in the personal and job details and attach a passport photo, passport bio page and employment contract.",
+          "Attach the employer's certificate of registration, KRA PIN and other documents the form asks for.",
+          "Pay the fee shown, submit and track the application status online.",
+        ],
+      },
+      {
+        heading: "After approval",
+        paragraphs: [
+          "Once the permit is approved, follow the instructions to get the permit sticker in your passport and, where required, an alien ID card. Check the permit's start date and keep copies at work. Ask your employer to start the renewal early before the expiry date, because late renewals attract penalties.",
+        ],
+      },
+      {
+        heading: "Avoid fake agents",
+        paragraphs: [
+          "Do not give your passport or money to someone who claims to have special connections. Only use the official eFNS portal or a licensed immigration agent. If a promise sounds too fast or too cheap, it is likely a scam.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-pay-traffic-fine-kenya",
+    title: "How to Pay an NTSA Traffic Fine in Kenya",
+    excerpt: "Got a traffic offence notice? Here is how fines are paid through eCitizen and how to keep proof of payment.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Read the notice first",
+        paragraphs: [
+          "Traffic offences are handled under the National Transport and Safety Authority rules. When an officer gives you a notice, check the offence, amount, date and the payment instructions on it. Some notices are paid on eCitizen, while others may be dealt with in court. Follow the instructions printed on your notice.",
+        ],
+      },
+      {
+        heading: "Steps on eCitizen",
+        list: [
+          "Log in to your eCitizen account at ecitizen.go.ke.",
+          "Open the NTSA services and find the traffic fine or offence payment option.",
+          "Enter the offence or notice number and confirm the details shown.",
+          "Pay the amount through the channel shown on eCitizen.",
+          "Download the receipt and keep it in the vehicle or your records.",
+        ],
+      },
+      {
+        heading: "If the fine is missing online",
+        paragraphs: [
+          "Some notices take time to appear, and some are entered with a slightly different name or number. Check the spelling of your name and the vehicle registration. If nothing shows up after a few days, visit an NTSA office or call their support line with the notice in hand.",
+        ],
+      },
+      {
+        heading: "Do not ignore it",
+        paragraphs: [
+          "Unpaid fines can block services like vehicle inspection, transfer or driving licence renewal. Keep the receipt until the matter is cleared, and check that no balance remains before you book any NTSA service.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-psv-badge-kenya",
+    title: "How to Apply for a PSV Driver Badge in Kenya",
+    excerpt: "Matatu, bus, taxi and delivery drivers need a PSV badge. Here is what to prepare and how the renewal process works.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-15",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What a PSV badge is",
+        paragraphs: [
+          "A Public Service Vehicle (PSV) badge shows that a driver is allowed to carry passengers or goods for payment. It is issued by NTSA after the driver meets the requirements. Driving a PSV vehicle without a valid badge can lead to a fine or arrest.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "A valid driving licence for the class of vehicle you will drive.",
+          "A certificate of good conduct from the DCI, where required.",
+          "Your national ID and passport photos.",
+          "Proof of a medical examination, where NTSA asks for it.",
+          "The application fee shown on the NTSA portal.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Log in to the NTSA portal through eCitizen with your driving licence details.",
+          "Open the PSV driver badge service and fill in your details.",
+          "Upload your documents and book an appointment for biometrics or photo where required.",
+          "Pay the fee shown and keep the payment receipt.",
+          "Collect your badge when it is ready and carry it while working.",
+        ],
+      },
+      {
+        heading: "Renew before it expires",
+        paragraphs: [
+          "PSV badges expire, so check the expiry date and apply for renewal early. You also need to keep your driving licence and good conduct current. Owners must also license the vehicle as a PSV and keep it inspected, so make sure both the vehicle and driver papers are valid together.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-import-car-kenya",
+    title: "How to Import a Car into Kenya (Step by Step)",
+    excerpt: "Importing a vehicle means customs duty, clearance and NTSA registration. Here is the general process so you can plan costs and time.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-14",
+    readTime: "6 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check the rules before you pay",
+        paragraphs: [
+          "Kenya only allows right-hand drive vehicles. Second-hand vehicles also have an age limit, so check the year of manufacture before you buy. Some vehicle types need extra approvals. Confirm the current rules with KRA customs or a licensed clearing agent before you send money abroad.",
+        ],
+      },
+      {
+        heading: "Get a clearing agent and an IDF",
+        paragraphs: [
+          "Most buyers use a licensed customs clearing agent. The agent helps you lodge an Import Declaration Form (IDF) and the entry in the KRA customs system. You need your KRA PIN, the supplier's invoice, the shipping documents and the vehicle details such as chassis number, make, model and year.",
+        ],
+      },
+      {
+        heading: "Costs to expect",
+        list: [
+          "The vehicle price and shipping to the port of Mombasa.",
+          "Import duty, excise duty, VAT and other customs charges on the assessed value.",
+          "Clearing agent fees, port charges and transport from the port.",
+          "NTSA inspection and registration fees after clearance.",
+        ],
+      },
+      {
+        heading: "Pay duty and clear the car",
+        paragraphs: [
+          "KRA assesses the vehicle value and gives a payment slip. Pay through the bank or iTax channel shown, then the agent presents the documents for release. Avoid paying cash to strangers at the port. Once released, take the car for NTSA inspection and registration, get a logbook and pay for insurance.",
+        ],
+      },
+      {
+        heading: "Keep all documents",
+        paragraphs: [
+          "Keep the bill of lading, invoice, IDF, customs entry, payment receipts, NTSA inspection report and logbook together. If you decide to sell the car later, buyers and NTSA will ask for these documents.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-kra-tax-balance",
+    title: "How to Check Your KRA Tax Balance on iTax",
+    excerpt: "Not sure if you owe KRA or have overpaid? Here is how to view your tax balance and what to do if something looks wrong.",
+    category: "KRA & Tax",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why check your balance",
+        paragraphs: [
+          "A tax balance check shows what you owe or what you have overpaid for each tax type, such as income tax, VAT or PAYE. Check it before applying for a Tax Compliance Certificate, renewing a licence or closing a company. It also helps you spot payments that were not matched to your PIN.",
+        ],
+      },
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to iTax with your KRA PIN and password.",
+          "Open the accounts or ledger section on the dashboard.",
+          "Select the tax obligation you want to check, such as income tax.",
+          "View the balance, recent returns and payment records.",
+          "Download or print the statement for your records.",
+        ],
+      },
+      {
+        heading: "If the balance looks wrong",
+        paragraphs: [
+          "Compare the ledger with your payment slips and E-slips. A common problem is paying to the wrong payment code, or paying with a slip that expired before the money went through. Keep the bank or M-Pesa confirmation. If a payment is missing, visit a KRA office or use the iTax support channel with your receipt.",
+        ],
+      },
+      {
+        heading: "Keep records current",
+        paragraphs: [
+          "File your returns on time and pay before the due date so penalties do not pile up. Check your balance after every major payment. If you change your phone or email, update iTax so you do not miss notices about your account.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-claim-kra-tax-refund",
+    title: "How to Claim a Tax Refund from KRA",
+    excerpt: "If you paid too much tax or had tax withheld, you may be able to get a refund. Here is how refund claims work on iTax.",
+    category: "KRA & Tax",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "When you can claim a refund",
+        paragraphs: [
+          "You can ask KRA for a refund when you have paid more tax than you should, for example after a corrected return, tax withheld by a client or overpaid instalments. VAT registered businesses can also claim input VAT refunds in some cases. Each claim is checked against your records before it is approved.",
+        ],
+      },
+      {
+        heading: "Documents to gather",
+        list: [
+          "Payment slips and receipts for the tax you paid.",
+          "Withholding tax certificates from the payer, where tax was deducted.",
+          "Returns and E-slips that support your claim.",
+          "Bank details in your own name or your business name.",
+          "Any invoices and records KRA asks for to prove the claim.",
+        ],
+      },
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to iTax and open the refund application section.",
+          "Select the tax type and the period covered by your claim.",
+          "Enter the amount and the reason for the refund, and give your bank details.",
+          "Upload the supporting documents and submit the application.",
+          "Save the acknowledgement and follow up through your iTax account.",
+        ],
+      },
+      {
+        heading: "Be patient and careful",
+        paragraphs: [
+          "Refund checks can take time because KRA may ask questions or audit the claim. Give correct information only. A false claim is a serious offence. Never pay an agent to fast-track a refund; use the official iTax process and keep every document.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-kra-pin-company",
+    title: "How to Get a KRA PIN for a Company in Kenya",
+    excerpt: "Every registered company needs its own KRA PIN for tax, banking and tenders. Here is how the company PIN is issued and how to recover it.",
+    category: "KRA & Tax",
+    date: "2026-12-11",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "A company needs its own PIN",
+        paragraphs: [
+          "A company is a separate taxpayer from its directors. It needs its own KRA PIN, separate from the personal PINs of the owners. The company PIN is used on invoices, bank accounts, customs documents and when filing returns. You cannot use a director's personal PIN for company business.",
+        ],
+      },
+      {
+        heading: "During company registration",
+        paragraphs: [
+          "When you register a company through the Business Registration Service on eCitizen, the system generates the company KRA PIN as part of the process. The PIN certificate appears in your eCitizen documents. Download it and keep a printed copy with your certificate of incorporation.",
+        ],
+      },
+      {
+        heading: "If the company has no PIN yet",
+        list: [
+          "Visit KRA's iTax portal and choose the option to register a new PIN.",
+          "Select company or organisation as the taxpayer type.",
+          "Enter the company name, registration number and date of incorporation from your certificate.",
+          "Add the directors' personal KRA PINs, the registered address and a phone number and email.",
+          "Submit and download the PIN certificate once it is issued.",
+        ],
+      },
+      {
+        heading: "After you get the PIN",
+        paragraphs: [
+          "Log in to iTax with the company PIN and create a password. Add the phone and email that the company will use for all tax notices. File annual returns, PAYE or VAT as required. If you cannot find the company PIN, search your eCitizen documents, then check with KRA with the certificate of incorporation.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-object-kra-tax-assessment",
+    title: "How to Object to a KRA Tax Assessment",
+    excerpt: "Got a KRA assessment you disagree with? You can object on iTax. Here is the process and the deadlines you must watch.",
+    category: "KRA & Tax",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Act before the deadline",
+        paragraphs: [
+          "If KRA raises an assessment you believe is wrong, you can file a notice of objection on iTax. The deadline is short, usually 30 days from the date of the notice. Count from the date on the notice and file early. If you miss the deadline, the assessment can become final.",
+        ],
+      },
+      {
+        heading: "Prepare your grounds",
+        list: [
+          "Read the notice and note the amount and the reason KRA gives.",
+          "Write clear reasons why you disagree, for example expenses or sales KRA did not include.",
+          "Collect proof such as invoices, receipts, bank statements and returns.",
+          "Check the notice for any payment required before the objection is accepted.",
+        ],
+      },
+      {
+        heading: "File on iTax",
+        list: [
+          "Log in to iTax and open the objection section under your tax obligation.",
+          "Select the assessment you are objecting to and enter the grounds of objection.",
+          "Upload your supporting documents and submit.",
+          "Save the acknowledgement and note the objection number.",
+        ],
+      },
+      {
+        heading: "After you file",
+        paragraphs: [
+          "KRA reviews the objection and may ask for more documents or hold a meeting. It then issues an objection decision. If you still disagree, you can appeal to the Tax Appeals Tribunal within the time stated in the decision. Keep every letter and submission, because the record matters.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-renew-business-name-kenya",
+    title: "How to Renew Your Business Name Registration in Kenya",
+    excerpt: "A registered business name does not last forever. Here is how to check the expiry date and renew it on eCitizen.",
+    category: "Business",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Check your certificate",
+        paragraphs: [
+          "A business name is registered with the Business Registration Service for a limited period shown on the certificate. If it lapses, banks, county offices and customers may question your registration. Open your certificate and note the expiry date, then set a reminder a few months before that date.",
+        ],
+      },
+      {
+        heading: "Steps to renew",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Find the business name under your registrations and open the renewal option.",
+          "Check the proprietor and address details and confirm they are still correct.",
+          "Pay the renewal fee shown and submit the application.",
+          "Download the renewed certificate and keep it with your permit and KRA documents.",
+        ],
+      },
+      {
+        heading: "If it has already expired",
+        paragraphs: [
+          "Apply as soon as you notice. An expired name may need a fresh application or may attract a penalty, so check the status shown on eCitizen and follow the option given. Do not start using a slightly different name until the renewal is confirmed, because that can confuse customers and your records.",
+        ],
+      },
+      {
+        heading: "After renewal",
+        paragraphs: [
+          "Update the copy on display at your shop and the copy you send to customers. Tell your bank, county office and suppliers if they hold an old certificate. Keep your KRA details and county permit in the same business name.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-change-business-name-kenya",
+    title: "How to Change Your Business Name or Details in Kenya",
+    excerpt: "Moving to a new address or changing your business name? Here is what to file with the Business Registration Service.",
+    category: "Business",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know what you are changing",
+        paragraphs: [
+          "There are two common changes. A change of particulars keeps the same business name but updates details like your address, phone number or proprietor details. A change of business name replaces the registered name itself. Both are handled through the Business Registration Service on eCitizen.",
+        ],
+      },
+      {
+        heading: "Change of particulars",
+        list: [
+          "Log in to eCitizen and open the Business Registration Service.",
+          "Select the change of particulars service for your business name.",
+          "Choose the detail to change, such as the physical address or proprietor details.",
+          "Fill in the new details, pay the fee and submit.",
+          "Download the updated certificate.",
+        ],
+      },
+      {
+        heading: "Change of business name",
+        paragraphs: [
+          "Choose a new name and check that it is available. Apply for the change on eCitizen, attach the supporting resolution or consent and pay the fee. When the new certificate is issued, update your KRA PIN details, county business permit, bank account and business signboard. Also tell customers and suppliers about the new name.",
+        ],
+      },
+      {
+        heading: "Keep the paper trail",
+        paragraphs: [
+          "Keep both the old and new certificates in your file. Some offices may ask for proof that the name changed. If you run the business as a company, do not use this process; file a change of company particulars for the company instead.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-business-plan-kenya",
+    title: "How to Write a Simple Business Plan in Kenya",
+    excerpt: "A clear business plan helps you get a loan, a grant or a partner. Here is a simple structure you can write in a day.",
+    category: "Business",
+    date: "2026-12-07",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Keep it short and clear",
+        paragraphs: [
+          "Many lenders and county offices want 5 to 15 pages, not a huge document. Write in simple English and use numbers where you can. A good plan explains what you sell, who buys it, how you will get customers and how the money will work. Update it every year.",
+        ],
+      },
+      {
+        heading: "The sections you need",
+        list: [
+          "Business summary: your name, location, what you sell and the money you need.",
+          "Products or services: prices, costs and what makes them different.",
+          "Market: who your customers are, where they are and how big the demand is.",
+          "Competition: who else sells the same thing and why customers will choose you.",
+          "Marketing: how you will reach customers, such as WhatsApp, social media, posters or referrals.",
+          "Operations: your premises, equipment, suppliers and staff.",
+          "Team: who runs the business and what they can do.",
+          "Finance: startup costs, monthly costs, expected sales and profit, and the loan you want with a repayment plan.",
+        ],
+      },
+      {
+        heading: "Do the numbers",
+        paragraphs: [
+          "Write down your monthly costs such as rent, electricity, stock, transport and wages. Then show how many units or customers you need to cover them. Be realistic. A lender will ask how you will repay the loan even in a slow month. If you do not yet have sales records, use small trial sales to support your figures.",
+        ],
+      },
+      {
+        heading: "Make it presentable",
+        paragraphs: [
+          "Add a cover page with your business name, owner and contact details. Attach your business registration, KRA PIN, county permit and recent statements if you are applying for funding. Ask a trusted business person or accountant to read it once before you send it out.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-sme-loan-kenya",
+    title: "How to Apply for a Small Business Loan in Kenya",
+    excerpt: "Banks, SACCOs and mobile lenders offer loans for small businesses. Here is what lenders check and how to borrow safely.",
+    category: "Business",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Documents most lenders ask for",
+        list: [
+          "Business registration certificate and KRA PIN or Tax Compliance Certificate.",
+          "County single business permit.",
+          "National ID and passport photo of the owner.",
+          "M-Pesa statement for six months or more and bank statements.",
+          "Records of stock, sales and expenses, or a simple business plan.",
+          "Collateral or a guarantor, depending on the lender.",
+        ],
+      },
+      {
+        heading: "Choose the right lender",
+        paragraphs: [
+          "Compare banks, SACCOs, county enterprise funds and mobile lenders. Look at the total cost of the loan, not just the monthly payment. Ask for the interest rate, processing fees, insurance fees and any penalty for late payment in writing. A SACCO can be cheaper if you are a member, while mobile loans are fast but can be expensive if repaid slowly.",
+        ],
+      },
+      {
+        heading: "Before you apply",
+        paragraphs: [
+          "Check your credit report at the Credit Reference Bureau to make sure no wrong records block you. Use M-Pesa for business transactions on a separate line if possible, so your statements clearly show sales. Keep your business and personal money separate. Pay existing loans on time so your record stays clean.",
+        ],
+      },
+      {
+        heading: "Borrow what you can repay",
+        paragraphs: [
+          "Use the loan for stock, tools or a business asset that brings income. Do not borrow to pay school fees or daily expenses with a business loan. Before signing, read the contract and check the repayment schedule. If a lender asks you to pay a fee to get a loan before approval, that is a red flag. Report such offers.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-sha-status",
+    title: "How to Check Your SHA Registration and Contribution Status",
+    excerpt: "Is your SHA cover active? Here is how to check your status, your dependants and your contributions online.",
+    category: "Health & SHA",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why check before you need a hospital",
+        paragraphs: [
+          "The Social Health Authority (SHA) offers health cover for Kenyans. Your cover works best when your registration is complete and your contributions are current. Check your status before you or a family member needs a hospital, so you can fix any problem early.",
+        ],
+      },
+      {
+        heading: "Ways to check",
+        list: [
+          "Log in to your account at sha.go.ke with your ID number and phone number.",
+          "Use the SHA USSD menu shown on the SHA website or posters at hospitals.",
+          "Ask at the SHA desk at a public hospital or at a SHA office.",
+          "Check the SMS messages SHA sends after you pay or register.",
+        ],
+      },
+      {
+        heading: "What to look at",
+        paragraphs: [
+          "Confirm that your name and ID number are correct, that your dependants appear under your household and that your payment or employer remittance shows. If you are employed, ask your employer if they have remitted your deductions. If you are self-employed, keep your payment receipts and check that they reflect in your statement.",
+        ],
+      },
+      {
+        heading: "If your cover is not active",
+        paragraphs: [
+          "Check for missing payments or unpaid amounts and pay through the official SHA channels. If a payment is missing, report it with the payment receipt. Keep your phone number updated so you receive notices. Avoid paying anyone who claims they can activate your SHA account for a fee outside the official system.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-disability-card-kenya",
+    title: "How to Apply for a Disability Card in Kenya (NCPWD)",
+    excerpt: "The National Council for Persons with Disabilities registers people with disabilities and issues cards. Here is the general process.",
+    category: "Health & SHA",
+    date: "2026-12-04",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What the card does",
+        paragraphs: [
+          "The National Council for Persons with Disabilities (NCPWD) registers persons with disabilities and issues an identification card. The card helps you access services, support programmes and some tax exemptions. Each application is assessed on the person's condition, so the card is not automatic.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "The person's national ID or birth certificate.",
+          "A passport photo.",
+          "A medical report or assessment showing the disability, from a recognised health facility.",
+          "Parent or guardian ID and consent for a child.",
+          "Filled NCPWD application form.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Get the application form from an NCPWD office or the NCPWD website.",
+          "Complete the form with the help of a parent, guardian or support person if needed.",
+          "Take the person for a medical assessment at the facility NCPWD advises.",
+          "Submit the form with all documents at the nearest NCPWD office or Huduma Centre that handles the service.",
+          "Keep the acknowledgement and collect the card when you are notified.",
+        ],
+      },
+      {
+        heading: "Ask for help",
+        paragraphs: [
+          "NCPWD offices and disability organisations can help you fill the form and explain the process. The card may need renewal, so check the date. If a hospital or office rejects the card, ask them to check the NCPWD register or contact NCPWD for confirmation.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-bursary-kenya",
+    title: "How to Apply for a School Bursary in Kenya",
+    excerpt: "CDF and county bursaries help students stay in school. Here is how to prepare and apply, and how to avoid fake agents.",
+    category: "Education & Funding",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Who gives bursaries",
+        paragraphs: [
+          "Bursaries for school and college students come from several places: the local NG-CDF office through the constituency committee, the county government, schools and some charities. Each one has its own form and deadline. Ask at your school, the local chief's office or the NG-CDF office to find out what is open.",
+        ],
+      },
+      {
+        heading: "What to attach",
+        list: [
+          "The bursary application form, filled and signed.",
+          "A letter from the school showing your admission and fee balance.",
+          "The current fee structure and recent fee payment receipts.",
+          "Birth certificate and copies of the parents' or guardian's ID.",
+          "A short letter explaining your family's situation.",
+          "Report forms or results showing good performance, where needed.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Collect the form from the school or the office handling the bursary.",
+          "Fill it correctly and attach all the required copies.",
+          "Submit before the deadline and get a stamped copy or receipt.",
+          "Follow up with the school or committee when the list is announced.",
+        ],
+      },
+      {
+        heading: "Beware of scams",
+        paragraphs: [
+          "Bursary applications are free. No one should ask you for money to get a bursary or to move your name up the list. Report anyone asking for a bribe to the school head, the NG-CDF office or the authorities. Keep asking about other funding such as HELB and county scholarships if you need more support.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-kcse-results-online",
+    title: "How to Check KCSE and National Exam Results Online",
+    excerpt: "Results day is busy. Here is how candidates and parents can check KCSE results and get the result slip.",
+    category: "Education & Funding",
+    date: "2026-12-02",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "When results are out",
+        paragraphs: [
+          "KNEC releases KCSE results after marking and verification. The Education Cabinet Secretary announces the release date, and the results appear on the KNEC portal. Schools also receive results for their candidates, so you can check at school if the website is busy.",
+        ],
+      },
+      {
+        heading: "How to check",
+        list: [
+          "Open the KNEC website at knec.ac.ke and find the results portal link.",
+          "Enter your index number and the exam year, and select KCSE.",
+          "Submit and view your results.",
+          "Download or print the result slip and keep it safe.",
+        ],
+      },
+      {
+        heading: "If the portal is slow",
+        paragraphs: [
+          "Many people check at the same time, so the site may be slow or down. Try again later, check through your school or your county education office. Do not pay strangers who claim they can get results faster. Be careful with links shared on WhatsApp and always use the official KNEC website.",
+        ],
+      },
+      {
+        heading: "After results",
+        paragraphs: [
+          "Keep your result slip and index number, because you need them for KUCCPS, college placement and jobs. If you need a duplicate certificate later, apply through KNEC. Check the KUCCPS portal when the placement process opens.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-block-sim-card-lost-phone",
+    title: "How to Block Your SIM Card and Replace It When Your Phone Is Lost",
+    excerpt: "Lost your phone? Block the SIM and M-Pesa line fast, then get a replacement SIM with the same number.",
+    category: "M-Pesa & Money",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Act in the first minutes",
+        paragraphs: [
+          "A stolen phone can be used to steal your money through M-Pesa and mobile banking. Block the SIM as soon as you notice the phone is missing. Do this before other tasks, even if you think you will find the phone soon.",
+        ],
+      },
+      {
+        heading: "Block the line",
+        list: [
+          "Borrow a phone and call Safaricom customer care on 100.",
+          "Give your ID number and explain that the phone is lost, and ask them to block the SIM and M-Pesa line.",
+          "Also report the loss at your nearest police station and get a police abstract for the replacement.",
+          "Change passwords for your email, WhatsApp and bank apps from another device.",
+        ],
+      },
+      {
+        heading: "Get a replacement SIM",
+        paragraphs: [
+          "Visit a Safaricom shop with your original national ID and the police abstract. They will issue a new SIM with the same phone number after verification. Once the new SIM is active, reset your M-Pesa PIN and check your recent transactions for anything you did not do.",
+        ],
+      },
+      {
+        heading: "Protect your new line",
+        paragraphs: [
+          "Set a new M-Pesa PIN and never share it. Keep the phone locked with a screen lock and turn on Find My Device so you can lock or erase it if it is lost again. Report any strange M-Pesa transaction to Safaricom and the police at once.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-recover-hacked-gmail-account",
+    title: "How to Recover a Hacked Gmail Account",
+    excerpt: "If someone changed your Gmail password, act fast. Here are the official steps to get your account back and lock it down.",
+    category: "Web & Business",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Use the official recovery page",
+        paragraphs: [
+          "Open the Google sign-in page and click Forgot password. Type your email address and follow the steps. Google will send a code to your recovery phone or email, or to another device where you are signed in. Always do this directly on Google pages, not through a link someone sent you.",
+        ],
+      },
+      {
+        heading: "If the recovery details were changed",
+        paragraphs: [
+          "Choose the option that says you do not have access to the phone or email. Google will ask questions about your account, such as your last password, when the account was created and contacts you email often. Answer from a device and internet connection you used before. It can take time, so try again after a day or two if needed.",
+        ],
+      },
+      {
+        heading: "Lock the account down",
+        list: [
+          "Change the password to a new, strong one you never used before.",
+          "Turn on two-step verification, preferably with an authenticator app.",
+          "Check recent security activity and sign out of unknown devices.",
+          "Review forwarding rules, signatures and connected apps, and remove anything you do not recognise.",
+          "Check your sent folder and tell your contacts if the hacker sent them fake messages.",
+        ],
+      },
+      {
+        heading: "Prevent it next time",
+        paragraphs: [
+          "Never share your Google password or verification codes with anyone. Do not enter your password on a page you reached from an email link. If your business uses Gmail or Google Workspace, tell your admin so they can check other accounts too. For extra help, keep your phone number and backup email current.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
