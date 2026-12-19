@@ -16,11 +16,12 @@ function payheroAuth() {
   return "Basic " + Buffer.from(`${user}:${pass}`).toString("base64");
 }
 
+// PayHero STK push works with the local format shown in their docs: 07XXXXXXXX or 01XXXXXXXX.
 function normalizePhone(phone: string) {
   const digits = String(phone || "").replace(/\D/g, "");
-  if (digits.startsWith("254")) return digits;
-  if (digits.startsWith("0")) return "254" + digits.slice(1);
-  if (digits.startsWith("7") || digits.startsWith("1")) return "254" + digits;
+  if (digits.startsWith("254")) return "0" + digits.slice(3);
+  if (digits.startsWith("0")) return digits;
+  if (digits.startsWith("7") || digits.startsWith("1")) return "0" + digits;
   return digits;
 }
 
@@ -102,7 +103,7 @@ router.post("/stkpush", async (req, res) => {
   try {
     const { order_ref, phone } = req.body || {};
     const phoneNumber = normalizePhone(phone);
-    if (!order_ref || phoneNumber.length !== 12) {
+    if (!order_ref || phoneNumber.length !== 10 || !/^0[17]\d{8}$/.test(phoneNumber)) {
       return res.status(400).json({ error: "A valid order and phone number are required" });
     }
     const rows = await query("SELECT * FROM orders WHERE ref = ?", [String(order_ref).trim().toUpperCase()]);
