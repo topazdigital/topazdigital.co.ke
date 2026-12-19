@@ -6898,6 +6898,782 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-apply-dependent-pass-kenya",
+    title: "How to Apply for a Dependant Pass in Kenya",
+    excerpt: "Bringing your spouse or children to live with you in Kenya? A dependant pass lets them stay legally with you. Here is the process.",
+    category: "eCitizen",
+    date: "2026-12-19",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Who can get a dependant pass",
+        paragraphs: [
+          "Foreigners who hold a valid work permit or residence permit in Kenya can apply for a dependant pass for their spouse and children under 18. The pass is linked to the main permit holder. It allows your family to live with you in Kenya but does not allow them to work.",
+        ],
+      },
+      {
+        heading: "What to prepare",
+        list: [
+          "The main permit holder's passport and permit.",
+          "The dependant's passport and passport photo.",
+          "A marriage certificate for a spouse, or birth certificates for children.",
+          "Proof of accommodation and proof of income or funds.",
+          "Any documents the eFNS form lists for your case.",
+        ],
+      },
+      {
+        heading: "Steps on eFNS",
+        list: [
+          "Log in to the Electronic Foreign Nationals Services portal on eCitizen as the permit holder.",
+          "Open the dependant pass service and enter the relationship and details.",
+          "Upload the required documents and pay the fee shown.",
+          "Submit and track the status online.",
+          "Follow the instructions for collection or further interviews when approved.",
+        ],
+      },
+      {
+        heading: "Keep it valid",
+        paragraphs: [
+          "A dependant pass is usually tied to the expiry of the main permit, so renew it alongside your own permit. Tell Immigration if you change address or if the family returns home. If a dependant wants to work or study, they need the correct permit for that activity.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-student-pass-kenya",
+    title: "How to Apply for a Student Pass in Kenya for Foreign Students",
+    excerpt: "Foreign students coming to study in Kenya need a student pass. Here is what the school and the student must provide.",
+    category: "eCitizen",
+    date: "2026-12-18",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Who needs a student pass",
+        paragraphs: [
+          "A foreign national coming to Kenya for a course at a school, college or university needs a student pass from the Directorate of Immigration Services. The institution should be registered and accredited to host foreign students. A visitor visa is not enough for long-term study.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "An admission letter from the accredited institution.",
+          "The student's passport and passport photo.",
+          "Proof of fees paid or proof of funds to cover fees and living costs.",
+          "A letter from the institution supporting the pass application.",
+          "A medical report and police clearance where the form asks for them.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "The institution or the student creates an application on the eFNS portal.",
+          "Choose the student pass service and enter the course and institution details.",
+          "Upload the documents and pay the fee shown.",
+          "Submit and follow the status online and respond to any queries.",
+          "Collect the pass or sticker as instructed after approval.",
+        ],
+      },
+      {
+        heading: "After you arrive",
+        paragraphs: [
+          "Check the pass conditions, such as the institution and course it covers. Renew the pass before it expires and keep copies of your passport and pass. Do not take paid work on a student pass unless you get permission or the correct permit. If you change course or institution, tell Immigration.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-complain-government-office-kenya",
+    title: "How to Complain About a Government Office in Kenya",
+    excerpt: "If a public office delays you, treats you unfairly or ignores you, you can complain for free. Here is where to start.",
+    category: "eCitizen",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know your rights",
+        paragraphs: [
+          "Public offices must serve you fairly, give clear information and reply within reasonable time. If an office delays your service, refuses to help without reason or treats you badly, you can raise a complaint. Start with the office or its supervisor, then use the court or an independent body if you get no answer.",
+        ],
+      },
+      {
+        heading: "Complain to the office first",
+        list: [
+          "Write down what happened, the date, the office and the officer's names or desk.",
+          "Use the office's official complaint desk, email or online feedback form.",
+          "Explain what you want, such as a decision, a refund or a correction.",
+          "Keep a copy of your letter and a receipt or screenshot of your complaint.",
+        ],
+      },
+      {
+        heading: "Use the Ombudsman",
+        paragraphs: [
+          "The Commission on Administrative Justice, also called the Ombudsman, handles complaints about public offices for free. It can look into delays, unfair treatment, rudeness and abuse of office. You can complain through its website, offices or the Huduma Centre. Attach the letters and documents you already have.",
+        ],
+      },
+      {
+        heading: "Other bodies that can help",
+        paragraphs: [
+          "For courts, use the Judiciary complaints process. For police conduct, contact IPOA. For corruption, contact the EACC. Keep your complaint short, factual and polite. Do not pay anyone who claims to fix your case, and follow up with the office using your reference number.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-legal-aid-kenya",
+    title: "How to Apply for Free Legal Aid in Kenya",
+    excerpt: "You do not have to face a court case or legal problem alone. Legal aid can help if you cannot afford a lawyer. Here is how it works.",
+    category: "Business",
+    date: "2026-12-16",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What legal aid offers",
+        paragraphs: [
+          "Legal aid means free or low-cost legal advice, representation and help with documents for people who cannot afford a private lawyer. The National Legal Aid Service and accredited legal aid organisations provide these services in criminal and civil cases, such as land, family and employment matters.",
+        ],
+      },
+      {
+        heading: "Who can get help",
+        paragraphs: [
+          "Legal aid is meant for people with low income and other vulnerable persons. An officer will check your situation, for example your earnings, family needs and the type of case. Some criminal cases, such as serious charges, may receive priority. Bring proof of your income and the court papers you have.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Visit a legal aid office, a court legal aid desk or a Huduma Centre with legal aid services.",
+          "Explain your problem and give the court papers, charge sheet or letters you received.",
+          "Fill in the application form and give your ID, phone number and details of your income.",
+          "Wait for the assessment and follow the advice you are given.",
+        ],
+      },
+      {
+        heading: "Watch out for fake lawyers",
+        paragraphs: [
+          "If a person claims to be a lawyer, ask for their practising certificate and check their name with the Law Society of Kenya. Do not pay a stranger who promises to make your case disappear. Legal aid officers do not ask for bribes. If you are arrested, ask to contact a lawyer and tell the court that you need legal representation.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-voter-kenya",
+    title: "How to Register as a Voter in Kenya and Check Your Status",
+    excerpt: "Voting starts with registration. Here is who can register, what to carry and how to confirm your details are on the roll.",
+    category: "eCitizen",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Who can register",
+        paragraphs: [
+          "To vote in Kenyan elections, you must be a Kenyan citizen who is at least 18 years old and have a valid national ID or Kenyan passport. Registration is done by the Independent Electoral and Boundaries Commission during registration drives. You can also visit an IEBC office for help.",
+        ],
+      },
+      {
+        heading: "How to register",
+        list: [
+          "Find the registration centre or IEBC office in your area when registration opens.",
+          "Carry your original national ID or valid passport.",
+          "Give your details and fingerprints and have your photo taken.",
+          "Check the details on the screen or printout before you leave.",
+          "Collect your voter card or note the details of your registration.",
+        ],
+      },
+      {
+        heading: "Check and update your details",
+        paragraphs: [
+          "Use the IEBC voter verification portal or SMS service shown on the IEBC website to check that your name and polling station are correct. If you move to a new area, apply to transfer your voter registration during the official transfer period. If your ID details change, ask IEBC to update your record.",
+        ],
+      },
+      {
+        heading: "Protect your vote",
+        paragraphs: [
+          "Keep your voter card and ID safe, and do not give your ID or voter details to anyone who offers money to vote for a candidate. On polling day, go to your allotted polling station, follow the officials and cast your vote in secret. Report any abuse or bribery to the police or the election officials.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-nssf-balance",
+    title: "How to Check Your NSSF Contributions and Balance",
+    excerpt: "Your employer should send part of your salary to NSSF every month. Here is how to check that your contributions are in your account.",
+    category: "M-Pesa & Money",
+    date: "2026-12-14",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "How NSSF works",
+        paragraphs: [
+          "Every month, your employer deducts your share of NSSF contributions from your pay and adds their own share. The money goes into your NSSF account under your national ID and NSSF number. Checking your statement helps you catch missing payments early, before you need the money at retirement.",
+        ],
+      },
+      {
+        heading: "Check on the NSSF portal",
+        list: [
+          "Visit the NSSF website and create or log in to your member account.",
+          "Use your national ID, KRA PIN, phone number and NSSF number if you have one.",
+          "Open the member statement or contribution history.",
+          "Check the months and amounts your employer has paid.",
+          "Save or print your statement.",
+        ],
+      },
+      {
+        heading: "If your contributions are missing",
+        paragraphs: [
+          "First show the statement to your employer's human resource or accounts office and ask them to check. Ask for the payment schedule and receipts. If the employer does not fix it, report to NSSF with your statement, payslips and employment details. If you are self-employed, you can register as a voluntary member and pay contributions through the official channels.",
+        ],
+      },
+      {
+        heading: "Keep your details updated",
+        paragraphs: [
+          "Update your phone number, email and bank details at NSSF so you receive notices and later benefits. Keep your NSSF number safe and check the statement every few months. If you change jobs, confirm that the new employer continues your contributions.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-make-family-budget",
+    title: "How to Make a Family Budget That Actually Works",
+    excerpt: "Many families run out of money before the month ends. A simple written budget shows where your money goes and helps you save.",
+    category: "M-Pesa & Money",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "List all your income",
+        paragraphs: [
+          "Start by writing down all the money that comes into the home in a month, such as salaries, business profit, farming income, rent and gifts. If income is not the same each month, use the lower amount so your plan is realistic. Do the budget together with your partner or the person who manages money.",
+        ],
+      },
+      {
+        heading: "List your expenses honestly",
+        list: [
+          "Fixed costs that must be paid: rent, school fees, loan repayments, insurance.",
+          "Monthly essentials: food, water, electricity, transport, airtime, medicine.",
+          "Irregular costs saved for each month: school uniforms, repairs, funerals, celebrations.",
+          "Wants: new clothes, eating out, entertainment and extra shopping.",
+        ],
+      },
+      {
+        heading: "Give every shilling a job",
+        paragraphs: [
+          "Subtract your expenses from your income. If you have a surplus, send part to savings or an emergency fund before you spend it. If you have a shortfall, cut from wants first and look for a way to earn more or reduce a fixed cost. Write a monthly budget in a notebook, a spreadsheet or a budgeting app, and track spending each week.",
+        ],
+      },
+      {
+        heading: "Build an emergency fund",
+        paragraphs: [
+          "Keep a small amount in a separate savings account or M-Pesa savings pocket for emergencies, such as sickness or a broken phone. Start with what you can, even a few hundred shillings a week. Revisit your budget every month and after any big change, such as a new baby or a pay rise, and adjust it.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-lost-bank-card",
+    title: "How to Report a Lost or Stolen Bank Card in Kenya",
+    excerpt: "Lost your ATM or debit card? Block it first, then check your account and get a replacement. Here are the steps.",
+    category: "M-Pesa & Money",
+    date: "2026-12-12",
+    readTime: "3 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Block the card at once",
+        paragraphs: [
+          "As soon as you notice the card is missing, block it using your bank's mobile app, USSD code, internet banking or customer care line. Blocking stops anyone from using the card at shops or ATMs. Do not wait until you finish other tasks or hope to find it later.",
+        ],
+      },
+      {
+        heading: "Check your account",
+        paragraphs: [
+          "Look at recent transactions in your app or statement for payments you did not make. If you see a strange payment, report it to the bank at once and ask them to dispute it. If the card was stolen or money was taken, report at a police station and get an abstract. Keep the reference number the bank gives you.",
+        ],
+      },
+      {
+        heading: "Get a replacement card",
+        paragraphs: [
+          "Visit your bank branch with your original national ID and fill in the replacement form. Pay the replacement fee shown and collect the new card when it is ready. Set a new PIN at the ATM or via the bank's channels, and never write the PIN on the card or keep it in the same wallet.",
+        ],
+      },
+      {
+        heading: "Update your payments",
+        paragraphs: [
+          "If your old card was saved for subscriptions, online shops or bills, update the new card details there. Check your account again after a week. When your card is safe, turn on card controls in the app, such as blocking online payments or setting daily limits.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-bank-statement",
+    title: "How to Get a Bank Statement in Kenya",
+    excerpt: "Loans, visas and tenders often need a bank statement. Here is how to get one from your bank, and when you need a certified copy.",
+    category: "M-Pesa & Money",
+    date: "2026-12-11",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Download it from your banking app",
+        paragraphs: [
+          "Most banks let you view and download statements in the mobile app or internet banking. Open your account, choose statements, select the period, for example the last six months, and download the PDF. Check that the statement shows your name and account number correctly before you send it anywhere.",
+        ],
+      },
+      {
+        heading: "Request at the branch",
+        list: [
+          "Visit your branch with your original national ID.",
+          "Ask for a statement for the period you need and pay the fee per page if charged.",
+          "Check that the pages are complete and stamped if the receiver asked for a stamped copy.",
+          "For a company account, bring a letter on company letterhead or a board resolution.",
+        ],
+      },
+      {
+        heading: "Certified statements",
+        paragraphs: [
+          "Some offices, such as embassies, lenders and courts, ask for a certified or stamped bank statement. Ask the bank for exactly that at the branch. A PDF printed at home is often not accepted. Tell the bank what the statement is for so they give you the right format.",
+        ],
+      },
+      {
+        heading: "Protect your statement",
+        paragraphs: [
+          "A bank statement contains private financial information. Do not post it online or send it to strangers. Share it only with a bank, lender or office you trust, and keep copies in a safe place. Check the statement for wrong charges and report any errors to your bank quickly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-motor-insurance-kenya",
+    title: "How to Choose Motor Insurance in Kenya",
+    excerpt: "Every vehicle on Kenyan roads must have at least third party insurance. Here is how to compare covers and avoid problems at claim time.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Third party is the minimum",
+        paragraphs: [
+          "The law requires every vehicle to have third party motor insurance. It covers injury or damage you cause to other people and their property. It does not cover damage to your own car. Comprehensive cover adds damage to your own vehicle, theft, fire and sometimes towing and excess protector benefits.",
+        ],
+      },
+      {
+        heading: "Compare more than the price",
+        list: [
+          "Check that the insurer is licensed by the Insurance Regulatory Authority.",
+          "Ask for the excess amount you must pay when you claim.",
+          "Read the exclusions, such as driving without a valid licence or using a private car for hire.",
+          "Check whether the cover includes political violence, riots and towing, where needed.",
+          "Compare the claim process and how fast the insurer responds.",
+        ],
+      },
+      {
+        heading: "Value your car correctly",
+        paragraphs: [
+          "For comprehensive cover, the insurer agrees on the value or sum insured of your car. Insure it for a fair market value, not much higher or lower. If you add accessories, tell the insurer. Write down the true use of the vehicle, for example private or business, and update the policy if it changes.",
+        ],
+      },
+      {
+        heading: "Keep the certificate valid",
+        paragraphs: [
+          "Display the insurance certificate or sticker as required and keep a copy in the glove box. Download the digital certificate if your insurer provides one. Renew before expiry, because driving uninsured can lead to a heavy fine. After an accident, report to the police and insurer quickly and follow the claim steps.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-university-course-kenya",
+    title: "How to Apply for a University Course in Kenya",
+    excerpt: "Ready for university? Here is how to choose an accredited programme, apply directly and get funding through the official channels.",
+    category: "Education & Funding",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Check accreditation",
+        paragraphs: [
+          "Before you pay any application fee, confirm that the university is accredited by the Commission for University Education (CUE) and that the course you want is approved. Check the CUE website or ask the university for its accreditation details. An unrecognised degree can cause problems with employers and further studies.",
+        ],
+      },
+      {
+        heading: "Choose the right path",
+        paragraphs: [
+          "Government-sponsored undergraduate places are placed through KUCCPS when the portal opens. You can also apply directly to public or private universities as a self-sponsored or parallel student. For postgraduate and diploma courses, apply directly to the university. Read the entry requirements and the mode of study, such as full time, evening or online.",
+        ],
+      },
+      {
+        heading: "Prepare your application",
+        list: [
+          "Your KCSE result slip or certificate, and previous transcripts for postgraduate study.",
+          "Your national ID or birth certificate.",
+          "Passport photos and a filled application form.",
+          "The application fee, if charged, paid through the official channel.",
+          "A personal statement or recommendation letter where required.",
+        ],
+      },
+      {
+        heading: "Plan your fees and funding",
+        paragraphs: [
+          "Ask for the full fee structure, including tuition, accommodation, exam and graduation fees. Apply for HELB or Higher Education Financing through the official portals. Keep copies of your admission letter, receipts and student ID. Be careful with agents who promise a place or a scholarship for a fee.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-pre-employment-medical",
+    title: "How to Get a Pre-Employment Medical Examination in Kenya",
+    excerpt: "New job asking for a medical report? Here is what the examination involves and how to get it done properly.",
+    category: "Health & SHA",
+    date: "2026-12-08",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why employers ask for it",
+        paragraphs: [
+          "Some jobs need a medical check before employment, for example food handling, driving, security, construction, childcare and jobs with physical demands. The employer wants to know that you can do the job safely and that you will not put others at risk. You should get a copy of the results.",
+        ],
+      },
+      {
+        heading: "Where to go",
+        paragraphs: [
+          "Ask the employer if they have a preferred hospital or clinic. If not, go to a reputable hospital or a public health facility. Make an appointment, take your national ID, a passport photo if needed, and the letter from the employer stating which tests are required. Keep the receipt for any fee you pay.",
+        ],
+      },
+      {
+        heading: "What is usually checked",
+        list: [
+          "A general physical examination and medical history.",
+          "Blood tests, urine or stool tests depending on the job.",
+          "A chest X-ray for food handlers and some other roles.",
+          "Vision and hearing checks for drivers and machine operators.",
+          "A doctor's report on fitness for the specific job.",
+        ],
+      },
+      {
+        heading: "Get the report and keep it private",
+        paragraphs: [
+          "Collect the signed and stamped report from the hospital and give it to the employer as asked. Keep your own copy in a safe place. Do not alter a report or use someone else's, because that is fraud. If a test result needs follow-up, see a doctor early so you can get treatment and advice.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-create-logo-business",
+    title: "How to Create a Simple Logo for Your Small Business",
+    excerpt: "You do not need an expensive designer to get a clean logo. Here are the basics of a good logo and how to make one.",
+    category: "Web & Business",
+    date: "2026-12-07",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What makes a good logo",
+        paragraphs: [
+          "A good logo is simple, easy to read and works at a small size, such as on a phone screen or a receipt. It should match your business, for example a playful style for a children's shop or a neat style for an accounting firm. Choose one or two colours and one or two fonts, and stick to them everywhere.",
+        ],
+      },
+      {
+        heading: "Make it yourself or hire help",
+        paragraphs: [
+          "A free or low-cost design tool such as Canva has templates you can edit with your business name and colours. Keep the design original and do not copy another company's logo or use a random photo from Google. For a more polished result, hire a local designer and ask for the original files.",
+        ],
+      },
+      {
+        heading: "Get the right files",
+        list: [
+          "A high-resolution PNG with a transparent background for websites and social media.",
+          "An SVG or vector file so the logo prints clearly on signs and shirts.",
+          "A one-colour version for stamps, receipts and simple printing.",
+          "A square version for profile photos and a wide version for letterheads.",
+        ],
+      },
+      {
+        heading: "Test it before you print",
+        paragraphs: [
+          "Check that your logo is readable on a phone screen, a signboard and a black-and-white printout. Test the colours on light and dark backgrounds. If you plan to build a strong brand, register the logo as a trademark with KIPI. Use the same logo on your signboard, invoices, website and social pages.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-seo-blog-post",
+    title: "How to Write a Blog Post That Ranks on Google",
+    excerpt: "A good blog post answers a question people search for and brings free visitors to your business. Follow these simple SEO steps.",
+    category: "Web & Business",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Start with one search question",
+        paragraphs: [
+          "Think about what your customers type into Google, such as how much does a logo cost in Kenya or how to fix a leaking pipe in Nakuru. Pick one main search phrase for each post and write about that topic clearly. Avoid writing a general article about many things at once.",
+        ],
+      },
+      {
+        heading: "Write for people first",
+        list: [
+          "Use the search phrase in the title, the first paragraph and one or two headings.",
+          "Answer the main question early, in simple English.",
+          "Use short paragraphs and clear subheadings so readers can scan.",
+          "Add examples, prices where useful and steps the reader can follow.",
+          "Finish with a clear next step, such as call us or WhatsApp us for a quote.",
+        ],
+      },
+      {
+        heading: "Add images and links",
+        paragraphs: [
+          "Add a clear photo or graphic and write a short description in the image alt text that includes the topic. Link to other helpful pages on your own website. Link to official sources, such as KRA or NTSA, when you mention rules or forms. Give every post a short meta description that makes people want to click.",
+        ],
+      },
+      {
+        heading: "Publish and share",
+        paragraphs: [
+          "Make sure the page loads fast on a phone and works on a small screen. Submit your sitemap in Google Search Console so Google finds the new post, and share the link on WhatsApp, Facebook and LinkedIn. Check Search Console after a few weeks to see which posts bring visitors, then update those posts regularly.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-google-drive-business",
+    title: "How to Use Google Drive to Store Your Business Documents",
+    excerpt: "Keep invoices, licences and contracts safe and easy to find. Google Drive gives you free cloud storage and works on your phone.",
+    category: "Web & Business",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Why store documents online",
+        paragraphs: [
+          "Papers get lost, phones get stolen and laptops break. Cloud storage keeps a copy of your files on secure servers, so you can open them from any phone or computer. Google Drive comes with every Gmail account and includes Docs, Sheets and Slides for free.",
+        ],
+      },
+      {
+        heading: "Organise your folders",
+        list: [
+          "Create one main folder for the business, then subfolders for Registration, KRA, Invoices, Contracts, Staff and Photos.",
+          "Use clear file names with dates, such as Invoice_2026-012.pdf.",
+          "Upload important documents as PDFs and keep photos of certificates clear.",
+          "Use Google Sheets to keep simple lists such as debtors or stock.",
+        ],
+      },
+      {
+        heading: "Share safely",
+        paragraphs: [
+          "When you share a file, give view access to people who only need to read it and edit access only to trusted people. Do not share your whole drive with a link. For staff, share only the folder they need. Turn on two-factor authentication for your Google account and use a strong password, because anyone who gets your email can reach your files.",
+        ],
+      },
+      {
+        heading: "Back up your phone too",
+        paragraphs: [
+          "Turn on Google Photos backup for business photos and receipts if you have space. Remember that free storage has a limit shared with Gmail and Photos. Check your storage from time to time, and consider a paid plan if you keep many photos or videos. Keep the most critical files in a second place as well.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-scan-documents-phone",
+    title: "How to Scan Documents With Your Phone in Kenya",
+    excerpt: "Need a clear PDF of your ID, certificate or invoice? You can scan it with your phone camera without buying a machine.",
+    category: "Web & Business",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Use Google Drive to scan",
+        list: [
+          "Open the Google Drive app on your Android phone and tap the plus button.",
+          "Choose Scan and point the camera at the document.",
+          "Keep the phone steady and let the app find the edges, then take the photo.",
+          "Crop and adjust the corners so the page fills the frame, and choose the colour or black and white mode.",
+          "Add more pages if needed, save as a PDF and give it a clear name.",
+        ],
+      },
+      {
+        heading: "On an iPhone",
+        paragraphs: [
+          "Open the Notes app, create a new note, tap the camera icon and choose Scan Documents. Take the photo, adjust the corners and save. Then tap share and choose Save to Files or send the PDF by email or WhatsApp. The Files app also keeps your scans organised in folders.",
+        ],
+      },
+      {
+        heading: "Get a good scan",
+        paragraphs: [
+          "Place the document on a flat, dark surface. Use good light and avoid shadows from your hands or phone. Keep the phone directly above the page so it does not look tilted. Check that all four corners and any stamps are clear. If the office asked for a certified copy, remember a phone scan is not the same as an advocate's certification.",
+        ],
+      },
+      {
+        heading: "Keep copies safe",
+        paragraphs: [
+          "Save scans to Google Drive or another cloud folder so you do not lose them if your phone gets stolen. Do not send scans of your ID, KRA PIN or bank details to strangers on WhatsApp. When sending documents, use a clear file name and check that you picked the right person.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-professional-email",
+    title: "How to Write a Professional Email for Work and Business",
+    excerpt: "A clear email gets a faster reply and makes your business look serious. Here is a simple structure to follow.",
+    category: "Web & Business",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Use a clear subject line",
+        paragraphs: [
+          "The subject line tells the reader what the email is about before they open it. Be short and specific, for example Quote for website design or Request for invoice correction. Reply to an existing thread when possible instead of creating a new subject, so the history stays in one place.",
+        ],
+      },
+      {
+        heading: "Keep the body short",
+        list: [
+          "Start with a polite greeting, such as Dear Mr Otieno or Hello Wanjiku.",
+          "State why you are writing in the first sentence.",
+          "Give the key details in short paragraphs or a few bullet points.",
+          "Say clearly what you want the reader to do and by when.",
+          "End with a polite sign-off, your name, business and phone number.",
+        ],
+      },
+      {
+        heading: "Check before you send",
+        paragraphs: [
+          "Read the email once to check spelling, names and figures. Make sure you attached the right file and that the file has a clear name, such as Quote_Jane_Wanjiku.pdf. Check that you sent it to the right address and consider the cc and bcc fields so you do not share other people's addresses by mistake.",
+        ],
+      },
+      {
+        heading: "Reply in good time",
+        paragraphs: [
+          "Try to reply within one working day, even if only to say when you will answer fully. Keep old emails in folders and search them when a customer asks about a past order. Never send passwords, PINs or bank OTP codes by email. For sensitive documents, use a trusted file link instead of an open attachment.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-install-wordpress-hosting",
+    title: "How to Install WordPress on Your Hosting",
+    excerpt: "WordPress powers most business websites. Here is how to install it on your hosting account and set the basics.",
+    category: "Web & Business",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What you need first",
+        list: [
+          "A domain name, such as yourbusiness.co.ke.",
+          "A hosting plan that supports WordPress and PHP.",
+          "Access to your hosting control panel, such as cPanel.",
+        ],
+      },
+      {
+        heading: "Use the one-click installer",
+        paragraphs: [
+          "Most cPanel hosts have Softaculous or a similar WordPress installer. Open it, click WordPress and then Install Now. Choose your domain, leave the directory empty if you want WordPress on the main site, and set a strong admin username and password different from admin. Use a business email address, not a free one, and submit.",
+        ],
+      },
+      {
+        heading: "If you install manually",
+        paragraphs: [
+          "Download WordPress from wordpress.org, create a MySQL database and user in cPanel, upload the files to public_html, open your domain in a browser and follow the setup form with the database details. This path is more technical, so ask your host or a developer if you are not sure.",
+        ],
+      },
+      {
+        heading: "Set the basics",
+        paragraphs: [
+          "Log in at yourdomain.co.ke/wp-admin. Open Settings to set the site title, tagline and permalinks to Post name. Install an SSL certificate and force https. Choose a fast, simple theme, delete unused themes and plugins, and install a backup and security plugin. Write your main pages, then add them to the menu.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-fix-website-down",
+    title: "Your Website Is Down: How to Find the Problem and Fix It",
+    excerpt: "Customers cannot reach your site and you are losing orders. Use this simple checklist to find and fix the most common causes.",
+    category: "Web & Business",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check the basics first",
+        list: [
+          "Try the site on another phone and another network, such as mobile data instead of Wi-Fi.",
+          "Check if your internet is working and clear your browser cache.",
+          "Check the expiry date of your domain and hosting, and whether a payment failed.",
+          "Ask your host if there is a server problem or scheduled maintenance.",
+        ],
+      },
+      {
+        heading: "Read the error message",
+        paragraphs: [
+          "An error 403 or 404 can mean a file permission or page problem. A 500 or 503 error usually points to a server or plugin fault, a database issue or too many visitors. The message can guide you or your developer directly. Write down the exact error and the time it started.",
+        ],
+      },
+      {
+        heading: "Check recent changes",
+        paragraphs: [
+          "If the site was working before, think about what changed. Did you update a plugin, theme or PHP version, edit code or move the site? On WordPress, rename the plugins folder through the file manager to see if a plugin is causing the fault, then restore it if needed. Disable the new plugin or theme and test again.",
+        ],
+      },
+      {
+        heading: "Restore and prevent",
+        paragraphs: [
+          "If you cannot find the cause, ask your host or developer for help and restore the latest clean backup. Do not keep making changes while the site is down, and keep copies of error messages for them. Set up uptime monitoring and automatic backups so you know quickly when something breaks next time. We help businesses recover and maintain their websites.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-ride-hailing-driver",
+    title: "How to Register as a Ride-Hailing Driver in Kenya",
+    excerpt: "Want to earn with a ride-hailing app such as Uber or Bolt? Here are the documents and checks you usually need.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-30",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Check the car and your licence",
+        paragraphs: [
+          "Most ride-hailing apps require a car that meets their age, size and condition rules, valid insurance, an NTSA inspection and a logbook in the owner's name. You also need a valid driving licence and a PSV badge for the car class. Check the app's current requirements before you buy or rent a car.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "Your national ID and valid driving licence.",
+          "Your PSV badge.",
+          "The logbook, valid insurance certificate and NTSA inspection certificate.",
+          "A police clearance or certificate of good conduct, where the app asks for it.",
+          "Clear photos of the car, the number plate and yourself.",
+          "Bank or M-Pesa details in your own name.",
+        ],
+      },
+      {
+        heading: "Sign up on the app",
+        paragraphs: [
+          "Download the official driver app from your app store, create an account and choose the option to drive with your own car. Upload the documents and wait for verification. You may be invited for a short training or inspection. If you rent a car, agree in writing on the daily fee, fuel, insurance and who pays fines.",
+        ],
+      },
+      {
+        heading: "Stay safe and compliant",
+        paragraphs: [
+          "Keep the app updated, accept trips fairly and follow the road rules. Do not accept rides from people who ask you to cancel the app and pay cash, because your insurance and tracking may not cover you. Keep records of your earnings, fuel and expenses, and declare your income for tax. Treat passengers politely and carry your licence and papers.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
