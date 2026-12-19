@@ -302,6 +302,599 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-request-mpesa-statement",
+    title: "How to Request Your M-Pesa Statement (Free, 2026 Steps)",
+    excerpt: "Get a full M-Pesa statement by email in minutes using the app or *334#. Here are the exact steps, the periods you can request and how to open the PDF.",
+    category: "M-Pesa & Money",
+    date: "2026-12-19",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Two free ways to get your statement",
+        paragraphs: [
+          "Safaricom gives you a full M-Pesa statement for free. You can request it from the M-Pesa app or by dialling *334#. The statement is sent to your email as a PDF, usually within a few minutes.",
+          "You can ask for the last 1, 3, 6 or 12 months, the last 2 years, or a specific date range. For a loan, visa or rental application, most offices ask for the last 6 or 12 months.",
+        ],
+      },
+      {
+        heading: "Steps on *334# (works on any phone)",
+        list: [
+          "Dial *334# on the Safaricom line registered for M-Pesa.",
+          "Choose My Account, then M-Pesa Statement.",
+          "Choose Request Statement, then pick Full Statement and the period you need.",
+          "Enter the email address twice and confirm with your M-Pesa PIN.",
+          "Wait for the SMS with the code to open the statement. The PDF arrives by email.",
+        ],
+      },
+      {
+        heading: "Steps in the M-Pesa app",
+        list: [
+          "Open the M-Pesa app (or My OneApp) and log in with your M-Pesa PIN or fingerprint.",
+          "On the home page tap M-Pesa Statements, then See All or Export Statements.",
+          "Choose the start and end dates, then tap Generate Statement.",
+          "The PDF downloads to your phone. You can also share it straight from the app.",
+        ],
+      },
+      {
+        heading: "Opening the PDF and fixing problems",
+        paragraphs: [
+          "The PDF is protected. Use your national ID number as the password, unless you set a different statement password. If the file will not open, check that you typed the ID number without spaces.",
+          "If the email does not arrive, check spam and confirm you typed the address correctly. You can request again with a different email. Printed copies at a Safaricom shop cost about KES 10 per page, but the emailed statement is free.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-ecitizen-account",
+    title: "How to Create an eCitizen Account (Step by Step)",
+    excerpt: "eCitizen is the login for passports, NTSA, KRA, DCI and most government services. Here is how to register, verify your phone and keep the account safe.",
+    category: "eCitizen",
+    date: "2026-12-18",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What you need before you start",
+        list: [
+          "Your national ID number (or passport for foreigners).",
+          "Your first name exactly as it appears on your ID.",
+          "Your year of birth.",
+          "A phone number that can receive SMS right now.",
+          "An email address you can open.",
+          "A strong password you will remember.",
+        ],
+      },
+      {
+        heading: "Create the account",
+        list: [
+          "Open accounts.ecitizen.go.ke/register on a phone or computer.",
+          "Choose Register and pick Kenyan Citizen, Resident or Foreigner.",
+          "Enter your ID number, first name and year of birth to verify your details.",
+          "Add your phone number and email address, then enter the codes sent to them.",
+          "Create a strong password, accept the terms and submit.",
+          "Sign in with your ID number and password. Turn on two-step verification if asked.",
+        ],
+      },
+      {
+        heading: "Using one account for all services",
+        paragraphs: [
+          "Once you are in, your eCitizen dashboard lists every government service: Immigration for passports, NTSA for vehicles and licences, DCI for police clearance, BRS for business registration, and more. Each service shows its own fee and payment options.",
+          "Keep one account only. eCitizen rules do not allow the same person to create several accounts.",
+        ],
+      },
+      {
+        heading: "Common problems",
+        paragraphs: [
+          "If your details do not match the ID record, check the spelling of your first name and your year of birth. If you forgot your password, use Forgot Password and the code sent to your phone or email.",
+          "Never share your eCitizen password or SMS codes with anyone. No government officer needs them. If you need help with an application, ask us on WhatsApp and we will guide you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-book-ntsa-vehicle-inspection",
+    title: "How to Book an NTSA Vehicle Inspection Online",
+    excerpt: "Book and pay for your motor vehicle inspection on eCitizen, pick a centre and date, then carry the right papers on inspection day.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-17",
+    readTime: "5 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "Who needs an inspection?",
+        paragraphs: [
+          "NTSA inspects public service vehicles (PSVs), commercial vehicles and trailers. Inspections also apply to changed vehicles, re-inspections and accidents. Private cars may be inspected when needed, for example for compliance or before a transfer.",
+          "The inspection fee shown on NTSA is KES 1,050 for motor vehicles. Motorcycles and three-wheelers pay less. Always pay the amount shown on your own invoice in the portal.",
+        ],
+      },
+      {
+        heading: "Book on eCitizen (TIMS)",
+        list: [
+          "Log in to your eCitizen account and open NTSA Service Portal (New).",
+          "Go to Motor Vehicle, select your vehicle, then open Motor Vehicle Services.",
+          "Choose Inspection and pick the correct inspection type (for example annual, PSV, re-inspection or change of ownership).",
+          "Confirm the vehicle details and submit, then pay the invoice on eCitizen.",
+          "After payment, click Book Now and choose your preferred inspection centre and date.",
+          "Complete the booking, then download and print the booking slip and receipt from Application History.",
+        ],
+      },
+      {
+        heading: "What to carry on inspection day",
+        list: [
+          "The booking slip and payment receipt.",
+          "The original logbook or a copy.",
+          "Your national ID.",
+          "Valid insurance certificate (third party is the minimum).",
+          "Speed limiter certificate for PSVs and commercial vehicles, if required.",
+          "A clean vehicle, working lights, good tyres, spare wheel, jack, triangle, first aid kit and fire extinguisher.",
+        ],
+      },
+      {
+        heading: "After the inspection",
+        paragraphs: [
+          "If the vehicle passes, you get a sticker or certificate. If it fails, the inspector lists the defects. You fix them and book a re-inspection on the portal. Keep your booking slip until the result is recorded in the system.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-certificate-of-good-conduct",
+    title: "How to Apply for a Certificate of Good Conduct (DCI)",
+    excerpt: "Apply for a police clearance certificate on eCitizen, pay KES 1,050, give fingerprints at a Huduma Centre or DCI office, then download the result.",
+    category: "DCI & Police",
+    date: "2026-12-16",
+    readTime: "5 min read",
+    accent: "from-navy-900 to-brand-800",
+    sections: [
+      {
+        heading: "What it is and who needs it",
+        paragraphs: [
+          "A Certificate of Good Conduct, also called a Police Clearance Certificate, is issued by the Directorate of Criminal Investigations (DCI). Employers, visa offices and some licences ask for it.",
+        ],
+      },
+      {
+        heading: "Apply on eCitizen",
+        list: [
+          "Open dci.ecitizen.go.ke and log in with your eCitizen account.",
+          "Choose Police Clearance Certificate, then Adult Application (or the child option for under 18).",
+          "Read the instructions, fill in the form and choose your fingerprinting location.",
+          "Submit, then pay the fee (KES 1,050, which is KES 1,000 plus KES 50 convenience fee).",
+          "Download and print two copies of the invoice and one C24 form, printed on both sides of one A4 sheet.",
+        ],
+      },
+      {
+        heading: "Give fingerprints in person",
+        paragraphs: [
+          "Go to the fingerprinting centre you chose, such as a Huduma Centre or DCI headquarters. Carry the printed invoice copies, the C24 form, your original national ID and a photocopy. Applicants under 18 bring a birth certificate and a parent's ID.",
+          "You must appear in person. The fingerprints cannot be taken by someone else.",
+        ],
+      },
+      {
+        heading: "Get your certificate",
+        paragraphs: [
+          "DCI sends an SMS when the certificate is ready. Log in to eCitizen and download it. You or an employer can check it is genuine at dci.ecitizen.go.ke/verify. Processing is often about 24 hours after fingerprinting, but allow a few working days if you are in a hurry.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-renew-driving-licence-kenya",
+    title: "How to Renew Your Smart Driving Licence on eCitizen",
+    excerpt: "Renew your smart driving licence for 3 years at KES 3,050 on eCitizen. Here are the steps, what to check and how to collect your card.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Before you start",
+        list: [
+          "An eCitizen account in your own name.",
+          "Access to the phone number or email on the account for codes.",
+          "Your current driving licence details and classes.",
+          "M-Pesa or another payment method shown at checkout.",
+        ],
+      },
+      {
+        heading: "Renewal steps",
+        list: [
+          "Log in to eCitizen and open National Transport and Safety Authority (NTSA) (New).",
+          "Open the Driving Licence section and choose Driving Licence Renewal.",
+          "Select Smart DL (3 years), check your details and classes, then click Renew.",
+          "Pay the fee shown. NTSA quotes KES 3,050 for a 3-year smart licence.",
+          "Keep the receipt. You get an SMS when the card is ready for collection.",
+        ],
+      },
+      {
+        heading: "Collecting the card",
+        paragraphs: [
+          "Collect the card from the NTSA office or Huduma Centre you chose, with your original national ID. If the expiry date on your portal record has not moved forward after a day, contact NTSA with your payment receipt.",
+          "An old red booklet licence is a different product. It renews for 1 year and the fee is different. Check which licence you hold before you pay.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-business-name-kenya",
+    title: "How to Register a Business Name in Kenya on eCitizen",
+    excerpt: "Register a business name with BRS on eCitizen for KES 950. What you need, the exact steps, and what to do after you get the certificate.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "Business name or company?",
+        paragraphs: [
+          "A business name is the simplest form. It is owned by you as a person and you are personally responsible for its debts. It costs KES 950.",
+          "A private limited company is separate from you. It costs KES 10,650 and takes a few days. If you plan to have partners or investors, ask about the company route.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "An eCitizen account and your KRA PIN.",
+          "Three to five name choices, in order of preference.",
+          "A short description of the business, physical address and postal address.",
+          "Partners' IDs and KRA PINs, if you are registering a partnership.",
+          "M-Pesa or a card to pay KES 950.",
+        ],
+      },
+      {
+        heading: "Register step by step",
+        list: [
+          "Log in to eCitizen and open Business Registration Service (BRS).",
+          "Choose Companies Registry Services, then Make Application.",
+          "Choose Registration of a Business Name and click apply.",
+          "Enter your preferred names and fill in the BN2 details.",
+          "Download the generated form, sign it, scan it and upload it.",
+          "Submit and pay KES 950. The certificate is usually ready within one working day.",
+        ],
+      },
+      {
+        heading: "After registration",
+        paragraphs: [
+          "Download your Certificate of Registration. Next you need a county single business permit, and any licences your type of trade requires. If you will sell goods or services, check whether you need an eTIMS onboard on iTax.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-kra-pin",
+    title: "How to Register for a KRA PIN on iTax (Free)",
+    excerpt: "A KRA PIN is free and many services need it. Here is how individuals register on iTax and download the PIN certificate.",
+    category: "KRA & Tax",
+    date: "2026-12-13",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Who needs a KRA PIN?",
+        paragraphs: [
+          "You need a PIN to file tax returns, buy or sell land, register a business, get some jobs and apply for several government services. KRA does not charge for PIN registration.",
+        ],
+      },
+      {
+        heading: "Steps for an individual",
+        list: [
+          "Open itax.kra.go.ke on a phone or computer and choose New PIN Registration.",
+          "Select Individual as the taxpayer type and Online Form as the mode.",
+          "Fill in your basic information (Section A), including your ID, name, date of birth and contact details.",
+          "Complete the obligation details (Section B) and your source of income (Section C).",
+          "Submit the form. You get an acknowledgment receipt with a reference number.",
+          "Download and print your PIN certificate. For most residents it is issued quickly.",
+        ],
+      },
+      {
+        heading: "Keep your details correct",
+        paragraphs: [
+          "Use an email and phone number you can access. If you change your number or email later, update it on iTax so you can reset your password and file returns. Keep your PIN certificate safe and do not share your iTax password.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-kra-nil-return",
+    title: "How to File a KRA Nil Return on iTax",
+    excerpt: "Even with no income you may need to file a nil return to avoid penalties. Follow these iTax steps before the deadline.",
+    category: "KRA & Tax",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "What is a nil return?",
+        paragraphs: [
+          "A nil return tells KRA that you had no income or tax due in that year. Many people need it because banks, employers and passport or TCC applications check that returns are up to date. Missing returns can attract penalties.",
+        ],
+      },
+      {
+        heading: "File it on iTax",
+        list: [
+          "Log in to itax.kra.go.ke with your PIN and password.",
+          "Open Returns, then File Return.",
+          "Choose Income Tax - Resident Individual and the year you want to file.",
+          "Select Yes when asked if you are filing a nil return.",
+          "Confirm your details and submit. Download the acknowledgment receipt.",
+        ],
+      },
+      {
+        heading: "Deadlines and fixes",
+        paragraphs: [
+          "Individual returns are normally due by 30 June for the previous calendar year. If you missed a year, file the oldest missing return first, then work forward.",
+          "If you had income, do not file a nil return. Fill in the correct income and deduct allowable expenses. If you are not sure which option fits you, ask us on WhatsApp before you submit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-kra-tax-compliance-certificate",
+    title: "How to Apply for a KRA Tax Compliance Certificate (TCC)",
+    excerpt: "A TCC proves you have filed and paid your taxes. It is free on iTax, valid for 12 months, and these are the steps to get it.",
+    category: "KRA & Tax",
+    date: "2026-12-11",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Before you apply",
+        list: [
+          "All your tax returns for applicable years are filed on time.",
+          "Any tax due, penalties or interest are paid, or you have an approved payment plan.",
+          "If you earn business income, you are registered on eTIMS/TIMS where required.",
+          "Your iTax contact details are current.",
+        ],
+      },
+      {
+        heading: "Apply on iTax",
+        list: [
+          "Log in to itax.kra.go.ke with your PIN and password.",
+          "Open the Certificates menu and choose Apply for Tax Compliance Certificate (TCC).",
+          "Enter the reason for the application, for example a job, tender or bank loan.",
+          "Submit and check your email and iTax for the certificate.",
+        ],
+      },
+      {
+        heading: "Validity and rejection",
+        paragraphs: [
+          "A TCC is valid for 12 months. If your application is rejected, open the notification on iTax to see the missing return or unpaid amount. Clear it, then apply again. If you have a payment plan, attach the approval details when applying.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-sha",
+    title: "How to Register for SHA (Social Health Authority)",
+    excerpt: "SHA replaced NHIF. Register free by dialling *147# or on the SHA website, add your family and check how contributions work.",
+    category: "Health & SHA",
+    date: "2026-12-10",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-700",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "Your national ID card and a phone that can receive SMS.",
+          "A four-digit PIN you choose during registration.",
+          "Your county, sub-county, employment or income details.",
+          "Birth certificate numbers for your children, and your spouse's ID if you add them.",
+          "KRA PIN for adults, where asked.",
+        ],
+      },
+      {
+        heading: "Register by phone (*147#)",
+        list: [
+          "Dial *147# and accept the SHA terms.",
+          "Enter your ID number and first name to verify your details.",
+          "Confirm your details and answer the questions about your county and income.",
+          "Choose a 4-digit PIN and finish. You get a confirmation SMS.",
+        ],
+      },
+      {
+        heading: "Register online",
+        list: [
+          "Open sha.go.ke/register or afyayangu.go.ke and click Register.",
+          "Enter your ID number, phone number and the code sent to you.",
+          "Fill in your profile and add your dependants.",
+          "Complete the income or means test if you are not salaried, then check the contribution shown.",
+        ],
+      },
+      {
+        heading: "Contributions and help",
+        paragraphs: [
+          "Registration is free. Salaried workers contribute 2.75% of gross pay through their employer. Others pay according to a means test, with a minimum of KES 300 a month. Pay through the official channel shown in your account or via Paybill 200222 with your ID number as the account.",
+          "If you have no phone or need help, visit a Huduma Centre, an SHA office or a community health promoter with your ID. Confirm current rates on the official SHA channels.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-transfer-motor-vehicle-ownership",
+    title: "How to Transfer Motor Vehicle Ownership on NTSA",
+    excerpt: "Buying or selling a car in Kenya? The seller starts the transfer on NTSA, the buyer accepts, then the e-logbook comes in the new owner's name.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "How the transfer works",
+        paragraphs: [
+          "NTSA no longer uses the old paper Form C. Both sides use the NTSA portal on eCitizen. The seller starts the transfer, the buyer accepts it, and NTSA issues the e-logbook in the buyer's name.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "eCitizen accounts and KRA PINs for both seller and buyer.",
+          "The vehicle registration number and logbook details.",
+          "The agreed sale price and a written sale agreement.",
+          "A valid inspection where NTSA requires one.",
+          "Both parties must check that the buyer details match the buyer's ID exactly.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "The seller logs in to eCitizen, opens NTSA services, chooses Transfer of Ownership and fills in the buyer's details.",
+          "The seller submits and pays the transfer fee shown on the portal.",
+          "The buyer logs in to their own eCitizen account and accepts the transfer.",
+          "The buyer checks the vehicle details, pays any amount shown and books an inspection if required.",
+          "After approval, NTSA issues the new e-logbook. Download it and check the details.",
+        ],
+      },
+      {
+        heading: "Safety tips",
+        paragraphs: [
+          "Write a sale agreement showing the price, date, make, model, chassis and engine numbers, both IDs and KRA PINs, and both signatures. Do not hand over the car before the buyer's details are confirmed. Use the official NTSA portal only and keep your receipts.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-police-abstract",
+    title: "How to Get a Police Abstract in Kenya",
+    excerpt: "A police abstract is needed for insurance claims, lost documents and ID replacement. Here is where to get one and what to carry.",
+    category: "DCI & Police",
+    date: "2026-12-08",
+    readTime: "3 min read",
+    accent: "from-navy-900 to-brand-700",
+    sections: [
+      {
+        heading: "What a police abstract is",
+        paragraphs: [
+          "An abstract is a short certified extract of a police report. It proves that you reported an incident, such as a lost ID, a stolen phone, a car accident or a burglary. Insurance companies ask for it after accidents, and the National Registration Bureau asks for it when you replace a lost ID.",
+        ],
+      },
+      {
+        heading: "How to get it",
+        list: [
+          "Report the incident at the nearest police station and get an OB (occurrence book) number.",
+          "Ask the station for an abstract of the report and pay the small fee if required.",
+          "Carry your national ID and any documents about the incident, such as the vehicle logbook or insurance certificate.",
+          "Check that all names, dates, numbers and the OB number are correct before you leave.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "For a lost ID, report at any police station and get the abstract and a copy of the report. For an accident, get the abstract as soon as you can because insurance has reporting deadlines. Keep two or three certified copies.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-fill-p3-form",
+    title: "How to Fill a P3 Form (Police Medical Report)",
+    excerpt: "A P3 form records injuries for a criminal case. Learn where to get it, who fills which part, and the mistakes that delay cases.",
+    category: "DCI & Police",
+    date: "2026-12-07",
+    readTime: "3 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "What the P3 form is for",
+        paragraphs: [
+          "A P3 is the medical examination report used in criminal cases, for example assault. The police issue it, a doctor fills in the medical findings, and the form goes back to the police and the court.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Report the incident at a police station and ask for a P3 form. It is free at the station.",
+          "The police fill in their part with the OB number and stamp. Check that your name and the case details are correct.",
+          "Go to a public hospital or any registered doctor with the form. A doctor examines you and writes the findings.",
+          "The doctor stamps and signs the form. Return it to the police station that issued it.",
+          "Keep a copy or the police contact so you can follow up on the case.",
+        ],
+      },
+      {
+        heading: "Important tips",
+        paragraphs: [
+          "Go for the examination as soon as possible after the injury. If treatment is needed first, get it, then have the doctor fill the form. Never fill or change the medical part yourself, and never use an old form with a date that does not match the incident.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-replace-lost-national-id",
+    title: "How to Replace a Lost National ID in Kenya",
+    excerpt: "Lost your national ID? Report it, apply for a duplicate on eCitizen, then collect the new card. Here are the steps and what it costs.",
+    category: "eCitizen",
+    date: "2026-12-06",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "First report the loss",
+        paragraphs: [
+          "Report the lost ID at the nearest police station and get a police abstract. The abstract helps if your ID is used for fraud and is needed for the replacement application.",
+        ],
+      },
+      {
+        heading: "Apply for a duplicate on eCitizen",
+        list: [
+          "Log in to eCitizen and open the National Registration Bureau service.",
+          "Choose Apply for Duplicate National ID.",
+          "Fill in your details, using your birth certificate or previous ID records if asked.",
+          "Upload the police abstract and the required documents.",
+          "Pay the fee shown on the portal and note the application reference.",
+          "Book an appointment if the system asks, then wait for the SMS to collect the card.",
+        ],
+      },
+      {
+        heading: "While you wait",
+        paragraphs: [
+          "Keep the receipt and the abstract safe. If an employer or bank asks for ID, show the receipt and the abstract with a photocopy of your old ID. If someone uses your lost ID for fraud, report it to the police and keep a record of the OB number.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-birth-certificate-kenya",
+    title: "How to Get a Birth Certificate in Kenya",
+    excerpt: "Register a birth and get your child's birth certificate. What to do at the hospital, how to apply on eCitizen, and what to do if the birth was not registered.",
+    category: "eCitizen",
+    date: "2026-12-05",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Register the birth early",
+        paragraphs: [
+          "Births are registered by the Civil Registration Services. Most hospitals help with the first notification after the baby is born. Ask at the hospital before you leave so you have the correct records.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "The baby's name and date of birth.",
+          "Both parents' national IDs (or one parent's ID and a supporting document).",
+          "Parent's KRA PIN or eCitizen account.",
+          "Hospital notification, discharge summary or immunisation card, where asked.",
+          "A marriage certificate if the parents are married and it is requested.",
+        ],
+      },
+      {
+        heading: "Apply and pay on eCitizen",
+        list: [
+          "Log in to eCitizen and open the Civil Registration Services (Usajili) service.",
+          "Choose Birth Certificate, then the registration or replacement option you need.",
+          "Fill in the child's and parents' details and upload the documents.",
+          "Pay the fee shown and follow the status on the portal or by SMS.",
+          "Collect the certificate when notified, or download it where the portal offers it.",
+        ],
+      },
+      {
+        heading: "Late registration",
+        paragraphs: [
+          "If the birth was not registered at the hospital, you can still register at a civil registration office or Huduma Centre. For older children or adults, the office may ask for extra proof such as school records, a health card or a statutory declaration. Fees differ for late and current registration, so check the amount shown on eCitizen.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);

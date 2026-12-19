@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, BookOpen, Clock3 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Clock3, Search, X } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
@@ -40,14 +40,23 @@ export default function Blog() {
       if (Array.isArray(d) && d.length) setPosts(d.map(toPost));
     }).catch(() => {});
   }, []);
-  const [featured, ...rest] = posts;
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState("All");
+  const categories = ["All", ...Array.from(new Set(posts.map((p) => p.category)))];
+  const needle = query.trim().toLowerCase();
+  const filtered = posts.filter((p) => {
+    const inCat = category === "All" || p.category === category;
+    const inText = !needle || `${p.title} ${p.excerpt} ${p.category}`.toLowerCase().includes(needle);
+    return inCat && inText;
+  });
+  const [featured, ...rest] = filtered;
 
   return (
     <>
       <SEO
-        title="Guides & Tips for Kenyan Businesses | Topaz Digital"
-        description="Simple, practical guides on KRA PIN renewal, eCitizen passports, TSC applications, website costs in Kenya, domains and hosting."
-        keywords="KRA PIN renewal, eCitizen guide, TSC number application, website cost Kenya, .co.ke domain"
+        title="How-To Guides for Kenya — M-Pesa, eCitizen, NTSA, KRA & More | Topaz Digital"
+        description="Simple, practical how-to guides for Kenya: M-Pesa statement, eCitizen registration, NTSA inspection booking, driving licence renewal, good conduct, KRA PIN, SHA and more."
+        keywords="M-Pesa statement, eCitizen registration, NTSA inspection booking, KRA PIN, good conduct, driving licence renewal, SHA registration, business name registration, Kenya how to guides"
       />
       <Helmet>
         <script type="application/ld+json">
@@ -78,12 +87,56 @@ export default function Blog() {
             </span>
           </>
         }
-        description="Clear answers to common questions about government services, websites, domains and growing online. Written in plain English, no jargon."
+        description="Step-by-step answers for Kenyan government services, money, vehicles, business and going online. Written in plain English, no jargon."
         visual={<BlogArt />}
       />
 
       <section className="section bg-white">
         <div className="container-x">
+          <div className="mb-6 sm:mb-8">
+            <div className="relative mx-auto max-w-xl">
+              <Search size={18} className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-navy-400" />
+              <input
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search guides: M-Pesa statement, inspection, KRA PIN…"
+                aria-label="Search guides"
+                className="input-base !rounded-full !py-3.5 !pl-11 !pr-11"
+              />
+              {query && (
+                <button onClick={() => setQuery("")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 text-navy-400 hover:text-navy-700">
+                  <X size={16} />
+                </button>
+              )}
+            </div>
+            <div className="mt-4 flex flex-wrap justify-center gap-2">
+              {categories.map((c) => (
+                <button
+                  key={c}
+                  onClick={() => setCategory(c)}
+                  className={`rounded-full px-3.5 py-1.5 text-[11px] font-extrabold transition sm:text-xs ${
+                    category === c ? "bg-navy-950 text-white" : "border border-navy-100 bg-white text-navy-600 hover:border-brand-200 hover:text-brand-700"
+                  }`}
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
+            <p className="mt-4 text-center text-xs font-semibold text-navy-500">
+              {filtered.length} guide{filtered.length === 1 ? "" : "s"}
+            </p>
+          </div>
+
+          {!featured && (
+            <div className="mx-auto max-w-xl rounded-[2rem] border border-dashed border-navy-200 bg-[#f8faff] py-14 text-center">
+              <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-brand-600 shadow-card"><Search size={24} /></span>
+              <h2 className="mt-4 font-display text-xl font-extrabold text-navy-950">No guide matches your search.</h2>
+              <p className="mx-auto mt-1.5 max-w-sm text-sm text-navy-600">Try a shorter word, or ask us on WhatsApp and we will help you directly.</p>
+              <button onClick={() => { setQuery(""); setCategory("All"); }} className="btn-blue mt-5">Show all guides</button>
+            </div>
+          )}
+
           {featured && (
             <Link
               to={`/blog/${featured.slug}`}
