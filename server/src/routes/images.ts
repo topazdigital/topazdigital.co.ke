@@ -3,6 +3,7 @@ import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { compressImageBuffer } from "../lib/images.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CACHE_DIR = path.resolve(__dirname, "..", "..", "uploads", "products");
@@ -36,8 +37,10 @@ async function serveImage(u: URL, res: any) {
       if (!r.ok) throw new Error("Upstream HTTP " + r.status);
       const type = r.headers.get("content-type") || "";
       if (!type.startsWith("image/")) throw new Error("Not an image");
-      const buf = Buffer.from(await r.arrayBuffer());
+      let buf: Buffer = Buffer.from(await r.arrayBuffer());
       if (buf.length < 200 || buf.length > 15 * 1024 * 1024) throw new Error("Bad image size");
+      // Resize and compress new cached product images before saving.
+      if (ext !== "gif" && ext !== "avif") buf = await compressImageBuffer(buf, `.${ext}`, { max: 1200, quality: 78 });
       fs.mkdirSync(CACHE_DIR, { recursive: true });
       fs.writeFileSync(file, buf);
       return buf;

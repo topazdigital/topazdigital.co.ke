@@ -4,6 +4,7 @@ import path from "path";
 import fs from "fs";
 import { fileURLToPath } from "url";
 import { query, run } from "../db.js";
+import { compressImageFile } from "../lib/images.js";
 
 const router = Router();
 
@@ -51,11 +52,15 @@ router.post("/", (req, res, next) => {
   const uploaded = (req as any).files as Express.Multer.File[] | undefined;
   if (Array.isArray(uploaded)) {
     for (const f of uploaded) {
+      // Shrink uploaded photos and scans so they load fast.
+      await compressImageFile(f.path, { max: 1600, quality: 78 });
+      let size = f.size;
+      try { size = fs.statSync(f.path).size; } catch {}
       files.push({
         field: f.fieldname,
         name: f.originalname,
         path: `/uploads/applications/${f.filename}`,
-        size: f.size,
+        size,
       });
     }
   }

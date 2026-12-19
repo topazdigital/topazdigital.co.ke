@@ -80,13 +80,25 @@ app.use(["/admin", "/admin/login"], (_req, res, next) => {
   next();
 });
 
+// Cache headers for static files served by Node.
+// Apache proxies everything here, so .htaccess does not set these.
+const CACHE_IMMUTABLE = "public, max-age=31536000, immutable";
+const CACHE_MEDIA = "public, max-age=2592000";
+function setStaticCache(res: express.Response, filePath: string) {
+  const p = filePath.replace(/\\/g, "/");
+  if (/\/assets\//.test(p)) res.setHeader("Cache-Control", CACHE_IMMUTABLE);
+  else if (/\.(webp|jpe?g|png|gif|svg|ico|woff2?)$/i.test(p)) res.setHeader("Cache-Control", CACHE_MEDIA);
+  else if (/\.html?$/i.test(p)) res.setHeader("Cache-Control", "no-cache");
+}
+
 // Serve uploaded files
-app.use("/uploads", express.static("uploads"));
+app.use("/uploads", express.static("uploads", { setHeaders: setStaticCache }));
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const clientDist = path.resolve(__dirname, "..", "..", "client", "dist");
-app.use(express.static(clientDist));
+app.use(express.static(clientDist, { setHeaders: setStaticCache }));
 app.get("*", (req, res, next) => {
   if (req.path.startsWith("/api") || req.path.startsWith("/uploads")) return next();
+  res.setHeader("Cache-Control", "no-cache");
   res.sendFile(path.join(clientDist, "index.html"), (err) => { if (err) next(); });
 });
 
