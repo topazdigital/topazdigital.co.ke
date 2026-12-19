@@ -1575,6 +1575,546 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-reprint-kra-pin-certificate",
+    title: "How to Reprint Your KRA PIN Certificate on iTax",
+    excerpt: "Lost your KRA PIN certificate? Download a fresh copy from iTax in a few clicks. Here is how.",
+    category: "KRA & Tax",
+    date: "2026-11-14",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Get a new copy on iTax",
+        list: [
+          "Log in to itax.kra.go.ke with your KRA PIN and password.",
+          "Open the Services menu or your dashboard and choose Download PIN Certificate (Reprint).",
+          "Choose the certificate and click download. The PDF saves to your phone or computer.",
+          "Print it or send the PDF to the office that asked for it.",
+        ],
+      },
+      {
+        heading: "If the certificate shows old details",
+        paragraphs: [
+          "A reprinted certificate shows the details on your iTax profile. If your email, phone number, address or name is outdated, update your iTax details first, then download a new certificate. If the names differ from your national ID, contact KRA with your ID for a correction.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-update-kra-itax-details",
+    title: "How to Update Your Email, Phone or Address on iTax",
+    excerpt: "Changed your phone number or email? Update it on iTax so you keep receiving KRA codes and notices.",
+    category: "KRA & Tax",
+    date: "2026-11-13",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to itax.kra.go.ke with your PIN and password.",
+          "Open Registration, then Amend PIN Details (or Update Registration Details).",
+          "Choose the details you want to change, such as email, phone number or address.",
+          "Enter the new values, attach the document asked for if any, and submit.",
+          "Check the new email or phone for a code and confirm the change.",
+        ],
+      },
+      {
+        heading: "If you cannot log in",
+        paragraphs: [
+          "When the old email or phone is dead, you cannot receive the codes. Visit a KRA service centre or Huduma Centre with your original national ID and KRA PIN. Staff will help you update the contact details.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-for-vat-kenya",
+    title: "How to Register for VAT on iTax",
+    excerpt: "Does your business need VAT registration? Here is who should register and how the application works on iTax.",
+    category: "KRA & Tax",
+    date: "2026-11-12",
+    readTime: "3 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "Who should register",
+        paragraphs: [
+          "Businesses whose taxable sales pass the threshold set by KRA must register for VAT, and some businesses can register voluntarily. VAT registration adds duties: charge VAT on taxable sales, issue invoices, and file VAT returns every month, even when you made no sales. Check the current threshold on KRA before you apply.",
+        ],
+      },
+      {
+        heading: "Apply on iTax",
+        list: [
+          "Log in to iTax with your business PIN and password.",
+          "Open Registration and choose Amend PIN Details to add VAT as an obligation.",
+          "Select VAT registration and fill in the business details, turnover, bank details and premises information.",
+          "Upload the documents asked for, such as bank statements, business registration certificate or lease.",
+          "Submit and check the status. KRA may ask for more documents or an inspection.",
+        ],
+      },
+      {
+        heading: "After registration",
+        paragraphs: [
+          "Set up your invoicing on eTIMS and file your first VAT return by the 20th of the next month. Keep all receipts. If you are not sure your business is ready for the record keeping, ask us or a tax professional before you register.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-paye-return-itax",
+    title: "How to File a PAYE Return on iTax",
+    excerpt: "Employers must file a PAYE return every month. Here is how the return works on iTax and the mistakes to avoid.",
+    category: "KRA & Tax",
+    date: "2026-11-11",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What is PAYE?",
+        paragraphs: [
+          "PAYE (Pay As You Earn) is the tax employers deduct from employees' pay and send to KRA. Employers must file a monthly return by the 9th day of the following month, even in months when no salary was paid.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "The employer's KRA PIN and iTax password.",
+          "Payroll records for the month showing each employee's gross pay, deductions and net pay.",
+          "Each employee's KRA PIN.",
+          "The PAYE return form for the period, generated on iTax.",
+        ],
+      },
+      {
+        heading: "File and pay",
+        list: [
+          "Log in to iTax, open Returns and choose PAYE.",
+          "Choose the return period, generate the return form and fill in the payroll details accurately.",
+          "Submit the return and pay the tax shown or use the payment slip to pay via the KRA Paybill.",
+          "Download and keep the acknowledgment receipt for each month.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-request-kra-payment-plan",
+    title: "How to Request a KRA Payment Plan When You Cannot Pay",
+    excerpt: "Got a KRA demand and cannot pay at once? Learn the options for an installment plan, and what to do before you ask.",
+    category: "KRA & Tax",
+    date: "2026-11-10",
+    readTime: "3 min read",
+    accent: "from-navy-900 to-brand-800",
+    sections: [
+      {
+        heading: "First, check what you owe",
+        paragraphs: [
+          "Log in to iTax and check your ledger and returns. Confirm the principal tax, penalties and interest. File any missing returns first, because KRA will not agree a plan while returns are outstanding.",
+        ],
+      },
+      {
+        heading: "Ask for a plan",
+        list: [
+          "Raise a request on iTax or contact KRA detailing the amount you owe and the reason you cannot pay it at once.",
+          "Propose a realistic monthly amount that you can pay on time.",
+          "Attach supporting documents such as bank statements or a cash flow plan if asked.",
+          "If the plan is approved, keep the approval letter and pay every installment on time.",
+        ],
+      },
+      {
+        heading: "Avoid more penalties",
+        paragraphs: [
+          "Do not ignore KRA letters, because penalties and interest continue and enforcement can follow. Pay something if you can and show good faith. A tax consultant can help you present the request.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-tcc-validity",
+    title: "How to Check if a KRA Tax Compliance Certificate Is Valid",
+    excerpt: "Before you accept a TCC from a supplier or employer, verify it is genuine on KRA's certificate checker.",
+    category: "KRA & Tax",
+    date: "2026-11-09",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Check it online",
+        list: [
+          "Open the KRA iTax portal and look for the Certificate Checker link.",
+          "Enter the TCC number and the PIN or details requested.",
+          "Check that the name and PIN match the organisation or person you are dealing with.",
+          "Check the issue date and expiry. A TCC is valid for 12 months.",
+        ],
+      },
+      {
+        heading: "If it does not show as valid",
+        paragraphs: [
+          "Ask the holder for a fresh certificate or contact KRA. A certificate that is expired or cancelled should not be accepted. For tenders, keep a printout or PDF of the check for your records.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-replace-lost-driving-licence",
+    title: "How to Replace a Lost or Damaged Driving Licence on NTSA",
+    excerpt: "Lost your smart driving licence? Apply for a duplicate on the NTSA portal, pay the fee and collect a new card.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-08",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Report the loss",
+        paragraphs: [
+          "Report the loss at a police station and get a police abstract. It helps if someone uses your licence details. Keep the abstract and your ID number safe.",
+        ],
+      },
+      {
+        heading: "Apply for a duplicate",
+        list: [
+          "Log in to eCitizen and open the NTSA Service Portal (New).",
+          "Go to Driving Licence services and choose Duplicate Driving Licence.",
+          "Confirm your details, classes and the reason for the application.",
+          "Pay the fee shown and keep the receipt.",
+          "Wait for the SMS and collect the new card from the centre with your original national ID.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-report-lost-phone-kenya",
+    title: "How to Report a Lost or Stolen Phone in Kenya",
+    excerpt: "Stolen phone? Act fast: block your SIM, report to police, protect your M-Pesa and bank apps. Here is the checklist.",
+    category: "M-Pesa & Money",
+    date: "2026-11-07",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Step 1: Block your SIM and M-Pesa",
+        paragraphs: [
+          "Call your mobile operator at once and ask for the SIM to be blocked and replaced. For Safaricom, call 100 or visit a Safaricom shop with your ID. Ask for M-Pesa to be frozen on the line until you get a new SIM. If you use M-Pesa app, log out on all devices or change your M-Pesa PIN.",
+        ],
+      },
+      {
+        heading: "Step 2: Report to the police",
+        list: [
+          "Go to the nearest police station and report the loss or theft.",
+          "Get the OB number and a police abstract for your records and insurance.",
+          "If you know the phone's IMEI number, give it to the police. The box or a previous dial code may have it.",
+        ],
+      },
+      {
+        heading: "Step 3: Protect your accounts",
+        paragraphs: [
+          "Change passwords for email, banking and social media from a new device. Turn on two-factor authentication. Ask your bank to freeze or watch your account if mobile banking was on the phone. Tell family and friends on WhatsApp if someone may use your old number.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-burial-permit-kenya",
+    title: "How to Get a Burial Permit in Kenya",
+    excerpt: "A burial permit is needed before burial or cremation. Here is who issues it, what to carry and what to do if a death happens at home.",
+    category: "eCitizen",
+    date: "2026-11-06",
+    readTime: "3 min read",
+    accent: "from-navy-900 to-brand-700",
+    sections: [
+      {
+        heading: "Who issues a burial permit",
+        paragraphs: [
+          "A burial permit is issued by a medical officer of health or a registrar in the area where the death happened. Hospitals issue the permit or the notification when a death occurs there. For a death at home, a medical officer or health worker confirms the death, and the permit is issued by the health office or assistant county commissioner.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "The deceased's national ID and birth certificate if available.",
+          "A medical report or hospital discharge record showing the cause of death.",
+          "The applicant's national ID and proof of relationship.",
+          "For a death by accident or violence, the police and post-mortem documents.",
+        ],
+      },
+      {
+        heading: "After a burial",
+        paragraphs: [
+          "Apply for the death certificate on eCitizen using the burial permit and medical documents. Keep several certified copies of the death certificate for the estate and insurance processes.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-marriage-certificate-kenya",
+    title: "How to Register a Civil Marriage and Get a Certificate",
+    excerpt: "Getting married at the Registrar's office? Here is how the notice, ceremony and certificate work, and the documents you need.",
+    category: "eCitizen",
+    date: "2026-11-05",
+    readTime: "4 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "Before the wedding",
+        paragraphs: [
+          "A civil marriage is conducted by the Registrar of Marriages. You give notice to the registrar in the district where you will marry, usually at least 21 days before the wedding. Both parties must be 21 years or older, or have parental consent if younger under the rules.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "National IDs, birth certificates and passport photos for both parties.",
+          "Death certificate or divorce decree for anyone previously married.",
+          "Two witnesses with their national IDs.",
+          "The notice fee and ceremony fee shown at the registrar's office.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Visit the Registrar of Marriages office with your partner and give notice.",
+          "Pay the fee and book the ceremony date after the notice period.",
+          "Attend the ceremony with two witnesses before the Registrar.",
+          "Sign the marriage register and collect your marriage certificate.",
+        ],
+      },
+      {
+        heading: "After the wedding",
+        paragraphs: [
+          "Many couples apply for a certified copy at the registrar later. If you change your name, an affidavit plus the marriage certificate helps update your ID, passport, KRA and bank records. Requirements differ for Christian, Islamic, customary and Hindu marriages.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-co-ke-domain",
+    title: "How to Register a .co.ke Domain Name in Kenya",
+    excerpt: "A .co.ke domain tells customers you are local. Here is how domain registration works, what it costs and what to check before you buy.",
+    category: "Business",
+    date: "2026-11-04",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "How .co.ke domains work",
+        paragraphs: [
+          "The .ke registry is managed by KeNIC. You buy a domain through an accredited registrar, not directly from KeNIC. For .co.ke, you usually need a business registration certificate or ID and KRA PIN, depending on the registrar. Prices start from around KES 1,000 a year.",
+        ],
+      },
+      {
+        heading: "Steps to register",
+        list: [
+          "Choose a short name that is easy to say and type. Avoid hyphens and numbers.",
+          "Check availability on a registrar's website.",
+          "Create an account in the name of the business owner or company. Use an email you control.",
+          "Enter the registration details and upload the documents asked for.",
+          "Pay the annual fee and confirm the domain is active in the WHOIS records.",
+        ],
+      },
+      {
+        heading: "Keep control of it",
+        paragraphs: [
+          "Make sure the domain is registered in your name or your company's name, with your email. Keep the registrar login details. Renew before it expires, because someone else can buy it the moment it lapses. Topaz Digital can register and renew .co.ke domains for you and connect them to your website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-web-hosting-kenya",
+    title: "How to Choose Web Hosting for a Kenyan Business",
+    excerpt: "Cheap hosting can cost you customers. Learn what to check: speed, backups, SSL, support and the total yearly cost.",
+    category: "Business",
+    date: "2026-11-03",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What hosting does",
+        paragraphs: [
+          "Hosting is the space and server where your website files live. A slow or unreliable host makes your website load slowly, which can lose customers and hurt your Google ranking.",
+      },
+      {
+        heading: "What to check before you pay",
+        list: [
+          "Free SSL certificate so your site runs on https and shows the padlock.",
+          "Daily or weekly backups, and how easy it is to restore them.",
+          "Server speed and location, and whether the plan fits your traffic.",
+          "Email accounts and whether the host sets up SPF and DKIM.",
+          "Storage and monthly bandwidth limits. Watch for low prices that double on renewal.",
+          "Local support you can reach by phone or WhatsApp when the site is down.",
+        ],
+      },
+      {
+        heading: "Shared hosting or VPS",
+        paragraphs: [
+          "Most small business sites run well on shared hosting. Choose VPS when your site is busy, runs an online store or needs custom software. Ask for the total yearly cost, including the domain and SSL, before you pay.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-spot-mpesa-scam",
+    title: "How to Spot an M-Pesa Scam (and Protect Your Money)",
+    excerpt: "Never share your PIN, never approve a prompt you did not expect, and check the name on Lipa na M-Pesa. Learn the common tricks.",
+    category: "M-Pesa & Money",
+    date: "2026-11-02",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "The rules that protect you",
+        list: [
+          "Your M-Pesa PIN is secret. No Safaricom agent, police officer or buyer needs it.",
+          "Read any M-Pesa prompt on your phone before you enter your PIN. If you did not expect it, cancel it.",
+          "A payment confirmation SMS is not the same as money in your account. Check your M-Pesa balance or statement.",
+          "For Lipa na M-Pesa, check the business name shown on the screen before you pay.",
+        ],
+      },
+      {
+        heading: "Common tricks",
+        paragraphs: [
+          "A buyer who claims they sent money and sends you a fake SMS or screenshot. A caller who says you won a prize or have a refund and asks you to dial a code. A seller who asks you to send money to a personal number instead of the official Paybill. A person who asks to 'confirm' your line and sends a prompt to your phone.",
+        ],
+      },
+      {
+        heading: "If you fall victim",
+        paragraphs: [
+          "Call Safaricom on 100 as fast as you can, change your PIN and ask about a reversal. Report the case at the nearest police station and keep the messages, numbers and transaction codes. Reporting fast gives the best chance of stopping the money.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-accept-mpesa-on-website",
+    title: "How to Accept M-Pesa Payments on Your Website",
+    excerpt: "Want customers to pay with M-Pesa on your site? Compare STK push, Paybill and manual till payments, and learn what you need to set up.",
+    category: "Business",
+    date: "2026-11-01",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What your customer sees",
+        paragraphs: [
+          "The best checkout sends an M-Pesa prompt straight to the customer's phone after they place an order. The customer enters the PIN, and your site confirms the payment and order automatically. This is called an STK push, and it is what the Topaz Digital shop uses.",
+        ],
+      },
+      {
+        heading: "What you need to set up",
+        list: [
+          "A business till or paybill, or an account with a payment provider that gives you one.",
+          "A payment provider account such as PayHero, which connects your till to the website.",
+          "API credentials (username, password and channel ID) stored on your server, never in the website code customers can see.",
+          "A callback URL on your site so the provider can tell you when a payment succeeds.",
+          "A server that checks the payment status with the provider before marking an order as paid.",
+        ],
+      },
+      {
+        heading: "Keeping it safe",
+        paragraphs: [
+          "Do not mark orders as paid from a callback alone. Always confirm the final status and the M-Pesa receipt with the provider. Use HTTPS on your site. Test with small amounts before launch, and keep the payment credentials out of the public code. We build M-Pesa checkout for our clients and can set it up on your store.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-recover-hacked-facebook-account",
+    title: "How to Recover a Hacked Facebook or Instagram Account",
+    excerpt: "Locked out of your business page? Follow the official recovery steps, gather proof and secure your email before you try again.",
+    category: "Business",
+    date: "2026-10-31",
+    readTime: "4 min read",
+    accent: "from-navy-900 to-brand-800",
+    sections: [
+      {
+        heading: "First secure your email",
+        paragraphs: [
+          "Most account takeovers start with the email. Change your email password from a device you trust, turn on two-factor authentication and check that no unknown phone number or forwarding rule was added. If you cannot get into the email, recover it first.",
+        ],
+      },
+      {
+        heading: "Use the official recovery route",
+        list: [
+          "On the login screen, tap Forgot password and choose the email or phone that was on the account.",
+          "If the hacker changed them, choose Try another way or No longer have access to these.",
+          "Follow the identity check and upload your ID when asked.",
+          "Use the Facebook or Instagram help centre to report a hacked account or hacked business page.",
+          "Ask friends to report the fake posts or messages sent from the account.",
+        ],
+      },
+      {
+        heading: "After you get back in",
+        paragraphs: [
+          "Remove unknown devices, change the password again, turn on two-factor authentication and check the page admins. Do not pay random people on WhatsApp who promise to hack the account back, because many of them are scammers too.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-google-business-profile",
+    title: "How to Set Up a Google Business Profile for Your Shop",
+    excerpt: "Help local customers find your shop on Google Maps and Search. Here is how to create, verify and improve your business profile.",
+    category: "Business",
+    date: "2026-10-30",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Why it matters",
+        paragraphs: [
+          "When someone searches for a service near me, Google shows a map with local businesses. A complete Google Business Profile can bring calls, direction requests and shop visits without paying for ads.",
+        ],
+      },
+      {
+        heading: "Create your profile",
+        list: [
+          "Open business.google.com and sign in with a Google account you own.",
+          "Enter your business name exactly as customers know it, then choose the category that fits best.",
+          "Add your location, or set a service area if you go to customers.",
+          "Enter your phone number, website and opening hours.",
+          "Verify the business using the method Google offers, such as a video or postcard.",
+        ],
+      },
+      {
+        heading: "Make it work",
+        paragraphs: [
+          "Add real photos of your shop, team and work. Ask happy customers for reviews and reply to every review politely. Post updates and keep your hours correct on holidays. Do not stuff keywords into your business name, because Google may suspend the profile.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-back-up-business-data",
+    title: "How to Back Up Your Business Data (Simple 3-2-1 Rule)",
+    excerpt: "Lost phone or stolen laptop can wipe your customer records and accounts. Use a simple backup plan so one failure does not close your business.",
+    category: "Business",
+    date: "2026-10-29",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "The 3-2-1 rule",
+        paragraphs: [
+          "Keep at least three copies of important data, on two different types of storage, and one copy off-site or in the cloud. For a small shop that can mean your laptop, an external drive and cloud storage.",
+        ],
+      },
+      {
+        heading: "What to back up",
+        list: [
+          "Customer and supplier records, invoices and receipts.",
+          "Accounting files and M-Pesa statements.",
+          "Business registration, KRA and licence documents.",
+          "Photos, product lists and website files or database.",
+          "Contacts and important emails.",
+        ],
+      },
+      {
+        heading: "Make it a habit",
+        paragraphs: [
+          "Put backups on a weekly schedule and check once a month that you can open a restored file. Use a strong password and two-factor authentication on the cloud account. For a website, ask your host about automatic daily backups and keep an off-site copy too. We help businesses set up website backups and care plans.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
