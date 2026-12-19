@@ -131,8 +131,16 @@ router.post("/stkpush", async (req, res) => {
       signal: AbortSignal.timeout(25000),
     });
     const data: any = await r.json().catch(() => ({}));
-    if (!r.ok || data.success === false || !data.reference) {
-      return res.status(502).json({ error: data.message || data.error || "M-Pesa request failed. Try again." });
+    console.log("PayHero STK response:", r.status, JSON.stringify(data));
+    if (
+      !r.ok ||
+      data.success === false ||
+      !data.reference ||
+      (data.status && String(data.status).toUpperCase() !== "QUEUED" && String(data.status).toUpperCase() !== "SUCCESS")
+    ) {
+      return res.status(502).json({
+        error: data.message || data.error || data.error_message || "M-Pesa prompt was not sent. Try again.",
+      });
     }
     await run("UPDATE orders SET payment_ref = ?, payment_method = 'mpesa' WHERE id = ?", [
       String(data.reference),
