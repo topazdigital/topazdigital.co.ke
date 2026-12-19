@@ -895,6 +895,686 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-buy-kplc-tokens-mpesa",
+    title: "How to Buy Kenya Power (KPLC) Tokens via M-Pesa",
+    excerpt: "Buy prepaid electricity tokens from your phone using Paybill 888880, or dial *977#. Here are the steps and the common mistakes to avoid.",
+    category: "M-Pesa & Money",
+    date: "2026-12-04",
+    readTime: "3 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Two ways to buy tokens",
+        paragraphs: [
+          "Kenya Power prepaid tokens use M-Pesa Paybill 888880. Your prepaid meter number is the account number. Do not use 888888 for tokens, because that paybill is for postpaid bills.",
+        ],
+      },
+      {
+        heading: "Steps with M-Pesa Paybill",
+        list: [
+          "Open the M-Pesa menu or app, choose Lipa na M-Pesa, then Pay Bill.",
+          "Enter 888880 as the business number and your meter number as the account number.",
+          "Enter the amount you want to spend and check the name shown on the screen.",
+          "Enter your M-Pesa PIN. You get an M-Pesa SMS and a Kenya Power SMS with the 20-digit token.",
+          "Key the token into your meter and press Enter. Keep the SMS until the units show on the meter.",
+        ],
+      },
+      {
+        heading: "Steps with *977#",
+        paragraphs: [
+          "Dial *977#, choose prepaid services, then buy token. Enter your meter number and amount, then confirm with your M-Pesa PIN. The same menu can send your last three tokens if you lose a message. If no token arrives, check the M-Pesa message and contact Kenya Power with the reference; never pay a random number.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-check-crb-status-kenya",
+    title: "How to Check Your CRB Status in Kenya for Free",
+    excerpt: "See what credit bureaus hold about you before you apply for a loan. The law gives you one free report a year from each licensed bureau.",
+    category: "M-Pesa & Money",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "The three licensed bureaus",
+        paragraphs: [
+          "Only three credit reference bureaus are licensed by the Central Bank of Kenya: TransUnion, Metropol and Creditinfo. Each must give you one free credit report every year. Ignore anyone who offers to clear your name for a fee.",
+        ],
+      },
+      {
+        heading: "How to check with each one",
+        list: [
+          "TransUnion: SMS your full name to 21272 or use the TransUnion Nipashe app.",
+          "Metropol: dial *433# on Safaricom or use the Crystobol app.",
+          "Creditinfo: apply on creditinfo.co.ke under Individual Solutions.",
+        ],
+      },
+      {
+        heading: "What to check on your report",
+        paragraphs: [
+          "Read the report for accounts in default, amounts you do not recognise and loans you never took. If you find an error, raise a dispute with that bureau directly. A clearance certificate shows that you have no current defaults. Check all three bureaus because a lender may report to only one of them.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-kuccps",
+    title: "How to Apply for KUCCPS Placement (University and TVET)",
+    excerpt: "Apply for government-sponsored university, college or TVET placement on the KUCCPS student portal. What you need and how the steps work.",
+    category: "Education & Funding",
+    date: "2026-12-02",
+    readTime: "5 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "When and where to apply",
+        paragraphs: [
+          "KUCCPS placement runs in cycles after KCSE results are released. Apply only when KUCCPS announces that the application window is open. The portal is students.kuccps.net.",
+        ],
+      },
+      {
+        heading: "Login and application steps",
+        list: [
+          "Open students.kuccps.net and log in with your KCSE index number, exam year and password (usually your KCPE index number or birth certificate number).",
+          "Download the programme lists and check the minimum requirements and previous cut-off points.",
+          "Choose your programme codes in order of preference. Degree applicants normally pick up to 6 choices, and TVET applicants up to 4.",
+          "Review your choices carefully, then submit and pay the application fee shown on the portal.",
+          "Save the confirmation slip and check the portal for placement results later.",
+        ],
+      },
+      {
+        heading: "Important tips",
+        paragraphs: [
+          "Use the official portal only and never pay an agent to submit for you. Meet the subject requirements for each course, not just the overall grade. When the window for revision opens, you can change your choices on the same portal.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-helb-loan",
+    title: "How to Apply for a HELB Loan and Scholarship (HEF Portal)",
+    excerpt: "First-year students apply for government loans and scholarships on the Higher Education Financing portal. Here is what to prepare and the steps.",
+    category: "Education & Funding",
+    date: "2026-12-01",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "Your university or TVET admission letter.",
+          "Your national ID (or KCSE index number if you are under 18).",
+          "An email address and a phone number registered in your name.",
+          "Details of two guarantors, such as a parent or guardian, with their ID and phone numbers.",
+          "Your bank or M-Pesa details, where requested.",
+        ],
+      },
+      {
+        heading: "Apply on the HEF portal",
+        list: [
+          "Go to portal.hef.co.ke and click Register. Applying is free.",
+          "Enter your ID number or KCSE index number, email and password, then activate the account from your email.",
+          "Complete your profile: personal details, residence, education, institution and parents. Upload the documents asked for.",
+          "Open the HELB menu, choose Loan Application, then the first-time undergraduate or TVET option.",
+          "Add your guarantors and payment details, accept the terms and submit.",
+          "Download the PDF copy and keep your application number.",
+        ],
+      },
+      {
+        heading: "After you apply",
+        paragraphs: [
+          "Check your status on the portal and respond fast if HELB asks for more documents. Continuing students apply for subsequent loans using their existing account. HELB and government funding rules change, so confirm details on hef.co.ke.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-reset-itax-password",
+    title: "How to Reset Your KRA iTax Password",
+    excerpt: "Forgot your iTax password? Use the official reset option on iTax, or recover your account when the email or phone number is outdated.",
+    category: "KRA & Tax",
+    date: "2026-11-30",
+    readTime: "3 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Reset it yourself on iTax",
+        list: [
+          "Open itax.kra.go.ke and click Forgot Password.",
+          "Enter your KRA PIN and the email address registered on iTax.",
+          "Follow the link or code KRA sends to your email.",
+          "Create a new strong password and log in.",
+        ],
+      },
+      {
+        heading: "If you cannot receive the code",
+        paragraphs: [
+          "The reset fails when your old email or phone number is no longer active. In that case, contact KRA through the iTax support channels or visit a KRA service centre or Huduma Centre with your original national ID. Ask them to update your contact details, then try the reset again.",
+        ],
+      },
+      {
+        heading: "Keep your account safe",
+        paragraphs: [
+          "Use an email you can open, not a cyber café's shared address. Never give your iTax password to an agent or stranger on WhatsApp. If someone helps you file returns, let them do it with you present and change the password afterwards.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-pay-kra-via-mpesa",
+    title: "How to Pay KRA Tax via M-Pesa (Paybill 222222)",
+    excerpt: "Pay your KRA tax or iTax bill using M-Pesa Paybill 222222. The account number is your KRA PIN. Check the steps and the common mistakes.",
+    category: "KRA & Tax",
+    date: "2026-11-29",
+    readTime: "3 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "Before you pay",
+        paragraphs: [
+          "Generate a payment slip on iTax first so you know the exact amount and the correct tax head. You need your KRA PIN and money in your M-Pesa wallet.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Open M-Pesa, choose Lipa na M-Pesa, then Pay Bill.",
+          "Enter 222222 as the business number and your KRA PIN as the account number.",
+          "Enter the amount shown on your iTax payment slip.",
+          "Check the name displayed is Kenya Revenue Authority, then enter your M-Pesa PIN.",
+          "Keep the M-Pesa message. Check on iTax after a short wait that the payment reflects and download the receipt.",
+        ],
+      },
+      {
+        heading: "If the payment is not showing",
+        paragraphs: [
+          "Most payments reflect within minutes, but sometimes they take hours. Do not pay twice. Keep the M-Pesa code and raise a ticket on iTax or call KRA with the payment details. If the money went to a wrong PIN or account number, contact KRA and Safaricom right away.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-company-kenya",
+    title: "How to Register a Private Limited Company in Kenya",
+    excerpt: "Register a company with BRS on eCitizen. Here are the steps, the documents and the current fee so you can avoid delays.",
+    category: "Business",
+    date: "2026-11-28",
+    readTime: "5 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "eCitizen accounts, national IDs and KRA PINs for all directors and shareholders.",
+          "Three to five proposed company names in order of preference.",
+          "The company's physical address, email and phone number.",
+          "Details of shareholding: who owns how many shares and the nominal value.",
+          "Details of the company secretary and registered office address, where required.",
+        ],
+      },
+      {
+        heading: "Steps on BRS",
+        list: [
+          "Log in to eCitizen and open Business Registration Service (BRS).",
+          "Choose Companies Registry Services, then Make Application, then Private Limited Company.",
+          "Enter your proposed names and search whether they are available.",
+          "Fill in the CR1, CR2 and related forms: directors, shareholders, capital, secretary and registered address.",
+          "Download the generated forms, sign where needed, scan and upload them.",
+          "Submit and pay the fee shown. BRS lists KES 10,650 for a private limited company.",
+        ],
+      },
+      {
+        heading: "After incorporation",
+        paragraphs: [
+          "Download your Certificate of Incorporation. Apply for a company KRA PIN if you do not have one, get a county single business permit, and register for eTIMS if your business sells goods or services. Keep the company records and annual returns up to date.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-duplicate-logbook",
+    title: "How to Apply for a Duplicate e-Logbook on NTSA",
+    excerpt: "Lost or damaged your vehicle logbook? Apply for a duplicate e-logbook on the NTSA portal, pay the fee and download the new one.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-27",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Before you apply",
+        paragraphs: [
+          "Report the loss at a police station and get a police abstract. You will also need your national ID, the vehicle registration number and your eCitizen account. Check that the vehicle is linked to your account.",
+        ],
+      },
+      {
+        heading: "Steps on the NTSA portal",
+        list: [
+          "Log in to eCitizen and open the NTSA Service Portal (New).",
+          "Go to Motor Vehicle Services and choose Duplicate Logbook (duplicate e-logbook).",
+          "Select the vehicle and confirm its details.",
+          "Attach the police abstract and any other document asked for.",
+          "Pay the fee shown, submit and keep the application reference.",
+          "Download the new e-logbook from Application History after approval.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "If the vehicle is still under a bank loan or has another registered interest, NTSA may ask for a clearance from the lender. Print a copy of the new logbook and keep the digital one safe. Report any wrong details to NTSA before you use the document.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-change-vehicle-particulars-ntsa",
+    title: "How to Change Motor Vehicle Particulars on NTSA",
+    excerpt: "Changed your car engine, colour or body type? Apply for change of particulars on NTSA, book inspection and get an updated logbook.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-26",
+    readTime: "4 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "When you need this",
+        paragraphs: [
+          "Apply for change of particulars when a vehicle's engine, chassis, colour, body type or seating capacity changes, or when a conversion is done. NTSA usually requires an inspection before it updates the logbook.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Log in to eCitizen and open the NTSA Service Portal (New).",
+          "Go to Motor Vehicle Services, choose Change of Particulars and select the vehicle.",
+          "Fill in the new details and upload supporting documents, for example the new engine's records or a garage invoice.",
+          "Pay the fee shown and book an inspection if the portal asks for one.",
+          "Take the vehicle for inspection with the booking slip, logbook, ID and the documents.",
+          "After approval, download the updated e-logbook and check the changes.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Do not fit an engine or change the colour before you check what NTSA requires, because you may need proof of where the new parts came from. Keep all receipts. If the change makes your vehicle different from the insurance records, tell your insurer too.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-book-driving-test-ntsa",
+    title: "How to Book a Driving Test on eCitizen (NTSA)",
+    excerpt: "Book your driving test, pay the fee and know what to carry on the test day. A simple guide for learner drivers in Kenya.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-25",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "An eCitizen account linked to your national ID.",
+          "A driving school registered with NTSA, which usually helps you book.",
+          "Your learner's licence or driving school records, if you already have them.",
+          "The test fee shown on the portal.",
+        ],
+      },
+      {
+        heading: "Booking steps",
+        list: [
+          "Log in to eCitizen and open the NTSA Service Portal (New).",
+          "Go to Driving Licence services and choose Driving Test Application.",
+          "Pick the licence class you are testing for and fill in your details.",
+          "Pay the fee shown and book a date and test centre.",
+          "Download the booking slip and confirm the date with your driving school.",
+        ],
+      },
+      {
+        heading: "On test day",
+        paragraphs: [
+          "Carry your original national ID, the booking slip and payment receipt. Arrive early at the test centre. If you fail, the portal allows you to book another test after the waiting period shown. When you pass, apply for your smart driving licence on the same portal.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-first-smart-driving-licence",
+    title: "How to Apply for a Smart Driving Licence After Passing",
+    excerpt: "Passed your driving test? Apply for your smart driving licence on eCitizen, give biometrics and collect the card when NTSA sends an SMS.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-24",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Steps after you pass",
+        list: [
+          "Log in to eCitizen and open the NTSA Service Portal (New).",
+          "Choose Driving Licence, then Application for a Smart Driving Licence.",
+          "Confirm the class you passed and fill in the form.",
+          "Submit and pay the fee shown. NTSA lists KES 3,050 for the smart licence.",
+          "Visit the NTSA office or Huduma Centre indicated for biometrics and card processing, if asked.",
+          "Wait for the SMS and collect your card with your original national ID.",
+        ],
+      },
+      {
+        heading: "Documents to carry",
+        paragraphs: [
+          "Carry your national ID and the payment receipt. If you tested through a driving school, the school can confirm your test result is in the system. Check the details on the portal before you pay, because a wrong name or ID number causes long delays.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-renew-passport-kenya",
+    title: "How to Renew Your Kenyan Passport on eCitizen",
+    excerpt: "Renew an expired or nearly full passport through eCitizen Immigration Services. What to prepare, the steps, and how to book your appointment.",
+    category: "eCitizen",
+    date: "2026-11-23",
+    readTime: "4 min read",
+    accent: "from-navy-900 to-brand-800",
+    sections: [
+      {
+        heading: "What to prepare",
+        list: [
+          "Your current or old passport.",
+          "Your national ID and a copy.",
+          "Your birth certificate, where required.",
+          "Passport photos that meet the size and background rules.",
+          "Your eCitizen account and a payment method.",
+        ],
+      },
+      {
+        heading: "Apply and book",
+        list: [
+          "Log in to eCitizen and open Immigration Services.",
+          "Choose Passport Application and select renewal or replacement.",
+          "Fill in the form exactly as on your ID and old passport.",
+          "Upload the photo and documents, then pay the fee shown.",
+          "Download the application form and receipt, then book an appointment at an immigration office.",
+        ],
+      },
+      {
+        heading: "Appointment day and delays",
+        paragraphs: [
+          "Take the originals of your ID, old passport, birth certificate if needed, the printed form and the receipt. You will give fingerprints and a photo. Most delays come from name differences, unclear photos or unpaid fees. Track the application on eCitizen and wait for the collection SMS.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-child-passport-kenya",
+    title: "How to Apply for a Child's Passport in Kenya",
+    excerpt: "A child's passport is applied for through a parent's or guardian's eCitizen account. Here are the documents and steps you need.",
+    category: "eCitizen",
+    date: "2026-11-22",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Who applies",
+        paragraphs: [
+          "A parent or legal guardian applies for a child under 18 using their own eCitizen account. The child must be present when fingerprints and photos are taken if the child is old enough.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "The child's birth certificate.",
+          "The parent's or guardian's national ID and passport, if they have one.",
+          "The other parent's ID and consent, or a document explaining why they cannot consent.",
+          "Passport photos of the child that meet the stated rules.",
+          "Proof of guardianship if the applicant is not the parent.",
+        ],
+      },
+      {
+        heading: "Steps",
+        paragraphs: [
+          "Log in to eCitizen, open Immigration Services, choose Passport Application and the child option. Fill in the child's details as on the birth certificate, upload the documents and photos, pay the fee shown, then book an appointment. Carry all original documents to the immigration office. If the parents' names differ between the birth certificate and the IDs, fix that first.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-do-land-search-ardhisasa",
+    title: "How to Do an Official Land Search on Ardhisasa",
+    excerpt: "Before you buy land, check who owns it. Apply for an official land search on Ardhisasa and read the result. Here are the steps.",
+    category: "Business",
+    date: "2026-11-21",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why do a land search",
+        paragraphs: [
+          "A land search shows the registered owner, the title number, any charges or loans on the land and any cautions. Do it before you pay a deposit or sign an agreement. For some areas, searches are done on Ardhisasa; for others, use the Lands office or the online lands portal.",
+        ],
+      },
+      {
+        heading: "Steps on Ardhisasa",
+        list: [
+          "Open ardhisasa.lands.go.ke and create an account using your ID and phone number.",
+          "Verify your account with the code sent to you.",
+          "Open the land search service and enter the title number or parcel details.",
+          "Pay the search fee shown and submit the application.",
+          "Download the official search result when it is ready. Keep the PDF and check the date.",
+        ],
+      },
+      {
+        heading: "Read the result carefully",
+        paragraphs: [
+          "Confirm the owner's name matches the seller's ID. Look for charges, cautions or court orders. A search does not prove the seller's signature or that the land is free of family disputes. For a major purchase, ask a lawyer to review the search and the sale agreement.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-vehicle-sale-agreement",
+    title: "How to Write a Motor Vehicle Sale Agreement in Kenya",
+    excerpt: "NTSA does not provide a sale agreement template. Here is what your contract must include to protect both buyer and seller.",
+    category: "NTSA & Vehicles",
+    date: "2026-11-20",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What to include",
+        list: [
+          "Date of the agreement and the agreed sale price.",
+          "Vehicle details: registration number, make, model, year, colour, chassis number and engine number.",
+          "Full names, ID numbers, phone numbers and KRA PINs of buyer and seller.",
+          "Payment terms: deposit, balance and the date it is due.",
+          "When the vehicle and logbook will be handed over.",
+          "Who pays the NTSA transfer and inspection fees.",
+          "A statement that the seller owns the vehicle and that it has no loan or dispute.",
+          "Signatures of both parties and a witness for each.",
+        ],
+      },
+      {
+        heading: "What to do after signing",
+        paragraphs: [
+          "Make two original copies for buyer and seller. The seller starts the transfer on the NTSA portal and the buyer accepts it. Give the buyer the logbook only when the transfer is done. Keep the receipt and a copy of the agreement safe.",
+        ],
+      },
+      {
+        heading: "Need one typed for you?",
+        paragraphs: [
+          "Send us a WhatsApp message with the vehicle and buyer details and we can prepare a clean sale agreement, print it, and help you start the NTSA transfer. A lawyer can also review it for large purchases.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-book-huduma-appointment",
+    title: "How to Book a Huduma Centre Appointment Online",
+    excerpt: "Skip the long queue. Book a Huduma Centre appointment online for the service you need and arrive prepared.",
+    category: "eCitizen",
+    date: "2026-11-19",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "How to book",
+        list: [
+          "Open appointment.hudumakenya.go.ke on your phone or computer.",
+          "Choose the service you need, for example ID replacement, passport or police clearance.",
+          "Pick your nearest Huduma Centre and an available date and time.",
+          "Enter your name, ID number and phone number, then confirm the booking.",
+          "Save or print the confirmation message and take it with you.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        paragraphs: [
+          "Carry your original ID, the booking confirmation, the relevant documents and the payment receipt if you already paid online. Arrive about 15 minutes early. Some services allow walk-ins, but booked clients are served ahead of the queue.",
+        ],
+      },
+      {
+        heading: "If slots are full",
+        paragraphs: [
+          "Check again later or try another nearby Huduma Centre. For simple services like KRA returns or copies, our cyber team can help you online without a visit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-county-business-permit",
+    title: "How to Apply for a County Single Business Permit",
+    excerpt: "Every business in Kenya needs a county single business permit. Here is how to apply, what to carry and what happens after you pay.",
+    category: "Business",
+    date: "2026-11-18",
+    readTime: "4 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "When you need one",
+        paragraphs: [
+          "Every county requires a person or company running a business in its area to have a single business permit. You apply to the county government where the business is located, not where you live.",
+        ],
+      },
+      {
+        heading: "Common steps",
+        list: [
+          "Find your county's revenue portal or e-payment system.",
+          "Create an account and enter the business name, registration details and physical address.",
+          "Describe the type of business, its size and the number of employees, because the fee depends on these.",
+          "Upload your business registration certificate, KRA PIN, ID and the lease or ownership proof for the premises.",
+          "Pay the assessment on the county payment channel shown.",
+          "Download the permit and print it for display in your premises.",
+        ],
+      },
+      {
+        heading: "Important tips",
+        paragraphs: [
+          "Fees, portal links and requirements differ from county to county, and permits are usually renewed every year. Payments should go only to the official county paybill or portal. Ask for a receipt, and check whether your trade needs extra licences such as health, liquor or fire certificates.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-mpesa-mini-statement",
+    title: "How to Get an M-Pesa Mini Statement by SMS",
+    excerpt: "Need your last few M-Pesa transactions fast? Use the mini statement service and get the details by SMS. Here is how.",
+    category: "M-Pesa & Money",
+    date: "2026-11-17",
+    readTime: "3 min read",
+    accent: "from-emerald-600 to-brand-700",
+    sections: [
+      {
+        heading: "Mini statement or full statement?",
+        paragraphs: [
+          "A mini statement shows only your recent transactions and comes by SMS. A full statement shows a longer period as a PDF sent to your email. For a bank loan or visa, ask for the full statement.",
+        ],
+      },
+      {
+        heading: "Get the mini statement",
+        list: [
+          "Open the M-Pesa menu on your Safaricom line.",
+          "Choose My Account, then M-Pesa Statement (or Mini Statement).",
+          "Select Mini Statement.",
+          "Enter your M-Pesa PIN and confirm. The last transactions arrive by SMS.",
+        ],
+      },
+      {
+        heading: "For a full statement",
+        paragraphs: [
+          "Dial *334#, choose My Account, M-Pesa Statement, Request Statement. Pick the period, enter the email twice and use your M-Pesa PIN. The PDF is emailed with a code. See our separate guide on how to request an M-Pesa statement for full details.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-etims-small-business",
+    title: "How to Register for eTIMS as a Small Business",
+    excerpt: "KRA requires many businesses to issue electronic tax invoices with eTIMS. Here is what eTIMS is and how to get started on iTax.",
+    category: "KRA & Tax",
+    date: "2026-11-16",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What is eTIMS?",
+        paragraphs: [
+          "eTIMS is KRA's electronic Tax Invoice Management System. It lets a business create and send invoices that are recorded with KRA. It is part of the move to stop fake invoices and to make tax filing simpler.",
+        ],
+      },
+      {
+        heading: "Who should onboard",
+        paragraphs: [
+          "Businesses that invoice for goods and services are expected to onboard under KRA rules, and many need eTIMS compliance to get a Tax Compliance Certificate. Small businesses can use the free Online Portal or the mobile app, while larger businesses may link their billing system.",
+        ],
+      },
+      {
+        heading: "General steps",
+        list: [
+          "Log in to your business iTax account with your PIN and password.",
+          "Open the eTIMS section and choose the onboarding option that fits your business.",
+          "Confirm your business details, location and contact information.",
+          "Choose the eTIMS channel: online portal, mobile app or integrated system.",
+          "Log in to the eTIMS portal or app and create your first invoice to test it.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Keep your PIN, password and eTIMS login safe. Train whoever does your billing so every sale is invoiced. KRA updates eTIMS rules and deadlines, so confirm the current requirements on kra.go.ke or ask us for help.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-make-affidavit-kenya",
+    title: "How to Make an Affidavit in Kenya",
+    excerpt: "An affidavit is a written statement you swear is true. Learn what it is used for, what to write, and where to sign it in front of a Commissioner for Oaths.",
+    category: "DCI & Police",
+    date: "2026-11-15",
+    readTime: "3 min read",
+    accent: "from-navy-900 to-brand-700",
+    sections: [
+      {
+        heading: "What an affidavit is used for",
+        paragraphs: [
+          "People use affidavits for name differences on certificates, lost documents, change of name, consent for a child to travel, and confirming facts in a legal matter. The statement is signed in front of a Commissioner for Oaths or a magistrate, so it has legal weight.",
+        ],
+      },
+      {
+        heading: "How to make one",
+        list: [
+          "Write the facts clearly, in short numbered paragraphs. Use full names, dates, ID numbers and places.",
+          "Give the affidavit a title, for example Affidavit of Name Variation, and state who you are and your ID number.",
+          "Include a declaration that the facts are true to the best of your knowledge.",
+          "Print it and take it, with your original national ID, to a Commissioner for Oaths (usually a lawyer), a magistrate or another authorised officer.",
+          "Sign it in their presence. They stamp and sign it. Keep a certified copy or two.",
+        ],
+      },
+      {
+        heading: "Important warnings",
+        paragraphs: [
+          "Never swear to something you know is false; that is a criminal offence. Do not sign before you reach the Commissioner for Oaths. If a bank, school or government office asked for the affidavit, ask them the exact wording they need before you print it.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
