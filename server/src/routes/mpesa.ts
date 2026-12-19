@@ -24,9 +24,17 @@ function normalizePhone(phone: string) {
   return digits;
 }
 
-function isPaidStatus(data: any) {
+// PayHero sets success:true for the API call itself, even while a payment is queued.
+// Only the status field says whether the customer paid. Status values: QUEUED, SUCCESS, FAILED.
+function payheroState(data: any) {
   const s = String(data?.status || data?.response?.Status || "").toUpperCase();
-  return data?.success === true || s === "SUCCESS" || s === "SUCCESSFUL";
+  if (s === "SUCCESS" || s === "SUCCESSFUL") return "paid";
+  if (s === "FAILED" || s === "CANCELLED" || s === "CANCELED") return "failed";
+  return "pending";
+}
+
+function payheroReceipt(data: any) {
+  return String(data?.provider_reference || data?.payment_reference || data?.receipt || "").trim();
 }
 
 async function payheroStatus(reference: string) {
@@ -46,7 +54,7 @@ router.post("/callback", async (req, res) => {
     const r = body.response || body;
     const orderRef = String(r.ExternalReference || r.User_Reference || body.external_reference || "").trim().toUpperCase();
     const transRef = String(r.Transaction_Reference || body.reference || r.CheckoutRequestID || "").trim();
-    const receipt = String(r.MPESA_Reference || r.MpesaReceiptNumber || "").trim();
+    const receipt = String(r.provider_reference || r.MPESA_Reference || r.MpesaReceiptNumber || r.payment_reference || "").trim();
     const callbackOk =
       body.status === true &&
       (r.ResultCode === undefined || Number(r.ResultCode) === 0) &&
@@ -63,9 +71,9 @@ router.post("/callback", async (req, res) => {
           for (const ref of [transRef, order.payment_ref].filter(Boolean)) {
             try {
               const st = await payheroStatus(String(ref));
-              if (isPaidStatus(st)) {
+              if (payheroState(st) === "paid") {
                 verified = true;
-                verifiedReceipt = receipt || st.payment_reference || st.receipt || "";
+                verifiedReceipt = payheroReceipt(st) || receipt || "";
                 break;
               }
             } catch (e: any) {
@@ -150,11 +158,12 @@ router.get("/status/:ref", async (req, res) => {
     if (order.status === "pending" && order.payment_ref && process.env.PAYHERO_USERNAME && process.env.PAYHERO_PASSWORD) {
       try {
         const st = await payheroStatus(String(order.payment_ref));
-        if (isPaidStatus(st)) {
-          const receipt = st.payment_reference || st.receipt || order.payment_ref;
+        const state = payheroState(st);
+        if (state === "paid") {
+          const receipt = payheroReceipt(st) || order.payment_ref;
           await run("UPDATE orders SET status = 'paid', payment_ref = ? WHERE id = ?", [receipt, order.id]);
           order = { ...order, status: "paid", payment_ref: receipt };
-        } else if (String(st.status || "").toUpperCase() === "FAILED") {
+        } else if (state === "failed") {
           await run("UPDATE orders SET status = 'payment_failed' WHERE id = ? AND status = 'pending'", [order.id]);
           order = { ...order, status: "payment_failed" };
         }
