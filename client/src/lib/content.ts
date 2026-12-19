@@ -1931,6 +1931,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What hosting does",
         paragraphs: [
           "Hosting is the space and server where your website files live. A slow or unreliable host makes your website load slowly, which can lose customers and hurt your Google ranking.",
+        ],
       },
       {
         heading: "What to check before you pay",
