@@ -11,46 +11,51 @@ const inflight = new Map<string, Promise<Buffer>>();
 
 const router = Router();
 
-function isAllowed(u: URL) {
-  return (u.hostname === "sky-coder.com" || u.hostname === "www.sky-coder.com") && u.pathname.startsWith("/wp-content/uploads/");
+function upstreamUrl(relPath: string): URL | null {
+  const clean = String(relPath || "").replace(/^\/+/, "");
+  if (!clean || clean.includes("..") || !/^[A-Za-z0-9_\-./]+$/.test(clean)) return null;
+  if (!/\.(jpe?g|png|webp|gif|avif)$/i.test(clean)) return null;
+  return new URL("https://sky-coder.com/wp-content/uploads/" + clean);
 }
 
-router.get("/", async (req, res) => {
-  try {
-    const raw = String(req.query.url || "");
-    let u: URL;
-    try { u = new URL(raw); } catch { return res.status(400).json({ error: "Bad image URL" }); }
-    if (u.protocol !== "https:" || !isAllowed(u)) return res.status(400).json({ error: "Image host not allowed" });
+async function serveImage(u: URL, res: any) {
+  const extMatch = u.pathname.match(/\.(jpe?g|png|webp|gif|avif)$/i);
+  const ext = (extMatch ? extMatch[1] : "jpg").toLowerCase().replace("jpeg", "jpg");
+  const hash = crypto.createHash("sha1").update(u.href).digest("hex");
+  const file = path.join(CACHE_DIR, `${hash}.${ext}`);
 
-    const extMatch = u.pathname.match(/\.(jpe?g|png|webp|gif|avif)$/i);
-    const ext = (extMatch ? extMatch[1] : "jpg").toLowerCase().replace("jpeg", "jpg");
-    const hash = crypto.createHash("sha1").update(u.href).digest("hex");
-    const file = path.join(CACHE_DIR, `${hash}.${ext}`);
-
-    if (fs.existsSync(file)) {
-      res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
-      return res.sendFile(file);
-    }
-
-    let pending = inflight.get(hash);
-    if (!pending) {
-      pending = (async () => {
-        const r = await fetch(u.href, { headers: { "User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/jpeg,*/*" }, signal: AbortSignal.timeout(25000) });
-        if (!r.ok) throw new Error("Upstream HTTP " + r.status);
-        const type = r.headers.get("content-type") || "";
-        if (!type.startsWith("image/")) throw new Error("Not an image");
-        const buf = Buffer.from(await r.arrayBuffer());
-        if (buf.length < 200 || buf.length > 15 * 1024 * 1024) throw new Error("Bad image size");
-        fs.mkdirSync(CACHE_DIR, { recursive: true });
-        fs.writeFileSync(file, buf);
-        return buf;
-      })().finally(() => inflight.delete(hash));
-      inflight.set(hash, pending);
-    }
-    const buf = await pending;
-    res.setHeader("Content-Type", `image/${ext === "jpg" ? "jpeg" : ext}`);
+  if (fs.existsSync(file)) {
     res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
-    res.send(buf);
+    return res.sendFile(file);
+  }
+
+  let pending = inflight.get(hash);
+  if (!pending) {
+    pending = (async () => {
+      const r = await fetch(u.href, { headers: { "User-Agent": UA, "Accept": "image/avif,image/webp,image/png,image/jpeg,*/*" }, signal: AbortSignal.timeout(25000) });
+      if (!r.ok) throw new Error("Upstream HTTP " + r.status);
+      const type = r.headers.get("content-type") || "";
+      if (!type.startsWith("image/")) throw new Error("Not an image");
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length < 200 || buf.length > 15 * 1024 * 1024) throw new Error("Bad image size");
+      fs.mkdirSync(CACHE_DIR, { recursive: true });
+      fs.writeFileSync(file, buf);
+      return buf;
+    })().finally(() => inflight.delete(hash));
+    inflight.set(hash, pending);
+  }
+  const buf = await pending;
+  res.setHeader("Content-Type", `image/${ext === "jpg" ? "jpeg" : ext}`);
+  res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+  res.send(buf);
+}
+
+// /api/img/2024/08/file.jpg
+router.get("/*", async (req, res) => {
+  try {
+    const u = upstreamUrl(req.path);
+    if (!u) return res.status(400).json({ error: "Bad image path" });
+    await serveImage(u, res);
   } catch (e: any) {
     res.status(502).json({ error: e?.message || "Image fetch failed" });
   }

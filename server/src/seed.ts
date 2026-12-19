@@ -2,11 +2,24 @@ import dotenv from "dotenv";
 import fs from "fs";
 import path from "path";
 import bcrypt from "bcryptjs";
+import { fileURLToPath } from "url";
 import { pool } from "./db.js";
 
-dotenv.config();
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+for (const p of [
+  path.resolve(__dirname, "..", ".env"),
+  path.resolve(process.cwd(), "server", ".env"),
+  path.resolve(process.cwd(), ".env"),
+]) {
+  if (fs.existsSync(p)) {
+    dotenv.config({ path: p });
+    break;
+  }
+}
 
-const ROOT = path.resolve(process.cwd(), "..");
+const ROOT = [path.resolve(process.cwd(), ".."), process.cwd()].find((d) =>
+  fs.existsSync(path.join(d, "database", "seed_products.json"))
+) || path.resolve(process.cwd(), "..");
 
 // Strict helpers: seed must not hide database errors.
 async function exec(sql: string, params: any[] = []): Promise<any> {

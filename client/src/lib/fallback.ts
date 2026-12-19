@@ -4,7 +4,16 @@ import productsSeed from "@/data/products.json";
 import hostingSeed from "@/data/hosting.json";
 import domainsSeed from "@/data/domains.json";
 
-const addIds = (items: any[]) => items.map((item, index) => ({ ...item, id: item.id ?? index + 1 }));
+const addIds = (items: any[]) =>
+  items.map((item, index) => {
+    const clean = { ...item };
+    delete clean.source_url;
+    if (typeof clean.image_url === "string") {
+      const m = clean.image_url.match(/\/wp-content\/uploads\/(.+)$/);
+      if (m) clean.image_url = `/api/img/${m[1]}`;
+    }
+    return { ...clean, id: item.id ?? index + 1 };
+  });
 
 export const fallbackServices: any[] = addIds(servicesSeed as any[]);
 export const fallbackCyber: any[] = addIds(cyberSeed as any[]);

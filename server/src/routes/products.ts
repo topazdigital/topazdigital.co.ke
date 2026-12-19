@@ -29,6 +29,17 @@ function loadCatalog(): any[] {
   }
   return catalogCache!;
 }
+// Never expose where a product was sourced from.
+function publicProduct(p: any) {
+  if (!p) return p;
+  const copy = { ...p };
+  delete copy.source_url;
+  if (typeof copy.image_url === "string") {
+    const m = copy.image_url.match(/\/wp-content\/uploads\/(.+)$/);
+    if (m) copy.image_url = `/api/img/${m[1]}`;
+  }
+  return copy;
+}
 function catalogCounts(items: any[]) {
   const counts: Record<string, number> = {};
   for (const p of items) counts[p.category] = (counts[p.category] || 0) + 1;
@@ -48,7 +59,7 @@ function catalogList(opts: { category?: string; subcategory?: string; featured?:
     .reverse();
   const offset = (opts.page - 1) * opts.limit;
   return {
-    items: filtered.slice(offset, offset + opts.limit),
+    items: filtered.slice(offset, offset + opts.limit).map(publicProduct),
     total: filtered.length,
     page: opts.page,
     limit: opts.limit,
@@ -142,7 +153,7 @@ router.get("/", async (req, res) => {
     const countByCat = await query("SELECT category, COUNT(*) c FROM products GROUP BY category");
     const counts: Record<string, number> = {};
     for (const r of countByCat) counts[r.category] = Number(r?.c || 0);
-    res.json({ items: rows, total: dbTotal, page, limit, counts });
+    res.json({ items: rows.map(publicProduct), total: dbTotal, page, limit, counts });
   } catch (e: any) {
     res.status(500).json({ error: e.message });
   }
@@ -151,10 +162,10 @@ router.get("/", async (req, res) => {
 router.get("/:slug", async (req, res) => {
   try {
     const rows = await query("SELECT * FROM products WHERE slug = ?", [req.params.slug]);
-    if (rows.length) return res.json(rows[0]);
+    if (rows.length) return res.json(publicProduct(rows[0]));
     const fallback = loadCatalog().find((p: any) => p.slug === req.params.slug);
     if (!fallback) return res.status(404).json({ error: "Not found" });
-    res.json(fallback);
+    res.json(publicProduct(fallback));
   } catch (e: any) {
     res.status(500).json({ error: e.message });
   }

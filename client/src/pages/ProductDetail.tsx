@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, Download, ExternalLink, LifeBuoy, MessageCircle, ShieldCheck, ShoppingCart } from "lucide-react";
+import { ArrowLeft, ArrowRight, ArrowUpRight, Check, CheckCircle2, Download, LifeBuoy, MessageCircle, ShieldCheck, ShoppingCart } from "lucide-react";
 import { productsApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
@@ -19,7 +19,7 @@ const included = [
 
 const steps = [
   { no: "01", title: "Pick your product", desc: "Check the details on this page and make sure it fits your project." },
-  { no: "02", title: "Buy securely", desc: "Click “Buy Now” to complete your purchase on the secure product page." },
+  { no: "02", title: "Buy securely", desc: "Add the product to your cart and check out securely on our cart page." },
   { no: "03", title: "Download & build", desc: "Get your files right away. Need help installing? Just ask us." },
 ];
 
@@ -109,14 +109,14 @@ export default function ProductDetail() {
         title={`${p.title} | Topaz Digital Shop`}
         description={(p.description || p.title).slice(0, 160)}
         keywords={`${p.title}, ${p.category}, WordPress, plugin, theme, script, Topaz Digital`}
-        image={p.image_url || undefined}
+        image={p.image_url ? `https://topazdigital.co.ke${productImage(p.image_url)}` : undefined}
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "Product",
           name: p.title,
           description: (p.description || p.title || "").slice(0, 300),
           category: categoryLabel,
-          ...(p.image_url ? { image: [p.image_url] } : {}),
+          ...(p.image_url ? { image: [`https://topazdigital.co.ke${productImage(p.image_url)}`] } : {}),
           offers: {
             "@type": "Offer",
             priceCurrency: "USD",
@@ -216,9 +216,6 @@ export default function ProductDetail() {
                 <button type="button" onClick={addToCart} className="btn-primary mt-4 w-full">
                   {added ? <><Check size={16} /> Added to Cart</> : <><ShoppingCart size={16} /> Add to Cart</>}
                 </button>
-                {p.source_url && (
-                  <a href={p.source_url} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full">Buy from Partner <ExternalLink size={15} /></a>
-                )}
                 <a href={waQuestion} target="_blank" rel="noopener noreferrer" className="btn-secondary mt-3 w-full"><MessageCircle size={15} /> Ask on WhatsApp</a>
                 <Link to="/cart" className="btn-ghost mt-3 w-full !justify-center !text-xs">View cart <ArrowRight size={14} /></Link>
                 <ul className="mt-5 space-y-2.5 text-xs font-medium text-navy-600">

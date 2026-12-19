@@ -1,7 +1,21 @@
 import mysql from "mysql2/promise";
 import dotenv from "dotenv";
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
 
-dotenv.config();
+// Load server/.env even when the process starts from the repo root (e.g. PM2).
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+for (const p of [
+  path.resolve(__dirname, "..", ".env"),
+  path.resolve(process.cwd(), "server", ".env"),
+  path.resolve(process.cwd(), ".env"),
+]) {
+  if (fs.existsSync(p)) {
+    dotenv.config({ path: p });
+    break;
+  }
+}
 
 export const pool = mysql.createPool({
   host: process.env.DB_HOST || "localhost",
