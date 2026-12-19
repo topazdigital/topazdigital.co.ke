@@ -1,6 +1,60 @@
 import { Router } from "express";
+import fs from "fs";
+import path from "path";
+import { fileURLToPath } from "url";
 import { query, run } from "../db.js";
 import { authMiddleware, AuthRequest } from "../middleware/auth.js";
+
+// In-memory copy of the scraped catalog. Used only when the database has no
+// products (for example before seeding), so the shop always shows the full list.
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+let catalogCache: any[] | null = null;
+function loadCatalog(): any[] {
+  if (catalogCache) return catalogCache;
+  const candidates = [
+    path.resolve(process.cwd(), "database", "seed_products.json"),
+    path.resolve(process.cwd(), "..", "database", "seed_products.json"),
+    path.resolve(__dirname, "..", "..", "..", "database", "seed_products.json"),
+  ];
+  catalogCache = [];
+  for (const p of candidates) {
+    try {
+      if (fs.existsSync(p)) {
+        catalogCache = JSON.parse(fs.readFileSync(p, "utf8"));
+        break;
+      }
+    } catch (e: any) {
+      console.error("Catalog load error:", e?.message || e);
+    }
+  }
+  return catalogCache!;
+}
+function catalogCounts(items: any[]) {
+  const counts: Record<string, number> = {};
+  for (const p of items) counts[p.category] = (counts[p.category] || 0) + 1;
+  return counts;
+}
+function catalogList(opts: { category?: string; subcategory?: string; featured?: string; q?: string; page: number; limit: number }) {
+  const all = loadCatalog();
+  const needle = opts.q ? String(opts.q).toLowerCase() : "";
+  const filtered = all
+    .filter((p: any) => {
+      if (opts.category && p.category !== opts.category) return false;
+      if (opts.subcategory && p.subcategory !== opts.subcategory) return false;
+      if (opts.featured === "1" && !p.featured) return false;
+      if (needle && !`${p.title || ""} ${p.description || ""}`.toLowerCase().includes(needle)) return false;
+      return true;
+    })
+    .reverse();
+  const offset = (opts.page - 1) * opts.limit;
+  return {
+    items: filtered.slice(offset, offset + opts.limit),
+    total: filtered.length,
+    page: opts.page,
+    limit: opts.limit,
+    counts: catalogCounts(all),
+  };
+}
 
 function slugify(s: string) {
   return String(s || "").toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 180);
@@ -81,10 +135,14 @@ router.get("/", async (req, res) => {
       "SELECT COUNT(*) c FROM products" + (where.length ? " WHERE " + where.join(" AND ") : ""),
       params.slice(0, params.length - 2)
     );
+    const dbTotal = countRows.length ? Number(countRows[0]?.c || 0) : null;
+    if (dbTotal === null || (dbTotal === 0 && !category && !subcategory && !q && featured !== "1")) {
+      return res.json(catalogList({ category, subcategory, featured, q, page, limit }));
+    }
     const countByCat = await query("SELECT category, COUNT(*) c FROM products GROUP BY category");
     const counts: Record<string, number> = {};
-    for (const r of countByCat) counts[r.category] = Number(r.c);
-    res.json({ items: rows, total: Number(countRows[0].c), page, limit, counts });
+    for (const r of countByCat) counts[r.category] = Number(r?.c || 0);
+    res.json({ items: rows, total: dbTotal, page, limit, counts });
   } catch (e: any) {
     res.status(500).json({ error: e.message });
   }
@@ -93,8 +151,10 @@ router.get("/", async (req, res) => {
 router.get("/:slug", async (req, res) => {
   try {
     const rows = await query("SELECT * FROM products WHERE slug = ?", [req.params.slug]);
-    if (!rows.length) return res.status(404).json({ error: "Not found" });
-    res.json(rows[0]);
+    if (rows.length) return res.json(rows[0]);
+    const fallback = loadCatalog().find((p: any) => p.slug === req.params.slug);
+    if (!fallback) return res.status(404).json({ error: "Not found" });
+    res.json(fallback);
   } catch (e: any) {
     res.status(500).json({ error: e.message });
   }

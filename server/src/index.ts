@@ -44,6 +44,16 @@ app.use("/api", (req, res, next) => (req.path.startsWith("/img") ? next() : limi
 
 app.get("/api/health", (_req, res) => res.json({ ok: true, service: "topaz-digital" }));
 
+// Quick database check. Shows the real MySQL error instead of an empty list.
+app.get("/api/health/db", async (_req, res) => {
+  try {
+    const [rows] = await pool.query("SELECT DATABASE() AS db, (SELECT COUNT(*) FROM products) AS products");
+    res.json({ ok: true, ...(rows as any)[0] });
+  } catch (e: any) {
+    res.status(500).json({ ok: false, error: e?.message || "DB error" });
+  }
+});
+
 app.use("/api/auth", authRoutes);
 app.use("/api/services", servicesRoutes);
 app.use("/api/cyber", cyberRoutes);
