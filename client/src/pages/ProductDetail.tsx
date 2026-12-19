@@ -8,6 +8,7 @@ import CtaBanner from "@/components/CtaBanner";
 import { fallbackProducts, getFallbackProduct } from "@/lib/fallback";
 import { useCart } from "@/lib/cart";
 import { waLink } from "@/lib/site";
+import { productImage } from "@/lib/image";
 
 const included = [
   "Instant download after your purchase is confirmed",
@@ -28,11 +29,20 @@ export default function ProductDetail() {
   const { add } = useCart();
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
+  const [related, setRelated] = useState<any[]>(fallbackProducts.filter((x) => x.slug !== slug && x.image_url).slice(0, 4));
 
   useEffect(() => {
     setP(getFallbackProduct(slug) || null);
     if (slug) productsApi.get(slug).then((d) => { if (d) setP(d); }).catch(() => {});
   }, [slug]);
+
+  useEffect(() => {
+    if (!p?.category || !p?.slug) return;
+    productsApi.list({ category: p.category, limit: 6 }).then((d: any) => {
+      const list = (d?.items || []).filter((x: any) => x.slug !== p.slug && x.image_url).slice(0, 4);
+      if (list.length) setRelated(list);
+    }).catch(() => {});
+  }, [p?.category, p?.slug]);
 
   if (!p) {
     return (
@@ -47,7 +57,6 @@ export default function ProductDetail() {
     );
   }
 
-  const related = fallbackProducts.filter((x) => x.slug !== p.slug && x.category === p.category && x.image_url).slice(0, 4);
   const categoryLabel = String(p.category || "Digital product").replace("-", " ");
 
   const addToCart = () => {
@@ -64,7 +73,7 @@ export default function ProductDetail() {
       <div className="relative overflow-hidden rounded-[2rem] border-[6px] border-white bg-white shadow-soft">
         <div className="aspect-[16/11] overflow-hidden bg-brand-50">
           {p.image_url ? (
-            <img src={p.image_url} alt={p.title} className="h-full w-full object-cover" width={1184} height={880} />
+            <img src={productImage(p.image_url)} alt={p.title} className="h-full w-full object-cover" width={1184} height={880} />
           ) : (
             <div className="flex h-full w-full items-center justify-center text-brand-300"><Download size={48} /></div>
           )}
@@ -238,7 +247,7 @@ export default function ProductDetail() {
               {related.map((r) => (
                 <Link key={r.id || r.slug} to={`/shop/${r.slug}`} className="card card-hover group overflow-hidden">
                   <div className="aspect-[16/10] overflow-hidden bg-brand-50">
-                    <img src={r.image_url} alt={r.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+                    <img src={productImage(r.image_url)} alt={r.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
                   </div>
                   <div className="p-4">
                     <h3 className="line-clamp-2 min-h-[2.5rem] text-[13px] font-extrabold leading-snug text-navy-950 group-hover:text-brand-700">{r.title}</h3>

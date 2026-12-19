@@ -24,6 +24,7 @@ import applicationsRoutes from "./routes/applications.js";
 import mpesaRoutes from "./routes/mpesa.js";
 import trackRoutes from "./routes/track.js";
 import blogsRoutes from "./routes/blogs.js";
+import imageRoutes from "./routes/images.js";
 
 dotenv.config();
 
@@ -35,8 +36,11 @@ app.use(cors({ origin: process.env.CLIENT_ORIGIN || "*", credentials: true }));
 app.use(express.json({ limit: "10mb" }));
 app.use(express.urlencoded({ extended: true }));
 
+// Product image cache (before the rate limiter so image grids load freely)
+app.use("/api/img", imageRoutes);
+
 const limiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 300 });
-app.use("/api", limiter);
+app.use("/api", (req, res, next) => (req.path.startsWith("/img") ? next() : limiter(req, res, next)));
 
 app.get("/api/health", (_req, res) => res.json({ ok: true, service: "topaz-digital" }));
 

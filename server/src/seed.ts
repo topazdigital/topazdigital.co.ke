@@ -88,11 +88,20 @@ async function main() {
   const prodPath = path.join(ROOT, "database", "seed_products.json");
   if (fs.existsSync(prodPath)) {
     const products = JSON.parse(fs.readFileSync(prodPath, "utf8"));
-    for (const p of products) {
+    // Batch inserts so a catalog of thousands of products seeds quickly.
+    const BATCH = 200;
+    for (let i = 0; i < products.length; i += BATCH) {
+      const chunk = products.slice(i, i + BATCH);
+      const values: any[] = [];
+      const placeholders = chunk.map((p: any) => {
+        values.push(p.slug, String(p.title || "").slice(0, 250), p.category || "scripts", p.subcategory || "", p.description || "", p.price || 0, p.original_price || 0, String(p.image_url || "").slice(0, 500), String(p.source_url || "").slice(0, 500), p.featured ? 1 : 0);
+        return "(?,?,?,?,?,?,?,?,?,?)";
+      }).join(",");
       await run(
-        "INSERT INTO products (slug,title,category,subcategory,description,price,original_price,image_url,source_url,featured) VALUES (?,?,?,?,?,?,?,?,?,?) ON DUPLICATE KEY UPDATE title=VALUES(title)",
-        [p.slug, p.title, p.category, p.subcategory || "", p.description || "", p.price, p.original_price || 0, p.image_url || "", p.source_url || "", p.featured ? 1 : 0]
+        `INSERT INTO products (slug,title,category,subcategory,description,price,original_price,image_url,source_url,featured) VALUES ${placeholders} ON DUPLICATE KEY UPDATE title=VALUES(title), category=VALUES(category), subcategory=VALUES(subcategory), description=VALUES(description), price=VALUES(price), original_price=VALUES(original_price), image_url=VALUES(image_url), source_url=VALUES(source_url)`,
+        values
       );
+      if ((i / BATCH) % 10 === 0) console.log(`Products seeded: ${Math.min(i + BATCH, products.length)}/${products.length}`);
     }
     console.log("Products seeded:", products.length);
   } else {

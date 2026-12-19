@@ -81,7 +81,10 @@ router.get("/", async (req, res) => {
       "SELECT COUNT(*) c FROM products" + (where.length ? " WHERE " + where.join(" AND ") : ""),
       params.slice(0, params.length - 2)
     );
-    res.json({ items: rows, total: Number(countRows[0].c), page, limit });
+    const countByCat = await query("SELECT category, COUNT(*) c FROM products GROUP BY category");
+    const counts: Record<string, number> = {};
+    for (const r of countByCat) counts[r.category] = Number(r.c);
+    res.json({ items: rows, total: Number(countRows[0].c), page, limit, counts });
   } catch (e: any) {
     res.status(500).json({ error: e.message });
   }

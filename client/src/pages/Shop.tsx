@@ -9,6 +9,7 @@ import { Squiggle } from "@/components/Brand";
 import { fallbackProducts } from "@/lib/fallback";
 import { useCart } from "@/lib/cart";
 import { usdToKes } from "@/lib/site";
+import { productImage } from "@/lib/image";
 
 const PAGE_SIZE = 12;
 
@@ -22,8 +23,9 @@ const cats = [
   { v: "game", l: "Games" },
 ];
 
-function ShopVisual() {
+function ShopVisual({ total }: { total: number }) {
   const preview = fallbackProducts.filter((p) => p.image_url).slice(0, 3);
+  const label = `${(total > 0 ? total : 22700).toLocaleString()}+`;
   return (
     <div className="relative mx-auto w-full max-w-md">
       <div className="absolute -inset-4 rotate-2 rounded-[2.75rem] bg-gradient-to-br from-brand-100 via-white to-topaz-100" aria-hidden="true" />
@@ -36,14 +38,14 @@ function ShopVisual() {
               <p className="text-[10px] font-medium text-navy-500">Ready-made digital products</p>
             </div>
           </div>
-          <span className="rounded-full bg-brand-50 px-3 py-1 text-[10px] font-extrabold text-brand-700">90+ items</span>
+          <span className="rounded-full bg-brand-50 px-3 py-1 text-[10px] font-extrabold text-brand-700">{label} items</span>
         </div>
 
         <div className="grid grid-cols-2 gap-3">
           <div className="col-span-2 overflow-hidden rounded-2xl border border-navy-100 bg-[#f8faff]">
             <div className="aspect-[16/8] overflow-hidden bg-brand-100">
               {preview[0]?.image_url && (
-                <img src={preview[0].image_url} alt="" className="h-full w-full object-cover" loading="lazy" />
+                <img src={productImage(preview[0].image_url)} alt="" className="h-full w-full object-cover" loading="lazy" />
               )}
             </div>
             <div className="flex items-center justify-between gap-2 p-3">
@@ -56,7 +58,7 @@ function ShopVisual() {
           </div>
           <div className="rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5">
             <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-50 text-brand-600"><Package size={18} /></span>
-            <p className="mt-2.5 font-display text-lg font-extrabold text-navy-950">90+</p>
+            <p className="mt-2.5 font-display text-lg font-extrabold text-navy-950">{label}</p>
             <p className="text-[10px] font-semibold text-navy-500">Products ready to use</p>
           </div>
           <div className="rounded-2xl border border-navy-100 bg-[#f8faff] p-3.5">
@@ -78,8 +80,25 @@ function ShopVisual() {
   );
 }
 
+function pageWindow(current: number, totalPages: number): (number | "…")[] {
+  if (totalPages <= 7) return Array.from({ length: totalPages }, (_, i) => i + 1);
+  const pages = new Set<number>([1, totalPages, current - 1, current, current + 1]);
+  if (current <= 3) [2, 3, 4].forEach((n) => pages.add(n));
+  if (current >= totalPages - 2) [totalPages - 3, totalPages - 2, totalPages - 1].forEach((n) => pages.add(n));
+  const sorted = [...pages].filter((n) => n >= 1 && n <= totalPages).sort((a, b) => a - b);
+  const out: (number | "…")[] = [];
+  sorted.forEach((n, i) => {
+    if (i > 0 && n - sorted[i - 1] > 1) out.push("…");
+    out.push(n);
+  });
+  return out;
+}
+
 export default function Shop() {
-  const [items, setItems] = useState<any[]>(fallbackProducts);
+  const [items, setItems] = useState<any[]>(fallbackProducts.slice(0, PAGE_SIZE));
+  const [total, setTotal] = useState(fallbackProducts.length);
+  const [counts, setCounts] = useState<Record<string, number>>({});
+  const [loading, setLoading] = useState(false);
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("");
   const [sub, setSub] = useState("");
@@ -93,31 +112,41 @@ export default function Shop() {
     setTimeout(() => setAdded(""), 1500);
   };
 
+  // Server-side search, filter and paging so the full catalog (22k+ items) works.
   useEffect(() => {
-    productsApi.list({ limit: 100 }).then((d: any) => { if (d?.items?.length) setItems(d.items); }).catch(() => {});
-  }, []);
+    let cancelled = false;
+    const t = setTimeout(() => {
+      setLoading(true);
+      productsApi
+        .list({
+          page,
+          limit: PAGE_SIZE,
+          category: cat || undefined,
+          subcategory: sub || undefined,
+          q: q.trim() || undefined,
+        })
+        .then((d: any) => {
+          if (cancelled) return;
+          if (Array.isArray(d?.items)) setItems(d.items);
+          if (typeof d?.total === "number") setTotal(d.total);
+          if (d?.counts) setCounts(d.counts);
+        })
+        .catch(() => {})
+        .finally(() => { if (!cancelled) setLoading(false); });
+    }, q ? 300 : 0);
+    return () => { cancelled = true; clearTimeout(t); };
+  }, [q, cat, sub, page]);
 
-  useEffect(() => { setPage(1); }, [q, cat, sub]);
-
-  const catCounts = useMemo(() => {
-    const map: Record<string, number> = {};
-    items.forEach((p) => { map[p.category] = (map[p.category] || 0) + 1; });
-    return map;
-  }, [items]);
-
-  const filtered = useMemo(() => {
-    const needle = q.trim().toLowerCase();
-    return items.filter((p) => {
-      const inCat = !cat || p.category === cat;
-      const inSub = !sub || p.subcategory === sub;
-      const inQuery = !needle || [p.title, p.description, p.category].join(" ").toLowerCase().includes(needle);
-      return inCat && inSub && inQuery;
-    });
-  }, [items, q, cat, sub]);
-
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
-  const paged = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE);
+  const firstItem = total === 0 ? 0 : (safePage - 1) * PAGE_SIZE + 1;
+  const lastItem = Math.min(safePage * PAGE_SIZE, total);
+  const pages = useMemo(() => pageWindow(safePage, totalPages), [safePage, totalPages]);
+
+  const goTo = (p: number) => {
+    setPage(Math.max(1, Math.min(totalPages, p)));
+    document.getElementById("products")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
 
   return (
     <>
@@ -139,7 +168,7 @@ export default function Shop() {
           </>
         }
         description="Themes, plugins, scripts and mobile apps at prices that make sense for African businesses. Pick a product, download it and start building today."
-        visual={<ShopVisual />}
+        visual={<ShopVisual total={total} />}
       >
         <a href="#products" className="btn-primary">Browse Products <ArrowRight size={17} /></a>
         <Link to="/contact" className="btn-secondary">Need a Custom Build?</Link>
@@ -152,13 +181,13 @@ export default function Shop() {
               <Search className="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-brand-500" size={19} />
               <input
                 value={q}
-                onChange={(e) => setQ(e.target.value)}
+                onChange={(e) => { setQ(e.target.value); setPage(1); }}
                 placeholder="Search themes, plugins, apps and scripts…"
                 aria-label="Search products"
                 className="input-base !py-3 !pl-12 !pr-12 sm:!py-4"
               />
               {q && (
-                <button onClick={() => setQ("")} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1 text-navy-400 transition hover:bg-navy-100 hover:text-navy-700">
+                <button onClick={() => { setQ(""); setPage(1); }} aria-label="Clear search" className="absolute right-4 top-1/2 -translate-y-1/2 rounded-full p-1 text-navy-400 transition hover:bg-navy-100 hover:text-navy-700">
                   <X size={17} />
                 </button>
               )}
@@ -168,10 +197,10 @@ export default function Shop() {
               {cats.map((c) => (
                 <button
                   key={c.v}
-                  onClick={() => { setCat(c.v); setSub(""); }}
+                  onClick={() => { setCat(c.v); setSub(""); setPage(1); }}
                   className={`shrink-0 rounded-full px-4 py-2.5 text-xs font-extrabold transition ${cat === c.v ? "bg-brand-600 text-white shadow-blue" : "border border-navy-100 bg-white text-navy-700 hover:border-brand-300 hover:bg-brand-50"}`}
                 >
-                  {c.l} {c.v && catCounts[c.v] ? <span className={cat === c.v ? "text-brand-100" : "text-navy-400"}>{catCounts[c.v]}</span> : null}
+                  {c.l} {c.v && counts[c.v] ? <span className={cat === c.v ? "text-brand-100" : "text-navy-400"}>{counts[c.v].toLocaleString()}</span> : null}
                 </button>
               ))}
             </div>
@@ -182,7 +211,7 @@ export default function Shop() {
                 {[{ v: "", l: "All WordPress" }, { v: "theme", l: "Themes" }, { v: "plugin", l: "Plugins" }].map((s) => (
                   <button
                     key={s.v}
-                    onClick={() => setSub(s.v)}
+                    onClick={() => { setSub(s.v); setPage(1); }}
                     className={`rounded-full px-3.5 py-2 text-[11px] font-extrabold transition ${sub === s.v ? "bg-navy-950 text-white" : "bg-white text-navy-600 hover:bg-navy-100"}`}
                   >
                     {s.l}
@@ -194,7 +223,7 @@ export default function Shop() {
 
           <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm font-semibold text-navy-600">
-              Showing <span className="text-navy-950">{paged.length}</span> of {filtered.length} products
+              Showing <span className="text-navy-950">{firstItem}–{lastItem}</span> of <span className="text-navy-950">{total.toLocaleString()}</span> products
             </p>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
               {count > 0 && (
@@ -208,22 +237,22 @@ export default function Shop() {
             </div>
           </div>
 
-          {paged.length === 0 ? (
+          {items.length === 0 && !loading ? (
             <div className="mt-8 rounded-[2rem] border border-dashed border-navy-200 bg-[#f8faff] py-16 text-center">
               <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-white text-brand-600 shadow-card"><Search size={24} /></span>
               <h3 className="mt-4 font-display text-xl font-extrabold text-navy-950">No products match your search.</h3>
               <p className="mx-auto mt-2 max-w-md text-sm text-navy-600">Try another keyword or category. We add new products regularly.</p>
-              <button onClick={() => { setQ(""); setCat(""); setSub(""); }} className="btn-blue mt-6">Show All Products</button>
+              <button onClick={() => { setQ(""); setCat(""); setSub(""); setPage(1); }} className="btn-blue mt-6">Show All Products</button>
             </div>
           ) : (
-            <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
-              {paged.map((p) => (
+            <div className={`mt-5 grid grid-cols-2 gap-3 transition-opacity sm:mt-6 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4 ${loading ? "opacity-60" : ""}`}>
+              {items.map((p) => (
                 <div key={p.id || p.slug} className="card card-hover group flex flex-col overflow-hidden">
                   <Link to={`/shop/${p.slug}`} className="flex flex-1 flex-col">
                   <div className="relative aspect-[4/3] overflow-hidden bg-brand-50">
                     {p.image_url ? (
                       <img
-                        src={p.image_url}
+                        src={productImage(p.image_url)}
                         alt={p.title}
                         className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                         loading="lazy"
@@ -274,24 +303,29 @@ export default function Shop() {
           {totalPages > 1 && (
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2 sm:mt-10">
               <button
-                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                onClick={() => goTo(safePage - 1)}
                 disabled={safePage === 1}
                 className="inline-flex h-10 items-center gap-1 rounded-full border border-navy-200 bg-white px-4 text-xs font-extrabold text-navy-700 transition hover:border-brand-400 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40"
               >
                 <ArrowLeft size={14} /> Prev
               </button>
-              {Array.from({ length: totalPages }).map((_, i) => (
-                <button
-                  key={i}
-                  onClick={() => setPage(i + 1)}
-                  aria-label={`Page ${i + 1}`}
-                  className={`h-10 w-10 rounded-full text-xs font-extrabold transition ${safePage === i + 1 ? "bg-brand-600 text-white shadow-blue" : "border border-navy-200 bg-white text-navy-700 hover:border-brand-400 hover:text-brand-700"}`}
-                >
-                  {i + 1}
-                </button>
-              ))}
+              {pages.map((n, idx) =>
+                n === "…" ? (
+                  <span key={`e${idx}`} className="px-1 text-xs font-extrabold text-navy-400">…</span>
+                ) : (
+                  <button
+                    key={n}
+                    onClick={() => goTo(n)}
+                    aria-label={`Page ${n}`}
+                    aria-current={safePage === n ? "page" : undefined}
+                    className={`h-10 min-w-10 rounded-full px-3 text-xs font-extrabold transition ${safePage === n ? "bg-brand-600 text-white shadow-blue" : "border border-navy-200 bg-white text-navy-700 hover:border-brand-400 hover:text-brand-700"}`}
+                  >
+                    {n}
+                  </button>
+                )
+              )}
               <button
-                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                onClick={() => goTo(safePage + 1)}
                 disabled={safePage === totalPages}
                 className="inline-flex h-10 items-center gap-1 rounded-full border border-navy-200 bg-white px-4 text-xs font-extrabold text-navy-700 transition hover:border-brand-400 hover:text-brand-700 disabled:cursor-not-allowed disabled:opacity-40"
               >

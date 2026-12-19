@@ -50,6 +50,7 @@ import ReviewsSection from "@/components/ReviewsSection";
 import { works, type Work } from "@/lib/site";
 import { blogPosts } from "@/lib/content";
 import { fallbackServices, fallbackCyber, fallbackProducts, fallbackHosting, parseFeatures } from "@/lib/fallback";
+import { productImage } from "@/lib/image";
 
 const stats = [
   { value: "500+", label: "Projects Delivered", icon: Briefcase },
@@ -697,7 +698,7 @@ export default function Home() {
                 <span className="text-topaz-400">Ready-Made Scripts.</span>
               </h2>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-navy-200 sm:text-base">
-                Launch faster with proven digital products. Browse 90+ hand-picked themes, apps and scripts at prices that make sense for African businesses.
+                Launch faster with proven digital products. Browse thousands of themes, plugins, apps and scripts at prices that make sense for African businesses.
               </p>
             </div>
             <Link to="/shop" className="btn-glass shrink-0">
@@ -714,7 +715,7 @@ export default function Home() {
               >
                 <div className="relative aspect-[16/11] overflow-hidden bg-navy-800">
                   <img
-                    src={p.image_url}
+                    src={productImage(p.image_url)}
                     alt={p.title}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                     loading="lazy"

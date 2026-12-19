@@ -19,6 +19,7 @@ import CtaBanner from "@/components/CtaBanner";
 import { useCart, saveLocalOrder, type LocalOrder } from "@/lib/cart";
 import { ordersApi, mpesaApi } from "@/lib/api";
 import { SITE, usdToKes, waLink } from "@/lib/site";
+import { productImage } from "@/lib/image";
 
 type OrderResult = {
   ref: string;
@@ -252,7 +253,7 @@ export default function Cart() {
                     <div key={i.slug} className="flex flex-col gap-4 rounded-3xl border border-navy-100 bg-white p-4 shadow-card sm:flex-row sm:items-center sm:p-5">
                       <Link to={`/shop/${i.slug}`} className="h-24 w-full shrink-0 overflow-hidden rounded-2xl bg-brand-50 sm:h-20 sm:w-28">
                         {i.image_url ? (
-                          <img src={i.image_url} alt={i.title} className="h-full w-full object-cover" />
+                          <img src={productImage(i.image_url)} alt={i.title} className="h-full w-full object-cover" />
                         ) : (
                           <span className="flex h-full w-full items-center justify-center text-brand-300"><ShoppingBag size={26} /></span>
                         )}
