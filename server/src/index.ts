@@ -31,6 +31,9 @@ dotenv.config();
 const app = express();
 const PORT = Number(process.env.PORT || 4000);
 
+// The app runs behind Apache on the VPS, so trust one proxy hop.
+app.set("trust proxy", 1);
+
 app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }));
 app.use(cors({ origin: process.env.CLIENT_ORIGIN || "*", credentials: true }));
 app.use(express.json({ limit: "10mb" }));
