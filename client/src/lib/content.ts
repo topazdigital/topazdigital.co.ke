@@ -8593,6 +8593,894 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-get-international-driving-permit-kenya",
+    title: "How to Get an International Driving Permit in Kenya",
+    excerpt: "Driving abroad? Many countries accept an International Driving Permit alongside your Kenyan licence. Here is how to get one.",
+    category: "NTSA & Vehicles",
+    date: "2026-12-19",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What an IDP does",
+        paragraphs: [
+          "An International Driving Permit (IDP) is a small booklet that translates your Kenyan driving licence into several languages. It lets police and car rental companies in other countries read your licence. It does not replace your Kenyan licence; you must carry both. Most countries accept it for short visits, but some require you to convert your licence instead, so check the rules of the country you are visiting.",
+        ],
+      },
+      {
+        heading: "Who issues it",
+        paragraphs: [
+          "In Kenya, IDPs are issued by the Automobile Association of Kenya (AA Kenya). Apply at an AA Kenya office before you travel, because the permit is normally not issued on the same day. Check the AA Kenya website for the current office locations, fee and required documents.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "Your valid Kenyan driving licence, and a copy of it.",
+          "Your passport and a copy of the photo page.",
+          "Your national ID.",
+          "Two or more passport-size photos.",
+          "The completed application form and the fee.",
+          "A copy of your travel ticket or itinerary where asked.",
+        ],
+      },
+      {
+        heading: "Steps to apply",
+        list: [
+          "Download or collect the IDP application form from AA Kenya.",
+          "Fill it in clearly with your name exactly as on your licence and passport.",
+          "Attach the copies and photos and pay the fee at the office.",
+          "Check the details on the permit when you collect it, especially your licence number and expiry date.",
+          "Keep the permit with your licence during your trip and make a copy in case it is lost.",
+        ],
+      },
+      {
+        heading: "Practical tips",
+        paragraphs: [
+          "Check that your Kenyan driving licence is valid before you apply. If it has expired, renew it first using our [driving licence renewal guide](/blog/how-to-renew-driving-licence-kenya). The IDP is usually valid for one year, so do not apply too early. Before you drive abroad, confirm that the country accepts the permit and check whether you need extra insurance.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-import-goods-small-business",
+    title: "How to Import Goods for Your Small Business in Kenya",
+    excerpt: "Importing can lower your stock costs, but customs and shipping need planning. Here is the general process for a small importer.",
+    category: "Business",
+    date: "2026-12-18",
+    readTime: "6 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Check the market before you order",
+        paragraphs: [
+          "Do not import a container before you know you can sell the goods. Test a small quantity first and compare the total landed cost with local prices. The landed cost includes the goods, shipping, insurance, duty, VAT, port charges, clearing fees and transport to your shop. Many beginners forget these extra costs and sell at a loss.",
+        ],
+      },
+      {
+        heading: "Get your papers ready",
+        list: [
+          "A KRA PIN and a valid Tax Compliance Certificate in your business name.",
+          "Business registration and a bank account for payments.",
+          "A reliable supplier, with a written proforma invoice showing the goods, price and shipping terms.",
+          "A licensed clearing agent to guide you through KRA customs.",
+        ],
+      },
+      {
+        heading: "Check rules and standards",
+        paragraphs: [
+          "Some goods are restricted or need permits. Some products must meet Kenya Bureau of Standards rules before they can be sold. Ask your clearing agent and the relevant regulator before you pay the supplier. Also confirm the correct HS code for your goods, because the code decides the duty rate.",
+        ],
+      },
+      {
+        heading: "Ship, clear and pay duty",
+        list: [
+          "Agree with the supplier on shipping to Mombasa or by air to Nairobi, depending on the goods and urgency.",
+          "The clearing agent lodges the import declaration and the Import Declaration Form with KRA customs.",
+          "KRA assesses the duty, VAT and other charges, and gives a payment slip.",
+          "Pay through the official channel and get the goods released from the port or airport.",
+          "Transport the goods to your shop and check them against the invoice for damage or missing items.",
+        ],
+      },
+      {
+        heading: "Keep records and stay clean",
+        paragraphs: [
+          "Keep every invoice, shipping document, customs entry and payment receipt. Declare the purchase in your books and keep tax records, because KRA can ask for them during an audit. Avoid paying duty in cash to an agent without an official receipt. Read our guides on [importing a car](/blog/how-to-import-car-kenya) and [business bookkeeping](/blog/how-to-keep-simple-bookkeeping).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-barcode-gs1-kenya",
+    title: "How to Get a Barcode for Your Product in Kenya (GS1)",
+    excerpt: "Supermarkets and online shops need a barcode on your product. Here is how to get an official one from GS1 Kenya.",
+    category: "Business",
+    date: "2026-12-17",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Why you need a proper barcode",
+        paragraphs: [
+          "A barcode is the pattern of black lines with numbers that a scanner reads. Supermarkets, pharmacies and online stores use barcodes to track stock and price goods. A barcode from GS1 Kenya gives your product a unique number that no other product in the world has. Do not copy another product's barcode or use a fake one, because stores will reject your goods.",
+        ],
+      },
+      {
+        heading: "Join GS1 Kenya",
+        paragraphs: [
+          "Barcodes are issued to companies that become members of GS1 Kenya. Contact GS1 Kenya through its official website or office and ask for the membership form. You will need your business registration, KRA PIN and company details. Fees depend on how many products you need to code and whether you choose an annual or other membership option.",
+        ],
+      },
+      {
+        heading: "Get your numbers and print",
+        list: [
+          "After approval, GS1 gives you a company prefix and a block of numbers for your products.",
+          "Give each product variant, such as size or flavour, its own number.",
+          "Give the numbers to a printer who understands barcode printing, so the lines are sharp and the right size.",
+          "Test the printed barcode with a scanner before you print thousands of labels.",
+          "Register the product details where your buyers or GS1 ask.",
+        ],
+      },
+      {
+        heading: "Prepare for supermarkets",
+        paragraphs: [
+          "Besides a barcode, supermarkets will ask for product certificates, clean packaging, a reliable supply and clear prices. Check labelling rules for your product type, such as expiry dates and ingredients. Keep your membership active so your barcode stays valid. Read our guide on [pricing your products](/blog/how-to-price-products-small-business) before you set wholesale prices.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-exporting-goods-kenya",
+    title: "How to Start Exporting Goods from Kenya",
+    excerpt: "Kenyan coffee, tea, fruit, crafts, clothes and services sell abroad. Here is what a small exporter needs to know.",
+    category: "Business",
+    date: "2026-12-16",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Find a buyer and a market",
+        paragraphs: [
+          "Start with a product you can supply reliably and a market you can research. Use trade fairs, exporter groups, the Kenya Export Promotion and Branding Agency and online marketplaces to meet buyers. Confirm the buyer is real before you ship goods or pay anyone. Agree on the product, quality, packaging, price, payment terms and delivery date in writing.",
+        ],
+      },
+      {
+        heading: "Meet the standards and paperwork",
+        list: [
+          "Business registration, KRA PIN and a valid Tax Compliance Certificate.",
+          "Product certificates, such as phytosanitary certificates for plants and produce, or health certificates for food.",
+          "A certificate of origin, which buyers and customs may ask for.",
+          "Export documents prepared with your freight forwarder and clearing agent.",
+        ],
+      },
+      {
+        heading: "Choose how to ship and get paid",
+        paragraphs: [
+          "Small goods can go by air; larger goods go by sea through Mombasa or other ports. Ask a freight forwarder for a quote that includes transport, handling, customs and insurance. For payment, agree on a method that protects you, such as part payment before shipping and the balance before release of documents, or a letter of credit for large orders. Be careful with buyers who ask for credit on the first order.",
+        ],
+      },
+      {
+        heading: "Clear customs and get support",
+        paragraphs: [
+          "Your clearing agent handles the customs export entry. Keep copies of the invoice, packing list, transport documents, certificates and payment receipts. Register with the relevant trade bodies if your product needs a licence. The [Kenya Export Promotion and Branding Agency](https://www.keproba.go.ke) and county trade offices can guide new exporters on markets, training and trade fairs.",
+        ],
+      },
+      {
+        heading: "Start small and learn",
+        paragraphs: [
+          "Begin with one product and one buyer. Learn the costs, timelines and buyer expectations before you expand. Keep records of every sale for tax and future orders. Read our guides on [exporting payments](/blog/how-to-get-paid-foreign-clients-kenya) and [business insurance](/blog/how-to-choose-business-insurance) for goods in transit.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-quotation-client",
+    title: "How to Write a Quotation for a Client in Kenya",
+    excerpt: "A clear quotation helps you win the job and avoid arguments about price later. Here is what to include and how it differs from an invoice.",
+    category: "Business",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Quotation or invoice",
+        paragraphs: [
+          "A quotation is an offer to supply goods or services at a stated price before the work is done. An invoice is a bill sent after the work or delivery. Do not title your quotation as an invoice, because that confuses customers and your accounts. Once the client accepts a quotation in writing, it can act as an agreement.",
+        ],
+      },
+      {
+        heading: "What to include",
+        list: [
+          "The word Quotation, a quote number and the date.",
+          "Your business name, KRA PIN, phone, email and address.",
+          "The client's name and contact details.",
+          "A clear list of items or services, quantities, unit prices and totals.",
+          "VAT shown separately if you are VAT registered, and any delivery or installation charges.",
+          "How long the quote is valid, for example 14 or 30 days.",
+          "Payment terms, such as a deposit and the balance on delivery, and the expected timeline.",
+        ],
+      },
+      {
+        heading: "Write clear terms",
+        paragraphs: [
+          "Say what is included and what is not, such as materials, transport or revisions. Mention any condition that changes the price, for example if the client changes the scope. If you give a discount, show it clearly instead of hiding it in the prices. Keep the quote simple and one or two pages long.",
+        ],
+      },
+      {
+        heading: "Send and follow up",
+        paragraphs: [
+          "Send the quotation as a PDF by email or WhatsApp and mention the main points in the message. Follow up after two or three days. When the client accepts, ask them to confirm in writing and send a deposit invoice if needed. Our [invoice guide](/blog/how-to-write-invoice-kenya) shows the next step after you finish the job.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-reduce-business-costs",
+    title: "How to Reduce Costs in Your Small Business Without Losing Sales",
+    excerpt: "Higher costs can eat all your profit. Here are simple ways to cut waste and spend less while keeping customers happy.",
+    category: "Business",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Know where the money goes",
+        paragraphs: [
+          "You cannot cut what you do not measure. List every business expense for one month: stock, rent, transport, airtime, electricity, water, wages, packaging, fees and loan interest. Mark each one as fixed, like rent, or variable, like stock. Also work out the profit on each product or service so you know which ones actually make money.",
+        ],
+      },
+      {
+        heading: "Cut waste first",
+        list: [
+          "Check for stock that spoils, gets damaged or never sells, and order less of it.",
+          "Turn off lights and machines when not in use and fix leaking taps.",
+          "Plan deliveries and trips to save fuel and transport fare.",
+          "Buy packaging in the right size and avoid printing more receipts or flyers than you need.",
+          "Cancel subscriptions, bundles or services you no longer use.",
+        ],
+      },
+      {
+        heading: "Negotiate with suppliers",
+        paragraphs: [
+          "Ask your main suppliers for a better price when you pay on time or buy in bigger amounts. Compare at least three suppliers before you order. Join with other small shops to buy in bulk and share transport. Do not change to a cheaper supplier if the quality will drive customers away.",
+        ],
+      },
+      {
+        heading: "Raise value, not just prices",
+        paragraphs: [
+          "Sometimes the answer is higher sales, not only lower costs. Improve your best-selling products, train staff to serve customers better and use free marketing methods. If you must raise a price, explain the value and do it for the products where costs have risen most. Read our guides on [pricing products](/blog/how-to-price-products-small-business) and [low-budget marketing](/blog/how-to-market-small-business-low-budget).",
+        ],
+      },
+      {
+        heading: "Check your numbers every month",
+        paragraphs: [
+          "Use [simple bookkeeping](/blog/how-to-keep-simple-bookkeeping) to compare this month with last month. If profit is falling, find the line that changed. Small savings every week add up to real money at the end of the year.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-file-divorce-kenya",
+    title: "How to File for Divorce in Kenya",
+    excerpt: "Ending a marriage is a court process. Here is a general guide to the grounds, documents and steps in the Family Court.",
+    category: "Business",
+    date: "2026-12-13",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "When a court can end a marriage",
+        paragraphs: [
+          "A marriage in Kenya can only be ended by a court. The Marriage Act allows divorce where the marriage has broken down beyond repair, for example due to adultery, cruelty, desertion, living apart for a long period or other serious reasons. The law also protects the rights of children and the weaker partner. Speak to an advocate before you file so you understand your options.",
+        ],
+      },
+      {
+        heading: "Where and what to file",
+        paragraphs: [
+          "Divorce cases are filed in the Family Division of the High Court or in a Magistrate's court with family jurisdiction, usually where the family lives. You can file through the Judiciary eFiling portal or at the court registry. The main document is a petition for divorce, which explains the marriage, the grounds and what you want for children, property and maintenance.",
+        ],
+      },
+      {
+        heading: "Documents to prepare",
+        list: [
+          "Your marriage certificate.",
+          "IDs or birth certificates of both spouses, and birth certificates of the children.",
+          "Details of property owned together and debts.",
+          "Evidence of the grounds, where you have it, such as messages or records.",
+          "Details of proposed arrangements for children and support.",
+        ],
+      },
+      {
+        heading: "Steps in the case",
+        list: [
+          "Consult an advocate and decide whether to file for divorce, separation or mediation.",
+          "File the petition and pay the court fee, then serve the other spouse.",
+          "The other spouse may file an answer or cross-petition.",
+          "The court may refer you to mediation or hear the case.",
+          "If divorce is granted, the court issues a decree nisi, and later a decree absolute that ends the marriage.",
+        ],
+      },
+      {
+        heading: "Children and property",
+        paragraphs: [
+          "The court looks at the best interests of the children first, including custody, maintenance and schooling. Property is shared according to the law and what each spouse contributed. Keep records of your contributions. If you cannot afford a lawyer, ask about [free legal aid](/blog/how-to-apply-legal-aid-kenya). Never stop paying child support or take children from school during the case.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-child-maintenance-kenya",
+    title: "How to Apply for Child Maintenance in Kenya",
+    excerpt: "Every child has a right to food, shelter, school and health care. If the other parent is not supporting your child, here is what to do.",
+    category: "Business",
+    date: "2026-12-12",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Maintenance is a legal duty",
+        paragraphs: [
+          "Both parents must maintain their child, whether they are married or not. Maintenance covers food, shelter, clothing, school fees, medical care and other needs. If one parent refuses or stops paying, the other parent or a guardian can apply to the Children's Court for a maintenance order.",
+        ],
+      },
+      {
+        heading: "Start with the Children's Office",
+        paragraphs: [
+          "Go to the sub-county Children's Office where the child lives. A Children's Officer will listen to both parents and try to help you agree on support and contact. Many cases are settled here with a written agreement. If no agreement is reached, the officer can guide you on filing in the Children's Court.",
+        ],
+      },
+      {
+        heading: "What to bring",
+        list: [
+          "The child's birth certificate and national ID or birth certificate of the parent applying.",
+          "The other parent's name, phone number and address, or workplace if known.",
+          "School fee structure, medical bills and other receipts for the child.",
+          "Proof of your own income and expenses.",
+          "Any messages or records about the support already paid or refused.",
+        ],
+      },
+      {
+        heading: "If you go to court",
+        paragraphs: [
+          "You file an application for maintenance at the Children's Court. The court looks at the child's needs, the parents' incomes and ability to pay, and orders a fair amount and how it is paid. You can ask for the money to be paid through a bank or M-Pesa and for school fees to be paid directly to the school. Keep receipts for everything you spend on the child.",
+        ],
+      },
+      {
+        heading: "If the other parent refuses to pay",
+        paragraphs: [
+          "Report back to the Children's Officer or the court. An order can be enforced, and a parent who defies the court can face serious consequences. Do not stop the other parent from seeing the child just because maintenance is not paid, because the child has a right to both parents. For other family processes, read our guide on [divorce](/blog/how-to-file-divorce-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-write-privacy-policy-website",
+    title: "How to Write a Privacy Policy for Your Website in Kenya",
+    excerpt: "If your website collects names, phone numbers, emails or payment details, you need a privacy policy. Here is what it should say.",
+    category: "Web & Business",
+    date: "2026-12-11",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Why you need one",
+        paragraphs: [
+          "Kenya's Data Protection Act controls how businesses collect and use personal data. If your website has a contact form, order form, newsletter or online shop, you collect personal data. A privacy policy tells visitors what you collect, why and how you protect it. It also helps you look trustworthy and is expected by many payment providers.",
+        ],
+      },
+      {
+        heading: "What to include",
+        list: [
+          "Who you are, the business name and how to contact you.",
+          "What personal data you collect, such as name, phone number, email, address and location.",
+          "Why you collect it, for example to deliver goods, answer questions or send offers.",
+          "Who you share it with, such as delivery companies or payment providers.",
+          "Whether you use cookies or analytics tools, and what they do.",
+          "How long you keep the data and how you protect it.",
+          "The rights of the person, such as asking for a copy, correction or deletion of their data.",
+          "How you will tell users if the policy changes.",
+        ],
+      },
+      {
+        heading: "Write it in plain language",
+        paragraphs: [
+          "You can use a policy generator or a template, but edit it to match your real business. Do not copy another company's policy that says you do things you do not do. Tell the truth about sharing data with third parties and overseas services. If you are unsure, ask a lawyer who understands data protection.",
+        ],
+      },
+      {
+        heading: "Publish it properly",
+        paragraphs: [
+          "Create a page on your website, for example yoursite.co.ke/privacy, and link to it in the footer and on every form where you collect data. Add a short notice next to the form, such as By submitting this form you agree to our Privacy Policy. If you use cookies, add a cookie banner where needed. Read our guide on [writing website content](/blog/how-to-write-website-content-business).",
+        ],
+      },
+      {
+        heading: "Keep it updated",
+        paragraphs: [
+          "Review the policy when you add a new tool, like a payments plugin, chat widget or newsletter. Show the date it was updated. Keep your customer data secure with strong passwords and secure hosting, and only collect the data you really need. You can learn more on the [Office of the Data Protection Commissioner](https://www.odpc.go.ke) website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-create-landing-page",
+    title: "How to Create a Landing Page That Converts Visitors",
+    excerpt: "A landing page has one job: turn a visitor into a call, message or order. Here is how to build one that works.",
+    category: "Web & Business",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Pick one goal",
+        paragraphs: [
+          "A landing page promotes one offer and asks for one action, such as call us, WhatsApp us, place an order or fill a form. Do not send visitors to your full website menu where they get lost. Decide the goal before you write a single word, for example get 20 WhatsApp enquiries about a service this week.",
+        ],
+      },
+      {
+        heading: "What to put on it",
+        list: [
+          "A clear headline that says what you offer and who it is for.",
+          "One short paragraph with the main benefit and why you are trusted.",
+          "A photo or short video of the product, service or work you have done.",
+          "A few bullet points with key facts, such as price, delivery time or warranty.",
+          "Short reviews or results from past customers.",
+          "One clear button repeated on the page, such as WhatsApp Us or Call Now.",
+        ],
+      },
+      {
+        heading: "Keep it fast and simple",
+        paragraphs: [
+          "Most visitors are on phones and mobile data, so test on a phone first. Compress images, remove unnecessary blocks and keep the page short enough to scroll in a minute. Put the contact button where a thumb can reach it. If you collect orders, use a simple form or a [WhatsApp chat button](/blog/how-to-add-whatsapp-button-website).",
+        ],
+      },
+      {
+        heading: "Send traffic and measure",
+        paragraphs: [
+          "Share the landing page on Facebook, TikTok, WhatsApp status and Google Business Profile. Add a tracking tool or [Google Analytics](/blog/how-to-set-up-google-analytics) so you can see how many people visit and how many call or message. Try different headlines and photos, keep what works and change what does not.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-use-google-forms-orders",
+    title: "How to Use Google Forms to Take Orders and Bookings",
+    excerpt: "You do not need a paid system to collect orders. A free Google Form sends all details to one sheet. Here is how to set it up.",
+    category: "Web & Business",
+    date: "2026-12-09",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Create the form",
+        paragraphs: [
+          "Open forms.google.com and sign in with your Google account. Create a new blank form and give it a clear title, such as Order Form or Booking Form. Write a short welcome note explaining how customers will receive their order or confirmation. Then add questions for the details you need.",
+        ],
+      },
+      {
+        heading: "Questions to ask",
+        list: [
+          "Customer name and phone number, marked as required.",
+          "Product or service, as a multiple-choice list or checkboxes.",
+          "Quantity, size or colour where relevant.",
+          "Delivery or pickup option and delivery location.",
+          "Budget or preferred date and time for a booking.",
+          "Any notes, such as a gift message or special request.",
+        ],
+      },
+      {
+        heading: "Connect the responses",
+        paragraphs: [
+          "Open the Responses tab and link the form to a Google Sheet so every order goes into a spreadsheet you can sort and follow up. Turn on email notifications to get a message when someone submits the form. You can also choose to send the customer a confirmation message with your next steps, such as a payment link or your M-Pesa number.",
+        ],
+      },
+      {
+        heading: "Share the form",
+        paragraphs: [
+          "Click Send and copy the link. Share it on WhatsApp, your [Facebook page](/blog/how-to-create-facebook-page-business) and your website. You can also share it as a QR code on a poster. Check the form on a phone, because most customers will fill it there. Shorten the link or use the built-in short URL so it is easy to type.",
+        ],
+      },
+      {
+        heading: "Use it safely",
+        paragraphs: [
+          "Do not ask for ID numbers, M-Pesa PINs or bank details in the form. Write your payment terms clearly, such as no delivery until M-Pesa payment is confirmed. Reply to each order on WhatsApp to confirm, and keep the responses sheet backed up in [Google Drive](/blog/how-to-use-google-drive-business).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-backup-wordpress-site",
+    title: "How to Back Up Your WordPress Website (Files and Database)",
+    excerpt: "A broken update or a hack can take your website offline in minutes. A proper backup lets you restore it. Here is how.",
+    category: "Web & Business",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "What a full backup contains",
+        paragraphs: [
+          "A WordPress site has two main parts: the files, which include your theme, plugins and images, and the database, which holds your posts, pages, settings, users and orders. A backup must include both. Images and plugins alone are not enough. Keep the backup off your web server, because if the server fails, the backup on the same server is lost too.",
+        ],
+      },
+      {
+        heading: "Use your host's backups",
+        paragraphs: [
+          "Many hosting plans include automatic daily backups or a backup tool in cPanel. Ask your host how often they back up, how long they keep copies and how to restore. Download a copy to your computer or cloud storage every month. Hosting backups are a good safety net, but you should still keep your own copy.",
+        ],
+      },
+      {
+        heading: "Use a backup plugin",
+        list: [
+          "Install a trusted plugin such as UpdraftPlus or your host's recommended tool.",
+          "Choose a schedule, such as daily for the database and weekly for files, or weekly for both on a small site.",
+          "Connect a remote storage like Google Drive or Dropbox so copies are kept off the server.",
+          "Run a backup manually before you update WordPress, plugins or themes.",
+          "Set the number of copies to keep so old backups do not fill your storage.",
+        ],
+      },
+      {
+        heading: "Test a restore",
+        paragraphs: [
+          "A backup you never test may not work. Once in a while, restore it on a test site or ask your developer to check it. Make sure you know how to restore if your site goes down. Read our guide on [fixing a website that is down](/blog/how-to-fix-website-down) for the steps to take when something breaks.",
+        ],
+      },
+      {
+        heading: "Keep backups safe",
+        paragraphs: [
+          "Protect the cloud account that holds your backups with a strong password and [two-factor authentication](/blog/how-to-set-up-two-factor-authentication). Do not keep the only copy on the same laptop or server. For a business website, combine backups with [WordPress security](/blog/how-to-secure-wordpress-website), and check your backup files are created every week.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-prevent-online-order-fraud",
+    title: "How to Prevent Online Order Fraud in Your Small Shop",
+    excerpt: "Fake payment screenshots and dishonest buyers can cost you stock and money. Use these checks before you release goods.",
+    category: "Web & Business",
+    date: "2026-12-07",
+    readTime: "5 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "A screenshot is not proof of payment",
+        paragraphs: [
+          "A buyer may send a screenshot of an M-Pesa message that was edited or sent from another line. Always confirm the money in your own M-Pesa statement, till or Paybill portal, or in your bank account. Wait until you see the actual credit before you pack or deliver goods. The small delay is better than losing your stock.",
+        ],
+      },
+      {
+        heading: "Check the transaction code",
+        paragraphs: [
+          "Ask the buyer for the M-Pesa transaction code and check the amount, phone number and name in your statement. For Paybill payments, check the account number too. If you use a payment gateway on your website, rely on the order status in your dashboard, not on an email that says payment was made. For large orders, call the buyer to confirm details.",
+        ],
+      },
+      {
+        heading: "Watch for known tricks",
+        list: [
+          "A buyer sends more money than the price and asks you to send back the difference. Refuse and report it.",
+          "A new account orders many items at once and rushes you to deliver before payment clears.",
+          "A buyer asks you to send money to a third party to release a fake payment.",
+          "A buyer refuses to share a phone number or keeps changing the delivery address.",
+          "A seller asks for a deposit to a personal number that does not match the business name.",
+        ],
+      },
+      {
+        heading: "Set clear rules",
+        paragraphs: [
+          "Write on your website, WhatsApp catalog and Facebook page that goods are released only after payment is confirmed. State your delivery, return and refund rules. For expensive goods, use cash on delivery or a trusted courier. Keep records of every order, payment and delivery in a simple book or spreadsheet.",
+        ],
+      },
+      {
+        heading: "If you are targeted",
+        paragraphs: [
+          "Save the chats, phone numbers and account details. Report to the police or DCI with the evidence. Warn other sellers in your business groups. For more protection, connect your [Paybill or till](/blog/how-to-request-business-paybill-till) to a system that confirms payments automatically, and read [how to spot fake online shops](/blog/how-to-spot-fake-online-shop-kenya).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-web-developer-kenya",
+    title: "How to Choose a Web Developer in Kenya",
+    excerpt: "A website is a business asset, so choose the person who builds it carefully. Here is what to ask and agree on before you pay.",
+    category: "Web & Business",
+    date: "2026-12-06",
+    readTime: "5 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "Look at real work",
+        paragraphs: [
+          "Ask for links to websites they have built, and open them on a phone. Check that the sites load fast, work on mobile and have working contact forms. Ask for references from past clients and call them. Be careful with a developer who only shows screenshots and cannot share a single live website.",
+        ],
+      },
+      {
+        heading: "Ask for a written quote and scope",
+        list: [
+          "What pages and features are included, such as a blog, shop, booking form or M-Pesa payments.",
+          "The total cost, deposit and payment stages, and what is charged later.",
+          "The timeline for design, build and launch.",
+          "What content and photos you must provide.",
+          "Training on how to update the site yourself.",
+          "The cost of hosting, domain and support after launch.",
+        ],
+      },
+      {
+        heading: "Agree on ownership and access",
+        paragraphs: [
+          "Make sure the domain, hosting and website accounts are in your name, or that you get the login details at the end. Ask who owns the design, code and content. Get the admin login, database and files handed over in writing. Never let a developer hold your domain hostage or demand a big fee to release your own site.",
+        ],
+      },
+      {
+        heading: "Check security and speed",
+        paragraphs: [
+          "Ask how they will protect the site with SSL, updates and backups. Ask them to set up [Google Search Console](/blog/how-to-add-website-google-search-console) and [Analytics](/blog/how-to-set-up-google-analytics). See our guides on [website security](/blog/how-to-check-website-ssl-security) and [WordPress speed](/blog/how-to-speed-up-wordpress-website) so you know what to expect.",
+        ],
+      },
+      {
+        heading: "Sign a simple contract",
+        paragraphs: [
+          "Put the scope, price, dates and payment stages in a short written contract signed by both sides. Pay a deposit and the rest at agreed stages, not the full amount upfront. Keep copies of all messages and receipts. Choose the developer who explains things clearly and answers your questions, not only the one with the lowest price.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-save-money-kenya",
+    title: "How to Save Money Every Month in Kenya",
+    excerpt: "Saving is easier when the money is moved away from your daily spending. Use these simple habits to build your savings.",
+    category: "M-Pesa & Money",
+    date: "2026-12-05",
+    readTime: "5 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "Pay yourself first",
+        paragraphs: [
+          "When money comes in, put a small amount into savings before you spend on anything else. Even KES 200 a week is a start. Treat savings like a bill that must be paid. Start with an amount you can keep every month, then increase it when your income grows. Read our guide on [making a family budget](/blog/how-to-make-family-budget) to find the money to save.",
+        ],
+      },
+      {
+        heading: "Keep savings separate",
+        list: [
+          "Open a separate savings account or M-Pesa savings pocket from your daily money.",
+          "Leave the ATM card for the savings account at home or do not request one.",
+          "Set a standing order or M-Pesa Ratiba to move money on payday.",
+          "Use a goal name, such as rent deposit, school fees or emergency fund.",
+        ],
+      },
+      {
+        heading: "Build an emergency fund first",
+        paragraphs: [
+          "Before you invest or buy big items, save enough to cover three to six months of basic costs if income stops. Keep this money where you can reach it quickly, such as a savings account or a SACCO deposit. Do not use a fixed deposit or land for emergencies, because you cannot withdraw quickly.",
+        ],
+      },
+      {
+        heading: "Cut small leaks",
+        paragraphs: [
+          "Track your spending for a month and look for small daily costs, such as snacks, extra data bundles, impulse buys and unnecessary trips. Try a no-spend week or carry lunch from home. When you receive a bonus or refund, save part of it before it disappears. Avoid borrowing from mobile loans for daily needs, because fees eat into your savings.",
+        ],
+      },
+      {
+        heading: "Save for goals and avoid scams",
+        paragraphs: [
+          "Write down what you are saving for and the amount needed, then work out how much to save each week or month. Check savings groups and SACCOs carefully before you join, as we explain in [joining a SACCO safely](/blog/how-to-join-sacco-safely). If someone promises to double your money quickly, it is a scam, not savings.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-start-investing-kenya",
+    title: "How to Start Investing in Kenya as a Beginner",
+    excerpt: "Investing can grow your money over time, but only if you understand the risk. Here is a simple, safe way to begin.",
+    category: "M-Pesa & Money",
+    date: "2026-12-04",
+    readTime: "6 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "Save and prepare before you invest",
+        paragraphs: [
+          "Do not invest money you need for rent, school fees or emergencies. First build an emergency fund and pay off expensive loans, such as mobile loans or credit cards. Then invest only money you will not need for at least three to five years. Learn the basics before you put in a large amount, and start with a small amount you can afford to lose.",
+        ],
+      },
+      {
+        heading: "Common options for beginners",
+        list: [
+          "Money market funds from licensed fund managers, which are easy to join and withdraw from.",
+          "Treasury bills and bonds sold by the Central Bank of Kenya through the DhowCSD portal or your bank.",
+          "SACCO savings and shares, after checking the SACCO is licensed and well managed.",
+          "Unit trusts and other collective investment schemes approved by the Capital Markets Authority.",
+          "Shares on the Nairobi Securities Exchange through a licensed stockbroker.",
+          "Land or a business, which need more research and money.",
+        ],
+      },
+      {
+        heading: "Check who is licensed",
+        paragraphs: [
+          "Before you give money to any fund manager, SACCO or online investment platform, check its licence. Fund managers and collective schemes are regulated by the Capital Markets Authority, banks and digital lenders by the Central Bank of Kenya, and deposit-taking SACCOs by SASRA. Check the official websites before you sign up. You can check the [Central Bank of Kenya](https://www.centralbank.go.ke) for more information.",
+        ],
+      },
+      {
+        heading: "Watch out for investment scams",
+        paragraphs: [
+          "If someone promises fixed high returns every day or week, or pays you for recruiting friends, it is likely a pyramid scheme or Ponzi scheme. These schemes use money from new members to pay old ones and always collapse. Do not be pressured to invest quickly, and do not send money to personal accounts. Ask for written documents and take time to think.",
+        ],
+      },
+      {
+        heading: "Diversify and keep learning",
+        paragraphs: [
+          "Spread your money across different investments instead of putting all of it in one place. Check your investments every few months, not every day. Keep records of what you put in and any withdrawals, and declare investment income when you file your [annual tax return](/blog/how-to-file-annual-income-tax-return-kenya). Ask a licensed financial adviser for help if you are unsure.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-sha-referral",
+    title: "How to Get a Referral Under SHA for Specialist Care",
+    excerpt: "SHA usually expects you to start at a primary facility and get a referral for higher care. Here is how the referral works.",
+    category: "Health & SHA",
+    date: "2026-12-03",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Why referrals matter",
+        paragraphs: [
+          "The Social Health Authority uses a referral system so patients get care at the right level. You normally start at a primary care facility, such as a health centre or clinic, and get a referral to a hospital for specialist tests or treatment. If you go straight to a higher facility without a referral, SHA may not cover the service, except in emergencies.",
+        ],
+      },
+      {
+        heading: "Who gives the referral",
+        paragraphs: [
+          "A doctor or clinical officer at an SHA-accredited primary facility assesses you and writes a referral to a higher-level accredited facility. The referral must be for tests or treatment that the primary facility cannot provide. Ask the doctor to explain what is covered and which hospital you are being referred to.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "Your national ID and SHA details.",
+          "The referral form or letter from the referring facility.",
+          "Test results, X-rays and clinic notes from the first facility.",
+          "The name and contact of the hospital or specialist you are referred to.",
+        ],
+      },
+      {
+        heading: "At the specialist facility",
+        paragraphs: [
+          "Tell the SHA desk at the hospital that you have a referral and show your papers. Confirm that the hospital is SHA-accredited and that the service is covered before you start treatment. Keep receipts for any item SHA does not pay for. If the hospital asks for an approval or authorisation from SHA, wait for it before paying, unless it is an emergency.",
+        ],
+      },
+      {
+        heading: "In an emergency",
+        paragraphs: [
+          "If you or your child needs urgent care, go to the nearest hospital first and sort the paperwork later. Emergency care should not be delayed for a referral. Remember to check your [SHA status](/blog/how-to-check-sha-status) and carry your ID whenever you visit a health facility.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-yellow-fever-certificate-kenya",
+    title: "How to Get a Yellow Fever Vaccination Certificate in Kenya",
+    excerpt: "Some countries ask for a yellow fever certificate before you enter. Here is where to get vaccinated and how the certificate works.",
+    category: "Health & SHA",
+    date: "2026-12-02",
+    readTime: "4 min read",
+    accent: "from-brand-800 to-navy-950",
+    sections: [
+      {
+        heading: "When you need the certificate",
+        paragraphs: [
+          "A yellow fever vaccination certificate is required by some countries for travellers arriving from or passing through areas where yellow fever exists. Some trips or jobs may also advise it for your own protection. Check the entry rules of the country you are travelling to, and ask the airline or embassy if you are unsure. A certificate bought from the street is fake and will be rejected.",
+        ],
+      },
+      {
+        heading: "Where to get the vaccine",
+        paragraphs: [
+          "Yellow fever vaccines are given only at designated yellow fever vaccination centres, such as selected public health facilities and some private hospitals approved by the health authorities. Search for the approved centres or ask at your local public health office. Do not get the vaccine from a random pharmacy or an unapproved clinic.",
+        ],
+      },
+      {
+        heading: "What to carry",
+        list: [
+          "Your national ID or passport.",
+          "A passport-size photo where required.",
+          "Your travel ticket or itinerary if you have one.",
+          "Your vaccination card with any earlier vaccines recorded.",
+          "The fee set by the approved centre, and a phone to get updates.",
+        ],
+      },
+      {
+        heading: "After the vaccination",
+        paragraphs: [
+          "A health worker checks your health before giving the vaccine. The certificate, called the International Certificate of Vaccination or Prophylaxis, is filled in with your name, passport number, the date and the batch details. Check that all details are correct and keep the original safe. Carry it with your passport when you travel.",
+        ],
+      },
+      {
+        heading: "Health advice before travel",
+        paragraphs: [
+          "Visit a travel clinic a few weeks before you go to check other vaccines, malaria tablets and health advice for your destination. Keep copies of your certificate and other medical records in your bag. If you feel unwell after travel, see a doctor and tell them where you went. Read our guide on [medical reports](/blog/how-to-get-medical-report-kenya) if an employer asks for health documents.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-helb-compliance-certificate",
+    title: "How to Get a HELB Compliance Certificate",
+    excerpt: "Some jobs, tenders and public applications ask for a HELB compliance certificate. Here is who needs it and how to apply on the HELB portal.",
+    category: "Education & Funding",
+    date: "2026-12-01",
+    readTime: "4 min read",
+    accent: "from-brand-700 to-navy-900",
+    sections: [
+      {
+        heading: "What it shows",
+        paragraphs: [
+          "A HELB compliance certificate shows that a former student loan beneficiary is compliant with the loan terms, such as paying the loan as required or having a valid record with the Higher Education Loans Board. Some employers, tender processes and public offices may ask for it. Check with the office that asked you for the certificate about the exact type they need.",
+        ],
+      },
+      {
+        heading: "Check your loan record first",
+        paragraphs: [
+          "Log in to your HELB student portal to see your loan balance and repayment status. If you have a loan that is due, make sure your payments are up to date and that HELB has recorded them. If a payment is missing, send the payment receipt to HELB for matching before you apply. Our guide on [checking your HELB balance](/blog/how-to-check-helb-loan-balance) can help.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Log in to the HELB portal at helb.co.ke or use the HELB mobile app.",
+          "Open the compliance certificate or clearance service in your account.",
+          "Confirm your personal and loan details and update your phone and email if they changed.",
+          "Pay any fee shown through the official HELB channels.",
+          "Submit the application and download the certificate when it is ready.",
+        ],
+      },
+      {
+        heading: "If you are stuck",
+        paragraphs: [
+          "If the portal does not show the certificate, or your record is wrong, visit a HELB office or contact HELB support with your ID and payment proof. Do not pay a stranger to get the certificate for you, because the certificate comes from HELB records. Keep a printed copy and a PDF in a safe place.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-cr12-company",
+    title: "How to Get a CR12 for Your Company on eCitizen",
+    excerpt: "Banks, tenders and buyers often ask for a CR12. Here is what it shows and how to download it from the Business Registration Service.",
+    category: "Business",
+    date: "2026-11-30",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-brand-800",
+    sections: [
+      {
+        heading: "What a CR12 is",
+        paragraphs: [
+          "A CR12 is an official document issued by the Registrar of Companies. It shows the current directors, shareholders, share capital and the company's status. It is not the certificate of incorporation. Banks, county offices, tenders and buyers ask for a recent CR12 to confirm who owns and controls the company.",
+        ],
+      },
+      {
+        heading: "How to download it",
+        list: [
+          "Log in to your eCitizen account at [ecitizen.go.ke](https://www.ecitizen.go.ke).",
+          "Open the Business Registration Service and choose the CR12 or company record service.",
+          "Search for your company by name or registration number and select it.",
+          "Pay the fee shown and download the CR12 as a PDF.",
+          "Check that the directors, shareholders and shareholding match your current records.",
+        ],
+      },
+      {
+        heading: "If the details are out of date",
+        paragraphs: [
+          "If a director has resigned or new shares were issued, file the change on the portal first and then get a fresh CR12. Keep the changes up to date by filing [annual returns](/blog/how-to-file-company-annual-returns-kenya) and changes of directors. Old CR12s can make a bid or loan application fail.",
+        ],
+      },
+      {
+        heading: "When others ask for it",
+        paragraphs: [
+          "Many offices ask for a CR12 issued in the last six months, so download a fresh one before you apply. Keep a copy in your company file and send a PDF by email. Read our guides on [registering a company](/blog/how-to-register-company-kenya) and [opening a company bank account](/blog/how-to-open-company-bank-account).",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);

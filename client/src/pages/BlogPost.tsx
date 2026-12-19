@@ -8,6 +8,7 @@ import { BlogArt } from "@/components/Graphics";
 import RichText from "@/components/RichText";
 import { blogPosts, getBlogPost } from "@/lib/content";
 import { officialResources, siteResources } from "@/lib/resources";
+import { autoLink } from "@/lib/autolink";
 import { blogApi } from "@/lib/api";
 import { SITE, waLink } from "@/lib/site";
 
@@ -67,6 +68,15 @@ export default function BlogPost() {
   const officialLinks = officialResources[post.category] || [];
   const shareText = `Check out this guide from Topaz Digital: ${post.title}`;
 
+  // Add a few contextual internal links inside the text of every guide.
+  const usedLinks = new Set<string>([`/blog/${post.slug}`]);
+  const linkBudget = { n: 5 };
+  const linkedSections = (post.sections || []).map((s: any) => ({
+    ...s,
+    paragraphs: s.paragraphs?.map((p: any) => autoLink(String(p), usedLinks, linkBudget)),
+    list: s.list?.map((l: any) => autoLink(String(l), usedLinks, linkBudget)),
+  }));
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -111,7 +121,7 @@ export default function BlogPost() {
       <section className="section bg-white !pt-12">
         <div className="container-x grid gap-10 lg:grid-cols-[1fr_19rem] lg:gap-14">
           <article className="mx-auto w-full max-w-3xl">
-            {post.sections.map((s: any, i: number) => (
+            {linkedSections.map((s: any, i: number) => (
               <div key={i} className={i === 0 ? "" : "mt-9"}>
                 {s.heading && (
                   <h2 className="font-display text-xl font-extrabold tracking-tight text-navy-950 sm:text-2xl">
