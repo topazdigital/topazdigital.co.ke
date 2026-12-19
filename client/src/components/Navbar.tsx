@@ -18,6 +18,7 @@ const links = [
 ];
 
 const extraLinks = [
+  { to: "/downloads", label: "Downloads" },
   { to: "/domains", label: "Domains" },
   { to: "/quote", label: "Instant Estimate" },
   { to: "/track", label: "Track Application" },

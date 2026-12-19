@@ -44,7 +44,7 @@ router.post("/", async (req, res) => {
 // Public: track an order by its reference.
 router.get("/track/:ref", async (req, res) => {
   const rows = await query(
-    "SELECT ref, status, amount, items_json, payment_method, created_at FROM orders WHERE ref = ?",
+    "SELECT ref, status, amount, items_json, payment_method, payment_ref, created_at FROM orders WHERE ref = ?",
     [String(req.params.ref || "").trim().toUpperCase()]
   );
   if (!rows.length) return res.status(404).json({ error: "Order not found" });
@@ -60,6 +60,7 @@ router.get("/track/:ref", async (req, res) => {
     status: o.status,
     total: Number(o.amount),
     payment_method: o.payment_method,
+    receipt: o.status === "paid" ? o.payment_ref || null : null,
     created_at: o.created_at,
     items,
   });

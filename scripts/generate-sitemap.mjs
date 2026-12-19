@@ -30,6 +30,7 @@ const urls = [
   { loc: "/reviews", priority: "0.7", changefreq: "weekly" },
   { loc: "/blog", priority: "0.8", changefreq: "weekly" },
   { loc: "/track", priority: "0.5", changefreq: "monthly" },
+  { loc: "/downloads", priority: "0.8", changefreq: "weekly" },
   { loc: "/privacy", priority: "0.3", changefreq: "yearly" },
   { loc: "/terms", priority: "0.3", changefreq: "yearly" },
   ...services.map((s) => ({ loc: `/services/${s.slug}`, priority: "0.7", changefreq: "monthly" })),

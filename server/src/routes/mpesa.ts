@@ -1,31 +1,100 @@
 import { Router } from "express";
 import { query, run } from "../db.js";
 
-// Optional M-Pesa STK push (Daraja). Set these in server/.env to enable:
-// MPESA_CONSUMER_KEY, MPESA_CONSUMER_SECRET, MPESA_SHORTCODE, MPESA_PASSKEY,
-// MPESA_CALLBACK_URL, MPESA_ENV (sandbox | production), MPESA_TX_TYPE.
+// PayHero M-Pesa STK push.
+// Set these in server/.env to enable:
+// PAYHERO_USERNAME, PAYHERO_PASSWORD, PAYHERO_CHANNEL_ID,
+// optional PAYHERO_CALLBACK_URL (default https://topazdigital.co.ke/api/mpesa/callback).
 const router = Router();
-const BASE = process.env.MPESA_ENV === "production" ? "https://api.safaricom.co.ke" : "https://sandbox.safaricom.co.ke";
+const PAYHERO_BASE = "https://backend.payhero.co.ke";
+const DEFAULT_CALLBACK = "https://topazdigital.co.ke/api/mpesa/callback";
 
-async function darajaToken() {
-  const key = process.env.MPESA_CONSUMER_KEY;
-  const secret = process.env.MPESA_CONSUMER_SECRET;
-  if (!key || !secret) throw Object.assign(new Error("M-Pesa is not configured"), { status: 503 });
-  const auth = Buffer.from(`${key}:${secret}`).toString("base64");
-  const r = await fetch(`${BASE}/oauth/v1/generate?grant_type=client_credentials`, {
-    headers: { Authorization: `Basic ${auth}` },
-  });
-  if (!r.ok) throw new Error("Could not get M-Pesa token");
-  const data: any = await r.json();
-  return data.access_token as string;
+function payheroAuth() {
+  const user = process.env.PAYHERO_USERNAME;
+  const pass = process.env.PAYHERO_PASSWORD;
+  if (!user || !pass) throw Object.assign(new Error("M-Pesa is not configured yet"), { status: 503 });
+  return "Basic " + Buffer.from(`${user}:${pass}`).toString("base64");
 }
 
+function normalizePhone(phone: string) {
+  const digits = String(phone || "").replace(/\D/g, "");
+  if (digits.startsWith("254")) return digits;
+  if (digits.startsWith("0")) return "254" + digits.slice(1);
+  if (digits.startsWith("7") || digits.startsWith("1")) return "254" + digits;
+  return digits;
+}
+
+function isPaidStatus(data: any) {
+  const s = String(data?.status || data?.response?.Status || "").toUpperCase();
+  return data?.success === true || s === "SUCCESS" || s === "SUCCESSFUL";
+}
+
+async function payheroStatus(reference: string) {
+  const r = await fetch(`${PAYHERO_BASE}/api/v2/transaction-status?reference=${encodeURIComponent(reference)}`, {
+    headers: { Authorization: payheroAuth() },
+    signal: AbortSignal.timeout(15000),
+  });
+  const data: any = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data?.message || data?.error || "Could not check payment status");
+  return data;
+}
+
+// Safaricom / PayHero sends the result here after the customer enters the PIN.
+router.post("/callback", async (req, res) => {
+  try {
+    const body = req.body || {};
+    const r = body.response || body;
+    const orderRef = String(r.ExternalReference || r.User_Reference || body.external_reference || "").trim().toUpperCase();
+    const transRef = String(r.Transaction_Reference || body.reference || r.CheckoutRequestID || "").trim();
+    const receipt = String(r.MPESA_Reference || r.MpesaReceiptNumber || "").trim();
+    const callbackOk =
+      body.status === true &&
+      (r.ResultCode === undefined || Number(r.ResultCode) === 0) &&
+      (!r.Status || /success/i.test(String(r.Status)));
+
+    if (orderRef) {
+      const rows = await query("SELECT id, status, payment_ref FROM orders WHERE ref = ?", [orderRef]);
+      if (rows.length && rows[0].status !== "paid") {
+        const order = rows[0];
+        if (callbackOk) {
+          // Confirm with PayHero before marking the order paid.
+          let verified = false;
+          let verifiedReceipt = receipt;
+          for (const ref of [transRef, order.payment_ref].filter(Boolean)) {
+            try {
+              const st = await payheroStatus(String(ref));
+              if (isPaidStatus(st)) {
+                verified = true;
+                verifiedReceipt = receipt || st.payment_reference || st.receipt || "";
+                break;
+              }
+            } catch (e: any) {
+              console.error("PayHero verify error:", e?.message || e);
+            }
+          }
+          if (verified) {
+            await run("UPDATE orders SET status = 'paid', payment_ref = ? WHERE id = ?", [
+              verifiedReceipt || transRef || order.payment_ref || null,
+              order.id,
+            ]);
+          }
+        } else {
+          await run("UPDATE orders SET status = 'payment_failed' WHERE id = ? AND status <> 'paid'", [order.id]);
+        }
+      }
+    }
+  } catch (e) {
+    console.error("PayHero callback error", e);
+  }
+  res.json({ ResultCode: 0, ResultDesc: "Accepted" });
+});
+
+// Start an STK push for an order.
 router.post("/stkpush", async (req, res) => {
   try {
     const { order_ref, phone } = req.body || {};
-    const digits = String(phone || "").replace(/\D/g, "");
-    const msisdn = digits.startsWith("254") ? digits : digits.startsWith("0") ? "254" + digits.slice(1) : "254" + digits;
-    if (!order_ref || msisdn.length !== 12) {
+    const phoneNumber = normalizePhone(phone);
+    if (!order_ref || phoneNumber.length !== 12) {
       return res.status(400).json({ error: "A valid order and phone number are required" });
     }
     const rows = await query("SELECT * FROM orders WHERE ref = ?", [String(order_ref).trim().toUpperCase()]);
@@ -33,55 +102,70 @@ router.post("/stkpush", async (req, res) => {
     const order = rows[0];
     if (order.status === "paid") return res.status(400).json({ error: "Order is already paid" });
 
-    const shortcode = process.env.MPESA_SHORTCODE || "174379";
-    const passkey = process.env.MPESA_PASSKEY;
-    const callback = process.env.MPESA_CALLBACK_URL;
-    if (!passkey || !callback) throw Object.assign(new Error("M-Pesa is not configured"), { status: 503 });
-
-    const token = await darajaToken();
-    const timestamp = new Date().toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
-    const password = Buffer.from(shortcode + passkey + timestamp).toString("base64");
+    const auth = payheroAuth();
+    const channelId = Number(process.env.PAYHERO_CHANNEL_ID || 0);
+    if (!channelId) throw Object.assign(new Error("M-Pesa is not configured yet"), { status: 503 });
     const amount = Math.max(1, Math.round(Number(order.amount) || 0));
-    const r = await fetch(`${BASE}/mpesa/stkpush/v1/processrequest`, {
+    const callbackUrl = process.env.PAYHERO_CALLBACK_URL || DEFAULT_CALLBACK;
+
+    const r = await fetch(`${PAYHERO_BASE}/api/v2/payments`, {
       method: "POST",
-      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      headers: { Authorization: auth, "Content-Type": "application/json" },
       body: JSON.stringify({
-        BusinessShortCode: shortcode,
-        Password: password,
-        Timestamp: timestamp,
-        TransactionType: process.env.MPESA_TX_TYPE || "CustomerPayBillOnline",
-        Amount: amount,
-        PartyA: msisdn,
-        PartyB: shortcode,
-        PhoneNumber: msisdn,
-        CallBackURL: callback,
-        AccountReference: order.ref,
-        TransactionDesc: "Topaz Digital order",
+        amount,
+        phone_number: phoneNumber,
+        channel_id: channelId,
+        provider: "m-pesa",
+        external_reference: order.ref,
+        customer_name: order.customer_name || "Customer",
+        callback_url: callbackUrl,
       }),
+      signal: AbortSignal.timeout(25000),
     });
-    const data: any = await r.json();
-    if (!r.ok || data.ResponseCode !== "0") {
-      return res.status(502).json({ error: data.errorMessage || data.ResponseDescription || "M-Pesa request failed" });
+    const data: any = await r.json().catch(() => ({}));
+    if (!r.ok || data.success === false || !data.reference) {
+      return res.status(502).json({ error: data.message || data.error || "M-Pesa request failed. Try again." });
     }
-    await run("UPDATE orders SET payment_ref = ? WHERE id = ?", [data.CheckoutRequestID, order.id]);
-    res.json({ ok: true, message: data.CustomerMessage || "Check your phone and enter your M-Pesa PIN.", checkoutRequestId: data.CheckoutRequestID });
+    await run("UPDATE orders SET payment_ref = ?, payment_method = 'mpesa' WHERE id = ?", [
+      String(data.reference),
+      order.id,
+    ]);
+    res.json({
+      ok: true,
+      message: "Check your phone and enter your M-Pesa PIN to complete payment.",
+      reference: data.reference,
+    });
   } catch (e: any) {
     res.status(e.status || 500).json({ error: e.message || "M-Pesa request failed" });
   }
 });
 
-// Safaricom calls this URL after the customer enters their PIN.
-router.post("/callback", async (req, res) => {
+// Poll the order status. If the callback was missed, ask PayHero directly.
+router.get("/status/:ref", async (req, res) => {
   try {
-    const cb = req.body?.Body?.stkCallback;
-    if (cb?.CheckoutRequestID) {
-      const status = cb.ResultCode === 0 ? "paid" : "payment_failed";
-      await run("UPDATE orders SET status = ? WHERE payment_ref = ?", [status, cb.CheckoutRequestID]);
+    const ref = String(req.params.ref || "").trim().toUpperCase();
+    const rows = await query("SELECT id, ref, status, payment_ref FROM orders WHERE ref = ?", [ref]);
+    if (!rows.length) return res.status(404).json({ error: "Order not found" });
+    let order = rows[0];
+    if (order.status === "pending" && order.payment_ref && process.env.PAYHERO_USERNAME && process.env.PAYHERO_PASSWORD) {
+      try {
+        const st = await payheroStatus(String(order.payment_ref));
+        if (isPaidStatus(st)) {
+          const receipt = st.payment_reference || st.receipt || order.payment_ref;
+          await run("UPDATE orders SET status = 'paid', payment_ref = ? WHERE id = ?", [receipt, order.id]);
+          order = { ...order, status: "paid", payment_ref: receipt };
+        } else if (String(st.status || "").toUpperCase() === "FAILED") {
+          await run("UPDATE orders SET status = 'payment_failed' WHERE id = ? AND status = 'pending'", [order.id]);
+          order = { ...order, status: "payment_failed" };
+        }
+      } catch (e: any) {
+        console.error("PayHero status error:", e?.message || e);
+      }
     }
-  } catch (e) {
-    console.error("M-Pesa callback error", e);
+    res.json({ ref: order.ref, status: order.status, receipt: order.status === "paid" ? order.payment_ref : null });
+  } catch (e: any) {
+    res.status(500).json({ error: e.message || "Could not check status" });
   }
-  res.json({ ResultCode: 0, ResultDesc: "Accepted" });
 });
 
 export default router;

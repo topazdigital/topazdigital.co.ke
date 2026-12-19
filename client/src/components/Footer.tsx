@@ -9,6 +9,7 @@ const quickLinks = [
   { to: "/work", label: "Our Work" },
   { to: "/services", label: "Services" },
   { to: "/cyber", label: "Cyber Services" },
+  { to: "/downloads", label: "Free Downloads" },
   { to: "/blog", label: "Guides & Tips" },
   { to: "/reviews", label: "Client Reviews" },
   { to: "/contact", label: "Contact" },

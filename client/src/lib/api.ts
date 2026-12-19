@@ -82,6 +82,7 @@ export const applicationsApi = {
 
 export const mpesaApi = {
   stkpush: (data: { order_ref: string; phone: string }) => api.post("/mpesa/stkpush", data).then((r) => r.data),
+  status: (ref: string) => api.get(`/mpesa/status/${encodeURIComponent(ref)}`).then((r) => r.data),
 };
 
 export const seoApi = {

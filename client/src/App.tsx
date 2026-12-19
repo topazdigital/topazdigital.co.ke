@@ -19,6 +19,7 @@ import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import Cart from "./pages/Cart";
 import Track from "./pages/Track";
+import Downloads from "./pages/Downloads";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import AdminLogin from "./pages/admin/Login";
@@ -57,6 +58,7 @@ export default function App() {
         <Route path="/blog/:slug" element={<BlogPost />} />
         <Route path="/cart" element={<Cart />} />
         <Route path="/track" element={<Track />} />
+        <Route path="/downloads" element={<Downloads />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />
       </Route>

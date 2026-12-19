@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -41,6 +41,41 @@ export default function Cart() {
   const [err, setErr] = useState("");
   const [result, setResult] = useState<OrderResult | null>(null);
   const [copied, setCopied] = useState(false);
+  const [payStatus, setPayStatus] = useState<"idle" | "pending" | "paid" | "failed">("idle");
+  const [receipt, setReceipt] = useState("");
+
+  useEffect(() => {
+    if (!result || !result.mpesaOk) return;
+    let stop = false;
+    const check = async () => {
+      try {
+        const s: any = await mpesaApi.status(result.ref);
+        if (stop) return true;
+        if (s.status === "paid") {
+          setPayStatus("paid");
+          setReceipt(s.receipt || "");
+          return true;
+        }
+        if (s.status === "payment_failed") {
+          setPayStatus("failed");
+          return true;
+        }
+      } catch {
+        // keep checking
+      }
+      return false;
+    };
+    check();
+    const id = setInterval(async () => {
+      if (await check()) clearInterval(id);
+    }, 4000);
+    const stopTimer = setTimeout(() => clearInterval(id), 180000);
+    return () => {
+      stop = true;
+      clearInterval(id);
+      clearTimeout(stopTimer);
+    };
+  }, [result]);
 
   const set = (key: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm({ ...form, [key]: e.target.value });
@@ -78,6 +113,8 @@ export default function Cart() {
       try {
         const m: any = await mpesaApi.stkpush({ order_ref: ref, phone: form.customer_phone });
         mpesaOk = true;
+        setPayStatus("pending");
+        setReceipt("");
         mpesaMessage = m.message || "Check your phone and enter your M-Pesa PIN to complete payment.";
       } catch (e: any) {
         mpesaMessage = e?.response?.data?.error || "";
@@ -152,10 +189,21 @@ export default function Cart() {
               </div>
 
               <div className="p-6 sm:p-8">
-                {result.mpesaOk ? (
+                {payStatus === "paid" ? (
                   <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800">
-                    <p className="font-extrabold">M-Pesa request sent to your phone.</p>
-                    <p className="mt-1 text-xs leading-relaxed">{result.mpesaMessage}</p>
+                    <p className="font-extrabold">Payment received. Thank you!</p>
+                    <p className="mt-1 text-xs leading-relaxed">
+                      We received KES {result.totalKes.toLocaleString()}{receipt ? ` (receipt ${receipt})` : ""}. We will send your download details on WhatsApp or email shortly.
+                    </p>
+                  </div>
+                ) : result.mpesaOk ? (
+                  <div className={`rounded-2xl border p-4 text-sm ${payStatus === "failed" ? "border-rose-200 bg-rose-50 text-rose-800" : "border-emerald-200 bg-emerald-50 text-emerald-800"}`}>
+                    <p className="font-extrabold">{payStatus === "failed" ? "M-Pesa payment was not completed." : "M-Pesa request sent to your phone."}</p>
+                    <p className="mt-1 text-xs leading-relaxed">
+                      {payStatus === "failed"
+                        ? "The prompt was cancelled or timed out. Place the order again to get a new prompt, or pay manually below."
+                        : `${result.mpesaMessage} Waiting for payment… this page updates automatically.`}
+                    </p>
                   </div>
                 ) : (
                   <div className="rounded-2xl border border-topaz-200 bg-topaz-50 p-4 text-sm text-navy-800">

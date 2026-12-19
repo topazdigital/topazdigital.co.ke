@@ -1,0 +1,325 @@
+[
+  {
+    "slug": "government-forms",
+    "title": "Government Forms & Applications",
+    "intro": "Official downloadable forms and application links for common Kenyan government services.",
+    "items": [
+      {
+        "name": "P3 Medical Examination Report Form",
+        "agency": "Kenya Police Service",
+        "what": "The police-issued form a doctor fills after an injury in a criminal case. It is free at any police station.",
+        "url": "https://nationalpolice.go.ke/sites/default/files/2024-08/P3%20%281%29.pdf",
+        "tag": "PDF",
+        "note": "Get it stamped at the police station before you go to a hospital."
+      },
+      {
+        "name": "Police Abstract Form",
+        "agency": "Kenya Police Service",
+        "what": "Ask for a certified extract of a police report. Used for lost documents, insurance and ID replacement.",
+        "url": "https://nationalpolice.go.ke/sites/default/files/2024-08/abstract%20form%20%281%29.pdf",
+        "tag": "PDF"
+      },
+      {
+        "name": "Police Accident Abstract Form",
+        "agency": "Kenya Police Service",
+        "what": "Extract of a police report on a road accident. Used for insurance claims.",
+        "url": "https://nationalpolice.go.ke/sites/default/files/2024-08/Accident%20Abstract.pdf",
+        "tag": "PDF"
+      },
+      {
+        "name": "All Kenya Police Forms",
+        "agency": "Kenya Police Service",
+        "what": "Official page that lists the P3 form, abstract form and accident abstract.",
+        "url": "https://kenyapolice.go.ke/forms",
+        "tag": "Official page"
+      },
+      {
+        "name": "Transfer of Motor Vehicle Ownership",
+        "agency": "NTSA",
+        "what": "Seller starts the transfer on the NTSA portal, buyer accepts, then the e-logbook is issued in the new owner's name.",
+        "url": "https://ntsa.go.ke/services/service/application-for-transfer-of-motor-vehicle-ownership-dispatch-of-logbook",
+        "tag": "Online service",
+        "note": "NTSA no longer uses the old paper Form C. The transfer is done online."
+      },
+      {
+        "name": "Duplicate e-Logbook",
+        "agency": "NTSA",
+        "what": "Apply for a new logbook when the old one is lost or damaged.",
+        "url": "https://ntsa.go.ke/services/service/application-for-duplicate-logbook",
+        "tag": "Online service"
+      },
+      {
+        "name": "NTSA Service Portal",
+        "agency": "NTSA",
+        "what": "Apply for driving licence renewal, duplicate licence, transfer of ownership, logbook and more.",
+        "url": "https://serviceportal.ntsa.go.ke/",
+        "tag": "Portal"
+      },
+      {
+        "name": "Certificate of Good Conduct (Police Clearance)",
+        "agency": "DCI",
+        "what": "Apply online for a police clearance certificate. The fingerprint form is generated after payment.",
+        "url": "https://www.dci.go.ke/police-clearance-certificate",
+        "tag": "Online service"
+      },
+      {
+        "name": "Kenya Passport Application",
+        "agency": "Immigration Services",
+        "what": "Apply, renew or replace a Kenyan passport on eCitizen.",
+        "url": "https://accounts.ecitizen.go.ke/en/services/national/passport-application",
+        "tag": "Online service"
+      },
+      {
+        "name": "Duplicate National ID",
+        "agency": "National Registration Bureau",
+        "what": "Replace a lost or damaged national ID card on eCitizen.",
+        "url": "https://nrb.ecitizen.go.ke/",
+        "tag": "Online service"
+      },
+      {
+        "name": "Birth Certificate",
+        "agency": "Civil Registration Services",
+        "what": "Register a birth and get a birth certificate.",
+        "url": "https://usajili.go.ke/current-birth-certificate",
+        "tag": "Official page"
+      },
+      {
+        "name": "Death Certificate",
+        "agency": "Civil Registration Services",
+        "what": "Get a death certificate where a burial permit exists.",
+        "url": "https://usajili.go.ke/current-death",
+        "tag": "Official page"
+      },
+      {
+        "name": "KRA PIN Registration",
+        "agency": "KRA",
+        "what": "Register a personal or business KRA PIN on iTax.",
+        "url": "https://www.kra.go.ke/individual/individual-pin-registration",
+        "tag": "Online service"
+      },
+      {
+        "name": "KRA Forms & Returns (P9, VAT, WHT and more)",
+        "agency": "KRA",
+        "what": "Official KRA forms and iTax download templates.",
+        "url": "https://www.kra.go.ke/publications",
+        "tag": "Official page"
+      },
+      {
+        "name": "P9 Form Template (2025)",
+        "agency": "KRA",
+        "what": "Annual PAYE certificate template from KRA.",
+        "url": "https://www.kra.go.ke/images/publications/P9-FORM-Template-2025.pdf",
+        "tag": "PDF"
+      },
+      {
+        "name": "Business Name Registration",
+        "agency": "Business Registration Service",
+        "what": "Register a business name or company on the BRS portal.",
+        "url": "https://brs.ecitizen.go.ke/",
+        "tag": "Online service"
+      },
+      {
+        "name": "BRS Forms (CR1, CR2, CR12 and more)",
+        "agency": "Business Registration Service",
+        "what": "Official company and business registration forms for download.",
+        "url": "https://brs.go.ke/forms",
+        "tag": "Official page"
+      },
+      {
+        "name": "Lands Forms (Ardhi House)",
+        "agency": "State Department for Lands",
+        "what": "Official land transfer, charge, search and consent forms.",
+        "url": "https://lands.go.ke/forms",
+        "tag": "Official page"
+      },
+      {
+        "name": "Application for Official Land Search (Form LRA 84)",
+        "agency": "State Department for Lands",
+        "what": "Paper form to apply for a search on a land title.",
+        "url": "https://lands.go.ke/sites/default/files/Ardhi%20Forms/Form-LRA-84-APPLICATION-FOR-OFFICIAL-SEARCH.doc",
+        "tag": "DOC"
+      },
+      {
+        "name": "Consent to Charge (Form LRA 55)",
+        "agency": "State Department for Lands",
+        "what": "Consent by a lender to a second or later charge over the same land.",
+        "url": "https://lands.go.ke/sites/default/files/Ardhi%20Forms/Form-LRA-55-CONSENT-FOR-SECOND-OR-SUBSEQUENT-CHARGE.doc",
+        "tag": "DOC"
+      },
+      {
+        "name": "Ardhisasa Land Search",
+        "agency": "Ministry of Lands",
+        "what": "Search land records online and apply for a search.",
+        "url": "https://ardhisasa.lands.go.ke/",
+        "tag": "Portal"
+      },
+      {
+        "name": "Family Court Forms (Succession & Limited Grants)",
+        "agency": "Judiciary of Kenya",
+        "what": "Court forms for succession, letters of administration and limited grants.",
+        "url": "https://judiciary.go.ke/download-category/family-court-matters",
+        "tag": "Official page"
+      },
+      {
+        "name": "Petition for Special Limited Grant (Form 85A)",
+        "agency": "Judiciary of Kenya",
+        "what": "Court petition for a limited grant, for example to collect assets or pay hospital bills.",
+        "url": "https://judiciary.go.ke/download/form-85a-petition-for-special-limited-grant",
+        "tag": "Official page"
+      },
+      {
+        "name": "Limited Grant ad Litem (Form 90B)",
+        "agency": "Judiciary of Kenya",
+        "what": "Court form for a limited grant to file or defend a case for an estate.",
+        "url": "https://judiciary.go.ke/download/form-90b-limited-rant-of-letters-of-administration-ad-litem-l-n-39-of-2009",
+        "tag": "Official page"
+      },
+      {
+        "name": "Petition for Letters of Administration (Form 80)",
+        "agency": "Judiciary of Kenya",
+        "what": "Court petition for letters of administration when a person dies without a will.",
+        "url": "https://judiciary.go.ke/download/form-80-petition-for-letters-of-administration-intestate",
+        "tag": "Official page"
+      },
+      {
+        "name": "M-Pesa Statement",
+        "agency": "Safaricom",
+        "what": "Get an e-stamped M-Pesa statement from the app or by dialling *334#.",
+        "url": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-you/manage-your-account/m-pesa-statement",
+        "tag": "Official page"
+      },
+      {
+        "name": "eCitizen Services",
+        "agency": "Government of Kenya",
+        "what": "The main portal for government services and payments.",
+        "url": "https://ecitizen.go.ke/",
+        "tag": "Portal"
+      }
+    ]
+  },
+  {
+    "slug": "motor-vehicle-sale-agreement",
+    "title": "Motor Vehicle Sale Agreement",
+    "intro": "What to use when you buy or sell a car or motorbike in Kenya.",
+    "items": [
+      {
+        "name": "Motor Vehicle Sale Agreement (private contract)",
+        "agency": "No official NTSA template",
+        "what": "NTSA does not publish a sale agreement form. The buyer and seller write their own agreement. It should show the price, date, make, model, chassis and engine numbers, both ID numbers, KRA PINs and signatures.",
+        "url": "https://ntsa.go.ke/services/service/application-for-transfer-of-motor-vehicle-ownership-dispatch-of-logbook",
+        "tag": "Guide",
+        "note": "Need a sale agreement drafted or typed for you? Send us a WhatsApp message. We can prepare one and help you start the NTSA transfer."
+      },
+      {
+        "name": "NTSA Transfer of Ownership",
+        "agency": "NTSA",
+        "what": "The official online step that moves the logbook to the buyer after the sale.",
+        "url": "https://ntsa.go.ke/services/service/application-for-transfer-of-motor-vehicle-ownership-dispatch-of-logbook",
+        "tag": "Online service"
+      },
+      {
+        "name": "NTSA Duplicate e-Logbook",
+        "agency": "NTSA",
+        "what": "Replace a lost or damaged logbook.",
+        "url": "https://ntsa.go.ke/services/service/application-for-duplicate-logbook",
+        "tag": "Online service"
+      }
+    ]
+  },
+  {
+    "slug": "printer-reset-tools",
+    "title": "Printer Reset Links & Adjustment Programs",
+    "intro": "Tools to reset ink pad counters, fix “Service Required” messages and service Epson, Canon, Brother and HP printers.",
+    "warning": "Some printer tools are not released by the printer maker. Only download from the pages below. Do not turn off your antivirus to run printer software. Resetting the counter does not empty the waste ink pad — get the pad cleaned or replaced.",
+    "items": [
+      {
+        "name": "WicReset Utility (WIC)",
+        "agency": "WIC",
+        "what": "Reads and resets waste ink counters, prints error codes and does maintenance on Epson inkjet printers (and some Canon models). The tool is free. Reset keys are paid.",
+        "url": "https://www.wic.support/download",
+        "tag": "Epson · Free tool",
+        "note": "Free trial key resets once to 80%. A full reset key is bought from the WIC site."
+      },
+      {
+        "name": "WicReset Supported Printers List",
+        "agency": "WIC",
+        "what": "Check if your Epson or Canon model works with WicReset before you buy a reset key.",
+        "url": "https://www.wic.support/supported-printers-models-list",
+        "tag": "Model list"
+      },
+      {
+        "name": "Epson Official Downloads & Support",
+        "agency": "Epson",
+        "what": "Official drivers, manuals and firmware tools for Epson printers.",
+        "url": "https://download-center.epson.com/",
+        "tag": "Official · Free"
+      },
+      {
+        "name": "Epson Ink Pad Reset Utility FAQ",
+        "agency": "Epson",
+        "what": "Epson explains the “Service Required” ink pad message and the official repair options.",
+        "url": "https://epson.com/support/epson-ink-pad-reset-utility-faqs",
+        "tag": "Official guide"
+      },
+      {
+        "name": "2manuals Epson Service Programs",
+        "agency": "Third party",
+        "what": "Paid Epson adjustment programs for many models. Not released by Epson.",
+        "url": "https://www.2manuals.com/ap.php",
+        "tag": "Third party · Paid",
+        "note": "Unofficial software. Check the model, region and seller before you pay."
+      },
+      {
+        "name": "Canon IJ Printer Assistant Tool",
+        "agency": "Canon",
+        "what": "Official Canon tool to check ink levels and run maintenance. It does not reset the waste ink absorber counter.",
+        "url": "https://support.usa.canon.com/kb/s/article/ART175840",
+        "tag": "Official · Free"
+      },
+      {
+        "name": "Brother Support & Downloads",
+        "agency": "Brother",
+        "what": "Official drivers, firmware update tool and setup utilities for Brother printers.",
+        "url": "https://support.brother.com/",
+        "tag": "Official · Free"
+      },
+      {
+        "name": "HP Printer Firmware Updates",
+        "agency": "HP",
+        "what": "Official firmware updates and support for HP printers.",
+        "url": "https://support.hp.com/us-en/document/ish_1776648-1643972-16",
+        "tag": "Official · Free"
+      },
+      {
+        "name": "HP Restore Factory Defaults",
+        "agency": "HP",
+        "what": "Official steps to reset an HP printer to factory settings.",
+        "url": "https://support.hp.com/us-en/document/ish_9170867-9170913-16",
+        "tag": "Official guide"
+      },
+      {
+        "name": "Samsung Printer Diagnostics",
+        "agency": "HP / Samsung",
+        "what": "Official diagnostic tool for Samsung printers. It does not reset waste ink counters.",
+        "url": "https://support.hp.com/in-en/document/c05808585",
+        "tag": "Official · Free"
+      },
+      {
+        "name": "WIC Reset Service in Nairobi (Vandeberg)",
+        "agency": "Local service provider",
+        "what": "Nairobi shop that offers Epson WIC reset and waste ink pad service.",
+        "url": "https://www.vandebergimagingsupplies.com/epson-wic-reset-services",
+        "tag": "Local service",
+        "note": "Not affiliated with Topaz Digital. Confirm the price and warranty before you visit."
+      },
+      {
+        "name": "Reset Keys by M-Pesa (Magic Colors)",
+        "agency": "Local service provider",
+        "what": "Sells Epson WIC reset keys by M-Pesa.",
+        "url": "https://magicolors.biz/reset-codes",
+        "tag": "Local service",
+        "note": "Not affiliated with Topaz Digital. Confirm the price before you pay."
+      }
+    ]
+  }
+]
