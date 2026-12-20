@@ -27,7 +27,7 @@ import trackRoutes from "./routes/track.js";
 import blogsRoutes from "./routes/blogs.js";
 import imageRoutes from "./routes/images.js";
 import { getPageMeta, injectMeta } from "./lib/shareMeta.js";
-import { adminGate, adminGateEntry } from "./middleware/adminGate.js";
+import { adminGate, adminGatePage, adminGateSubmit } from "./middleware/adminGate.js";
 
 dotenv.config();
 
@@ -62,7 +62,8 @@ app.get("/api/health/db", async (_req, res) => {
 
 // Hidden admin entry. A correct key sets a private cookie, then opens the login page.
 const gateLimiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 20, standardHeaders: true, legacyHeaders: false });
-app.get("/admin-access", gateLimiter, adminGateEntry);
+app.get("/admin-access", gateLimiter, adminGatePage);
+app.post("/admin-access", gateLimiter, adminGateSubmit);
 
 app.use("/api/auth", authRoutes);
 app.use("/api/services", servicesRoutes);

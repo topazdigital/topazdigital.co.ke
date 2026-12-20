@@ -57,11 +57,12 @@ Push to GitHub, then pull on your server and run `npm install && npm run build &
 ### Admin access
 - The admin area is private. Without the access cookie, `/admin` and every `/admin/*` page return a plain 404.
 - Set `ADMIN_KEY` in `server/.env` (at least 16 characters; generate it with `openssl rand -hex 24`).
-- Open the private entry link once per browser: `https://topazdigital.co.ke/admin-access?key=YOUR_ADMIN_KEY`. It sets an HttpOnly cookie for 30 days and opens the login page.
+- Open `https://topazdigital.co.ke/admin-access` and type the `ADMIN_KEY`. The direct link `https://topazdigital.co.ke/admin-access?key=YOUR_ADMIN_KEY` also works. A correct key sets an HttpOnly cookie for 180 days and opens the login page. On a new PC or browser, enter the key once more.
 - Every admin API also needs the same access cookie, plus the signed-in admin token. Requests without it return 404.
 - Login allows 10 failed attempts per 15 minutes per IP. `/admin-access` allows 20 tries per 15 minutes per IP.
 - The panel is not linked from any public page. `robots.txt` no longer lists it, and admin pages send `noindex` and `X-Robots-Tag: noindex, nofollow`.
-- Logout clears both the login token and the access cookie. Keep the entry link in a password manager.
+- Logout clears both the login token and the access cookie. The next sign-in on that browser needs the key again.
+- Change the admin password in **Admin > Settings > Change password**. The panel has no default-password warning; use a password you do not use on other sites.
 - If `ADMIN_KEY` is missing or shorter than 16 characters, the admin area stays closed (404) until it is set and the server is restarted.
 
 ### Public website

@@ -46,6 +46,26 @@ router.post("/register", adminGate, async (req, res) => {
 
 router.post("/logout", adminGateLogout);
 
+router.post("/change-password", authMiddleware, async (req: AuthRequest, res) => {
+  const { currentPassword, newPassword } = req.body || {};
+  if (!currentPassword || !newPassword) {
+    return res.status(400).json({ error: "Enter your current password and a new password" });
+  }
+  if (String(newPassword).length < 8) {
+    return res.status(400).json({ error: "New password must be at least 8 characters" });
+  }
+  if (String(newPassword) === String(currentPassword)) {
+    return res.status(400).json({ error: "New password must be different from the current password" });
+  }
+  const rows = await query("SELECT * FROM admins WHERE id = ?", [req.admin?.id]);
+  if (!rows.length) return res.status(404).json({ error: "Admin not found" });
+  const ok = await bcrypt.compare(String(currentPassword), rows[0].password_hash);
+  if (!ok) return res.status(400).json({ error: "Current password is not correct" });
+  const hash = await bcrypt.hash(String(newPassword), 10);
+  await run("UPDATE admins SET password_hash = ? WHERE id = ?", [hash, rows[0].id]);
+  res.json({ ok: true });
+});
+
 router.get("/me", adminGate, authMiddleware, async (req: AuthRequest, res) => {
   res.json({ ok: true, admin: req.admin });
 });
