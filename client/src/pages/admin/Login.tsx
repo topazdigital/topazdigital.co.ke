@@ -105,7 +105,7 @@ export default function AdminLogin() {
                   id="admin-email"
                   required
                   type="email"
-                  placeholder="admin@topazdigital.co.ke"
+                  placeholder="you@example.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="input-base !pl-11"
@@ -136,10 +136,6 @@ export default function AdminLogin() {
               {loading ? "Signing in…" : "Sign In"} <ArrowRight size={17} />
             </button>
           </form>
-
-          <div className="mt-5 rounded-2xl border border-navy-100 bg-[#f8faff] px-4 py-3 text-xs leading-relaxed text-navy-600">
-            <span className="font-extrabold text-navy-900">First time here?</span> Use the default login from your setup guide, then change it in Settings.
-          </div>
 
           <Link to="/" className="mt-6 inline-flex items-center justify-center gap-1.5 text-xs font-bold text-navy-500 transition hover:text-brand-700">
             <ArrowLeft size={14} /> Back to website

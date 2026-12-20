@@ -1,4 +1,4 @@
-import { NavLink, Outlet, useNavigate } from "react-router-dom";
+import { NavLink, Outlet } from "react-router-dom";
 import React from "react";
 import { Helmet } from "react-helmet-async";
 import {
@@ -18,7 +18,7 @@ import {
   Globe2,
 } from "lucide-react";
 import Brand from "./Brand";
-import { setToken } from "@/lib/api";
+import { api, setToken } from "@/lib/api";
 
 const items = [
   { to: "/admin", label: "Dashboard", icon: LayoutDashboard },
@@ -35,11 +35,13 @@ const items = [
 ];
 
 export default function AdminLayout({ children }: { children?: React.ReactNode }) {
-  const nav = useNavigate();
   const logout = () => {
     localStorage.removeItem("topaz_admin_token");
     setToken(null);
-    nav("/admin/login");
+    api
+      .post("/auth/logout")
+      .catch(() => {})
+      .finally(() => window.location.assign("/"));
   };
 
   return (

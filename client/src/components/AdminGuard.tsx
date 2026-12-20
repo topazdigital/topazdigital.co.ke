@@ -29,7 +29,7 @@ export default function AdminGuard({ children }: { children: ReactNode }) {
       })
       .catch((e: any) => {
         if (cancelled) return;
-        if (e?.response?.status === 401) {
+        if ([401, 403, 404].includes(e?.response?.status)) {
           localStorage.removeItem("topaz_admin_token");
           setToken(null);
           setStatus("denied");

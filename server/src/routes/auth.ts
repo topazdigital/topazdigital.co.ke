@@ -1,11 +1,23 @@
 import { Router } from "express";
 import bcrypt from "bcryptjs";
+import rateLimit from "express-rate-limit";
 import { query, run } from "../db.js";
 import { signToken, authMiddleware, AuthRequest } from "../middleware/auth.js";
+import { adminGate, adminGateLogout } from "../middleware/adminGate.js";
 
 const router = Router();
 
-router.post("/login", async (req, res) => {
+// Slow down password guessing: 10 failed attempts per IP in 15 minutes.
+const loginLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  max: 10,
+  skipSuccessfulRequests: true,
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { error: "Too many login attempts. Try again in 15 minutes." },
+});
+
+router.post("/login", adminGate, loginLimiter, async (req, res) => {
   const { email, password } = req.body || {};
   if (!email || !password) return res.status(400).json({ error: "Email and password required" });
   const rows = await query("SELECT * FROM admins WHERE email = ?", [email]);
@@ -17,7 +29,7 @@ router.post("/login", async (req, res) => {
   res.json({ token, admin: { id: admin.id, email: admin.email, name: admin.name } });
 });
 
-router.post("/register", async (req, res) => {
+router.post("/register", adminGate, async (req, res) => {
   // Only allow if no admins exist (bootstrap) OR via admin token
   const count = await query("SELECT COUNT(*) c FROM admins");
   if (Number(count[0].c) > 0) {
@@ -32,7 +44,9 @@ router.post("/register", async (req, res) => {
   res.json({ token, admin: { id: r.insertId, email, name } });
 });
 
-router.get("/me", authMiddleware, async (req: AuthRequest, res) => {
+router.post("/logout", adminGateLogout);
+
+router.get("/me", adminGate, authMiddleware, async (req: AuthRequest, res) => {
   res.json({ ok: true, admin: req.admin });
 });
 

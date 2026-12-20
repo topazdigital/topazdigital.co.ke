@@ -27,6 +27,7 @@ import trackRoutes from "./routes/track.js";
 import blogsRoutes from "./routes/blogs.js";
 import imageRoutes from "./routes/images.js";
 import { getPageMeta, injectMeta } from "./lib/shareMeta.js";
+import { adminGate, adminGateEntry } from "./middleware/adminGate.js";
 
 dotenv.config();
 
@@ -59,6 +60,10 @@ app.get("/api/health/db", async (_req, res) => {
   }
 });
 
+// Hidden admin entry. A correct key sets a private cookie, then opens the login page.
+const gateLimiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 20, standardHeaders: true, legacyHeaders: false });
+app.get("/admin-access", gateLimiter, adminGateEntry);
+
 app.use("/api/auth", authRoutes);
 app.use("/api/services", servicesRoutes);
 app.use("/api/cyber", cyberRoutes);
@@ -68,13 +73,16 @@ app.use("/api/hosting", hostingRoutes);
 app.use("/api/domains", domainsRoutes);
 app.use("/api/contact", contactRoutes);
 app.use("/api/seo", seoRoutes);
-app.use("/api/admin", adminRoutes);
+app.use("/api/admin", adminGate, adminRoutes);
 app.use("/api/settings", settingsRoutes);
 app.use("/api/orders", ordersRoutes);
 app.use("/api/applications", applicationsRoutes);
 app.use("/api/mpesa", mpesaRoutes);
 app.use("/api/track", trackRoutes);
 app.use("/api/blogs", blogsRoutes);
+
+// The admin area is private. Without the access cookie, /admin is a plain 404.
+app.use("/admin", adminGate);
 
 // Keep admin pages out of search engines
 app.use(["/admin", "/admin/login"], (_req, res, next) => {

@@ -19,12 +19,12 @@ mysql -u root -p < database/schema.sql
 ```
 cd server
 cp .env.example .env
-# edit .env with DB credentials and JWT_SECRET
+# edit .env with DB credentials, JWT_SECRET and ADMIN_KEY (openssl rand -hex 24)
 npm install
 npm run seed   # seeds admin, services, cyber services, products, etc.
 npm run dev    # http://localhost:4000
 ```
-Default admin: admin@topazdigital.co.ke / Topaz@2026
+Default admin: admin@topazdigital.co.ke / Topaz@2026 (change this password after setup; never keep the default on the live site)
 
 ### 3. Client
 ```
@@ -55,9 +55,14 @@ Push to GitHub, then pull on your server and run `npm install && npm run build &
 ## What was added (December 2026)
 
 ### Admin access
-- Every `/admin` page is now guarded. A visitor who is not logged in is sent to `/admin/login`.
-- The admin area is not linked from any public page. It is blocked in `robots.txt`, has `noindex` meta tags, and `/admin*` sends `X-Robots-Tag: noindex, nofollow`.
-- Login only needs the admin email and password from `admins`. Frontend visitors never log in.
+- The admin area is private. Without the access cookie, `/admin` and every `/admin/*` page return a plain 404.
+- Set `ADMIN_KEY` in `server/.env` (at least 16 characters; generate it with `openssl rand -hex 24`).
+- Open the private entry link once per browser: `https://topazdigital.co.ke/admin-access?key=YOUR_ADMIN_KEY`. It sets an HttpOnly cookie for 30 days and opens the login page.
+- Every admin API also needs the same access cookie, plus the signed-in admin token. Requests without it return 404.
+- Login allows 10 failed attempts per 15 minutes per IP. `/admin-access` allows 20 tries per 15 minutes per IP.
+- The panel is not linked from any public page. `robots.txt` no longer lists it, and admin pages send `noindex` and `X-Robots-Tag: noindex, nofollow`.
+- Logout clears both the login token and the access cookie. Keep the entry link in a password manager.
+- If `ADMIN_KEY` is missing or shorter than 16 characters, the admin area stays closed (404) until it is set and the server is restarted.
 
 ### Public website
 - Homepage "Our Work" grid with 9 real live client sites, plus a team section on About.

@@ -32,6 +32,7 @@ api.interceptors.response.use(
 export const authApi = {
   login: (email: string, password: string) => api.post("/auth/login", { email, password }),
   me: () => api.get("/auth/me").then((r) => r.data),
+  logout: () => api.post("/auth/logout"),
 };
 
 export const servicesApi = {
