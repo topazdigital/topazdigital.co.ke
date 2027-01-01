@@ -23,6 +23,7 @@ jobs:
             git pull --ff-only origin main
             npm install --no-audit --no-fund
             npm run build
+            npm --workspace server run seed
             pm2 restart topaz --update-env
             sleep 3
             curl -fsS https://topazdigital.co.ke/ >/dev/null

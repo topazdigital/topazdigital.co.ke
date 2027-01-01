@@ -10579,112 +10579,8 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
-  {
-    slug: "how-to-accept-mpesa-on-website",
-    title: "How to Accept M-Pesa Payments on Your Website",
-    excerpt: "Let customers pay you by M-Pesa straight from your website. Here is how it works, what you need and the common pitfalls.",
-    category: "Web & Business",
-    date: "2027-01-01",
-    readTime: "6 min read",
-    image: "/images/workspace.webp",
-    accent: "from-emerald-600 to-brand-800",
-    sections: [
-      {
-        heading: "How M-Pesa online payments work",
-        paragraphs: [
-          "Your website sends the payment request to an M-Pesa payment gateway. The customer enters their phone number, gets a prompt on their phone, enters their PIN, and the payment is confirmed. Your website then shows a success message and records the order.",
-        ],
-      },
-      {
-        heading: "What you need",
-        list: [
-          "A registered business or a Paybill/Till number.",
-          "An M-Pesa payment gateway account (for example Safaricom Daraja, or a reseller gateway).",
-          "A website with a checkout page.",
-          "A developer to connect the gateway to your website.",
-        ],
-      },
-      {
-        heading: "Steps at a high level",
-        list: [
-          "Register for a Paybill or Till number for your business.",
-          "Apply for API access on the Daraja portal or through your gateway provider.",
-          "Get your consumer key, consumer secret and passkey.",
-          "Your developer adds the STK Push (prompt) and callback to your website.",
-          "Test with small amounts before going live.",
-          "Monitor payments and reconcile them with your orders.",
-        ],
-      },
-      {
-        heading: "Common pitfalls",
-        paragraphs: [
-          "Do not share your API keys publicly or in your website code. Keep them on the server only.",
-          "Always verify payments on the server, not in the browser, so customers cannot fake a payment.",
-          "Test the callback URL properly; missed callbacks mean missed orders.",
-          "Keep records of every transaction reference for support and accounting.",
-        ],
-      },
-      {
-        heading: "We can build this for you",
-        paragraphs: [
-          "We build websites with M-Pesa checkout for Kenyan businesses. Tell us what you sell and we will quote a clear price and timeline.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "how-to-set-up-whatsapp-business",
-    title: "How to Set Up WhatsApp Business for Your Company",
-    excerpt: "WhatsApp Business makes your company look professional and helps you reply faster. Here is how to set it up and use it well.",
-    category: "Web & Business",
-    date: "2027-01-01",
-    readTime: "5 min read",
-    image: "/images/hero-woman.webp",
-    accent: "from-brand-600 to-topaz-500",
-    sections: [
-      {
-        heading: "Why use WhatsApp Business",
-        paragraphs: [
-          "WhatsApp Business is free and gives your company a profile, business hours, quick replies and labels. Customers in Kenya already use WhatsApp, so meeting them there removes friction.",
-        ],
-      },
-      {
-        heading: "Set up your profile",
-        list: [
-          "Download WhatsApp Business from the app store.",
-          "Register with your business phone number.",
-          "Add your business name, category, description and address.",
-          "Add your website link and email address.",
-          "Set business hours and a welcome message.",
-        ],
-      },
-      {
-        heading: "Tools that save time",
-        list: [
-          "Quick replies for common questions.",
-          "Labels to organise chats by status, for example new, pending and done.",
-          "Catalogue to show products and prices.",
-          "Away messages when you are closed.",
-          "Short links and QR codes to share your number.",
-        ],
-      },
-      {
-        heading: "Good habits",
-        list: [
-          "Reply within a few hours during business hours.",
-          "Keep your profile photo and description up to date.",
-          "Do not spam customers with broadcasts.",
-          "Use a separate number for business, not your personal one.",
-        ],
-      },
-      {
-        heading: "Connect WhatsApp to your website",
-        paragraphs: [
-          "Add a WhatsApp chat button to your website so visitors can message you with one tap. We add this to every site we build, along with a pre-filled message for each page.",
-        ],
-      },
-    ],
-  },
+
+
 
   {
     slug: "how-to-register-limited-company-kenya",
@@ -10816,93 +10712,8 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 
-  {
-    slug: "how-to-register-for-vat-kenya",
-    title: "How to Register for VAT on iTax (Kenya)",
-    excerpt: "If your business turnover crosses the VAT threshold, you must register for VAT on iTax. Here is what you need and the steps to follow.",
-    category: "KRA & Tax",
-    date: "2026-12-23",
-    readTime: "4 min read",
-    accent: "from-brand-600 to-topaz-500",
-    sections: [
-      {
-        heading: "When to register",
-        paragraphs: [
-          "VAT registration is required when your annual taxable turnover reaches the threshold set by KRA. Voluntary registration is also possible. Check the current threshold on the KRA website before you apply.",
-        ],
-      },
-      {
-        heading: "What you need",
-        list: [
-          "Your KRA PIN and iTax password.",
-          "Business registration certificate and details.",
-          "Bank account details for the business.",
-          "Physical address and contact details.",
-        ],
-      },
-      {
-        heading: "Steps on iTax",
-        list: [
-          "Log in to itax.kra.go.ke with your PIN and password.",
-          "Open Registration and choose the VAT registration option.",
-          "Fill in the business details and submit the required documents.",
-          "Submit the application and note the reference number.",
-          "Wait for approval and download your VAT certificate.",
-        ],
-      },
-      {
-        heading: "After registration",
-        paragraphs: [
-          "Once registered, you must file VAT returns and charge VAT on your sales. Keep proper records of sales and purchases. Ask us on WhatsApp if you need help with filing.",
-        ],
-      },
-    ],
-  },
-  {
-    slug: "how-to-apply-work-permit-kenya",
-    title: "How to Apply for a Work Permit in Kenya",
-    excerpt: "Foreign nationals who want to work in Kenya need a work permit. Here is an overview of the classes, documents and steps.",
-    category: "Immigration",
-    date: "2026-12-24",
-    readTime: "5 min read",
-    accent: "from-topaz-500 to-brand-700",
-    sections: [
-      {
-        heading: "Know the permit class",
-        paragraphs: [
-          "Work permits in Kenya are issued in classes (A, B, C, D, G and others) depending on the type of work. The class you apply for depends on your role, skills and investment. Check the Directorate of Immigration Services for the current list and fees.",
-        ],
-      },
-      {
-        heading: "What you generally need",
-        list: [
-          "A valid passport and visa.",
-          "An application form from the immigration portal.",
-          "A job offer or contract from a Kenyan employer.",
-          "Academic and professional certificates.",
-          "A police clearance certificate from your home country.",
-          "Company documents if the employer is a company.",
-        ],
-      },
-      {
-        heading: "Steps",
-        list: [
-          "Open the immigration services portal and create or log in to your account.",
-          "Choose the work permit application for the correct class.",
-          "Fill in the form and upload all required documents.",
-          "Pay the application fee shown on the portal.",
-          "Submit and track the status on the portal.",
-          "If approved, collect the permit or follow the instructions given.",
-        ],
-      },
-      {
-        heading: "Tips",
-        paragraphs: [
-          "Processing can take several weeks. Apply well before you start work. Fees and requirements change, so confirm the latest details on the official immigration website. We can help you prepare and check your documents.",
-        ],
-      },
-    ],
-  },
+
+
   {
     slug: "how-to-get-helb-compliance-certificate",
     title: "How to Get a HELB Compliance Certificate",
@@ -11023,42 +10834,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
-  {
-    slug: "how-to-renew-passport-kenya",
-    title: "How to Renew a Kenyan Passport",
-    excerpt: "Renewing a passport is simpler than a first application. Here is what to prepare and the steps on eCitizen.",
-    category: "eCitizen",
-    date: "2026-12-28",
-    readTime: "4 min read",
-    accent: "from-emerald-600 to-brand-800",
-    sections: [
-      {
-        heading: "What you need",
-        list: [
-          "Your current or expired passport.",
-          "Your national ID.",
-          "Passport photos that meet the stated rules.",
-          "An eCitizen account.",
-        ],
-      },
-      {
-        heading: "Steps",
-        list: [
-          "Log in to eCitizen and open Immigration Services.",
-          "Choose passport renewal and fill in the form.",
-          "Upload the required documents and pay the fee shown.",
-          "Download and print the application form and receipt.",
-          "Book an appointment and present your documents in person.",
-        ],
-      },
-      {
-        heading: "Tips",
-        paragraphs: [
-          "Apply well before your passport expires, especially if you plan to travel. Check that your name and details match your ID. Keep your old passport until the new one is issued.",
-        ],
-      },
-    ],
-  },
+
 
 ];
 
