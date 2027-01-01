@@ -162,6 +162,11 @@ export default function Cyber() {
             </div>
           </div>
 
+          <div className="mt-4 flex items-start gap-2 rounded-2xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-xs font-semibold text-emerald-800">
+            <ShieldCheck size={16} className="mt-0.5 shrink-0 text-emerald-600" />
+            <span>Security promise: we never ask for your SHA password or PIN. We only need the details required to process your request.</span>
+          </div>
+
           <div className="mt-7 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-sm font-semibold text-navy-600">
               Showing <span className="text-navy-950">{filtered.length}</span> of {items.length} services
@@ -247,7 +252,7 @@ export default function Cyber() {
             {[
               { title: "Clear requirements", desc: "We tell you exactly what to bring or send before you pay." },
               { title: "Fast turnaround", desc: "Many services are completed the same day." },
-              { title: "Private & secure", desc: "Your personal documents are handled with care." },
+              { title: "Private & secure", desc: "Your personal documents are handled with care. We never ask for your SHA password or PIN." },
             ].map((x) => (
               <div key={x.title} className="flex items-start gap-3 rounded-2xl border border-navy-100 bg-white p-4 shadow-card sm:p-5">
                 <CheckCircle2 size={19} className="mt-0.5 shrink-0 text-topaz-500" />
