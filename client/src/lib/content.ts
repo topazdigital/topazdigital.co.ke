@@ -10945,6 +10945,121 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 
+
+  {
+    slug: "how-to-register-sim-card-kenya",
+    title: "How to Register or Update Your SIM Card in Kenya",
+    excerpt: "SIM registration is required by law. Here is how to register a new line or update your details with your operator.",
+    category: "Telecom",
+    date: "2026-12-26",
+    readTime: "3 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "Your national ID card.",
+          "The SIM card and the phone it is used in.",
+          "Your KRA PIN if the operator asks for it.",
+        ],
+      },
+      {
+        heading: "How to register",
+        list: [
+          "Visit an authorised agent or shop of your mobile operator (Safaricom, Airtel or Telkom).",
+          "Present your original national ID.",
+          "The agent captures your details and a photo where required.",
+          "You receive a confirmation SMS when registration is complete.",
+        ],
+      },
+      {
+        heading: "Updating details",
+        paragraphs: [
+          "If your ID, name or other details change, visit an authorised agent with your new ID to update your SIM records. Do not share your SIM or ID with strangers. If a line is registered in your name that you do not use, report it to your operator.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-tsc-transfer",
+    title: "How to Apply for a TSC Transfer (Teachers)",
+    excerpt: "Teachers can request a transfer through the TSC online portal. Here is what to prepare and how the process works.",
+    category: "TSC & Education",
+    date: "2026-12-27",
+    readTime: "4 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "Who can apply",
+        paragraphs: [
+          "Registered teachers who have served in their current station for the required period can apply for a transfer. Transfers depend on available vacancies and approval by TSC.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your TSC number and portal login.",
+          "Current school and station details.",
+          "Preferred county or station.",
+          "Supporting documents if requested, such as a medical or security report.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Log in to the TSC online portal with your TSC number.",
+          "Open the transfer application section.",
+          "Fill in your current and preferred station details.",
+          "Upload any required documents.",
+          "Submit and note the reference number.",
+          "Check the portal regularly for updates and respond to any TSC requests.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Apply during the official transfer windows announced by TSC. Keep your contact details up to date. Ask us on WhatsApp if you need help preparing your documents.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-renew-passport-kenya",
+    title: "How to Renew a Kenyan Passport",
+    excerpt: "Renewing a passport is simpler than a first application. Here is what to prepare and the steps on eCitizen.",
+    category: "eCitizen",
+    date: "2026-12-28",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "What you need",
+        list: [
+          "Your current or expired passport.",
+          "Your national ID.",
+          "Passport photos that meet the stated rules.",
+          "An eCitizen account.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Log in to eCitizen and open Immigration Services.",
+          "Choose passport renewal and fill in the form.",
+          "Upload the required documents and pay the fee shown.",
+          "Download and print the application form and receipt.",
+          "Book an appointment and present your documents in person.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Apply well before your passport expires, especially if you plan to travel. Check that your name and details match your ID. Keep your old passport until the new one is issued.",
+        ],
+      },
+    ],
+  },
+
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
