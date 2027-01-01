@@ -5,7 +5,7 @@ import { servicesApi } from "@/lib/api";
 import SEO from "@/components/SEO";
 import PageHero from "@/components/PageHero";
 import CtaBanner from "@/components/CtaBanner";
-import ServiceIcon, { tones } from "@/components/ServiceIcon";
+import ServiceIcon from "@/components/ServiceIcon";
 import FaqSection from "@/components/FaqSection";
 import { Squiggle } from "@/components/Brand";
 import { fallbackServices } from "@/lib/fallback";
@@ -144,16 +144,20 @@ export default function Services() {
           <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
             {shown.map((s, i) => {
               const accents = ["from-brand-600 to-brand-400","from-topaz-500 to-topaz-300","from-violet-600 to-violet-400","from-emerald-600 to-emerald-400","from-rose-500 to-rose-300","from-sky-600 to-sky-400"];
+              const bgs = ["from-brand-100 via-brand-50 to-white","from-topaz-100 via-topaz-50 to-white","from-violet-100 via-violet-50 to-white","from-emerald-100 via-emerald-50 to-white","from-rose-100 via-rose-50 to-white","from-sky-100 via-sky-50 to-white"];
+              const iconGrads = ["bg-gradient-to-br from-brand-500 to-brand-700","bg-gradient-to-br from-topaz-400 to-topaz-600","bg-gradient-to-br from-violet-500 to-violet-700","bg-gradient-to-br from-emerald-500 to-emerald-700","bg-gradient-to-br from-rose-400 to-rose-600","bg-gradient-to-br from-sky-500 to-sky-700"];
               const accent = accents[i % accents.length];
-              const tone = tones[i % tones.length];
+              const bg = bgs[i % bgs.length];
+              const iconGrad = iconGrads[i % iconGrads.length];
               return (
-              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-navy-100/80 bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:border-brand-200 hover:shadow-soft">
+              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className={`group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-navy-100/80 bg-gradient-to-br ${bg} shadow-card transition-all duration-300 hover:-translate-y-2 hover:border-brand-200 hover:shadow-soft`}>
+                <div className={`pointer-events-none absolute -right-12 -top-12 h-44 w-44 rounded-full bg-gradient-to-br ${accent} opacity-25 blur-3xl transition-opacity duration-300 group-hover:opacity-45`} aria-hidden="true" />
                 <div className={`h-1.5 w-full bg-gradient-to-r ${accent}`} aria-hidden="true" />
                 <div className="relative flex-1 p-4 sm:p-6">
                   <div className="flex items-start justify-between gap-3">
-                    <span className={`relative flex h-12 w-12 items-center justify-center rounded-2xl ${tone} shadow-sm transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 sm:h-14 sm:w-14`}>
+                    <span className={`relative flex h-12 w-12 items-center justify-center rounded-2xl ${iconGrad} text-white shadow-md transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 sm:h-14 sm:w-14`}>
                       <ServiceIcon name={s.icon} size={24} />
-                      <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-white text-[9px] font-extrabold text-navy-950 shadow-sm">{String(i + 1).padStart(2, "0")}</span>
+                      <span className={`absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-gradient-to-br ${accent} text-[9px] font-extrabold text-white shadow-sm`}>{String(i + 1).padStart(2, "0")}</span>
                     </span>
                     <span className="rounded-full bg-[#f5f8ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-navy-500">
                       {s.category}
