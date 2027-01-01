@@ -10815,6 +10815,136 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+
+  {
+    slug: "how-to-register-for-vat-kenya",
+    title: "How to Register for VAT on iTax (Kenya)",
+    excerpt: "If your business turnover crosses the VAT threshold, you must register for VAT on iTax. Here is what you need and the steps to follow.",
+    category: "KRA & Tax",
+    date: "2026-12-23",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "When to register",
+        paragraphs: [
+          "VAT registration is required when your annual taxable turnover reaches the threshold set by KRA. Voluntary registration is also possible. Check the current threshold on the KRA website before you apply.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your KRA PIN and iTax password.",
+          "Business registration certificate and details.",
+          "Bank account details for the business.",
+          "Physical address and contact details.",
+        ],
+      },
+      {
+        heading: "Steps on iTax",
+        list: [
+          "Log in to itax.kra.go.ke with your PIN and password.",
+          "Open Registration and choose the VAT registration option.",
+          "Fill in the business details and submit the required documents.",
+          "Submit the application and note the reference number.",
+          "Wait for approval and download your VAT certificate.",
+        ],
+      },
+      {
+        heading: "After registration",
+        paragraphs: [
+          "Once registered, you must file VAT returns and charge VAT on your sales. Keep proper records of sales and purchases. Ask us on WhatsApp if you need help with filing.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-apply-work-permit-kenya",
+    title: "How to Apply for a Work Permit in Kenya",
+    excerpt: "Foreign nationals who want to work in Kenya need a work permit. Here is an overview of the classes, documents and steps.",
+    category: "Immigration",
+    date: "2026-12-24",
+    readTime: "5 min read",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "Know the permit class",
+        paragraphs: [
+          "Work permits in Kenya are issued in classes (A, B, C, D, G and others) depending on the type of work. The class you apply for depends on your role, skills and investment. Check the Directorate of Immigration Services for the current list and fees.",
+        ],
+      },
+      {
+        heading: "What you generally need",
+        list: [
+          "A valid passport and visa.",
+          "An application form from the immigration portal.",
+          "A job offer or contract from a Kenyan employer.",
+          "Academic and professional certificates.",
+          "A police clearance certificate from your home country.",
+          "Company documents if the employer is a company.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Open the immigration services portal and create or log in to your account.",
+          "Choose the work permit application for the correct class.",
+          "Fill in the form and upload all required documents.",
+          "Pay the application fee shown on the portal.",
+          "Submit and track the status on the portal.",
+          "If approved, collect the permit or follow the instructions given.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Processing can take several weeks. Apply well before you start work. Fees and requirements change, so confirm the latest details on the official immigration website. We can help you prepare and check your documents.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-helb-compliance-certificate",
+    title: "How to Get a HELB Compliance Certificate",
+    excerpt: "A HELB compliance certificate shows you have no outstanding HELB loan issues. Here is how to get one on the HELB portal.",
+    category: "Education & Funding",
+    date: "2026-12-25",
+    readTime: "3 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "What it is",
+        paragraphs: [
+          "A HELB compliance certificate confirms that you have no outstanding HELB loan issues or that your account is in good standing. Employers and some organisations ask for it before hiring.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your national ID and KRA PIN.",
+          "Your HELB account details and application number.",
+          "A phone number and email you can access.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Log in to the HELB or HEF portal with your account.",
+          "Open the certificate or clearance section.",
+          "Check that your loan account shows no outstanding issues.",
+          "Apply for the compliance certificate and pay any fee shown.",
+          "Download the certificate once it is issued.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "If you have an outstanding loan, clear it or arrange a payment plan first. Processing times vary. Ask us on WhatsApp if you need help with your HELB account.",
+        ],
+      },
+    ],
+  },
+
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
