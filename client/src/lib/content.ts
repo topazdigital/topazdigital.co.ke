@@ -10685,6 +10685,136 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+
+  {
+    slug: "how-to-register-limited-company-kenya",
+    title: "How to Register a Limited Company in Kenya on eCitizen",
+    excerpt: "A private limited company is separate from you and protects your personal assets. Here is what it costs, what you need and the steps on BRS.",
+    category: "Business",
+    date: "2026-12-20",
+    readTime: "5 min read",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "Company or business name?",
+        paragraphs: [
+          "A business name is owned by you as a person. A limited company is a separate legal entity with its own KRA PIN and bank account. It costs more and takes longer, but it protects your personal assets and is better for growth and partners.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "An eCitizen account and KRA PINs for all directors and shareholders.",
+          "Three to five company name choices.",
+          "IDs and passport photos of directors and shareholders.",
+          "Shareholding details: who owns what percentage.",
+          "A registered office address in Kenya.",
+          "M-Pesa or a card to pay the fee (KES 10,650 for a private company).",
+        ],
+      },
+      {
+        heading: "Steps on BRS",
+        list: [
+          "Log in to eCitizen and open Business Registration Service (BRS).",
+          "Choose Companies Registry Services, then Make Application.",
+          "Choose Registration of a Private Limited Company and fill in the CR1 details.",
+          "Enter the directors, shareholders, share capital and registered office.",
+          "Upload signed forms and the required documents.",
+          "Submit and pay. The certificate is usually issued in a few working days.",
+        ],
+      },
+      {
+        heading: "After registration",
+        paragraphs: [
+          "Download your Certificate of Incorporation and get a company KRA PIN. Then open a bank account, register for eTIMS if you sell goods or services, and get any licences your trade needs.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-county-business-permit-kenya",
+    title: "How to Get a County Single Business Permit in Kenya",
+    excerpt: "After registering a business, you need a county single business permit to trade legally. Here is what it costs, where to apply and how to renew.",
+    category: "Business",
+    date: "2026-12-21",
+    readTime: "4 min read",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "What a single business permit is",
+        paragraphs: [
+          "A single business permit is the licence your county government issues to allow you to trade within that county. It is separate from BRS registration and must be renewed every year.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "Your BRS certificate (business name or company).",
+          "Your KRA PIN certificate.",
+          "National ID of the owner or director.",
+          "Lease agreement or proof of business premises.",
+          "Physical address and business type.",
+        ],
+      },
+      {
+        heading: "How to apply",
+        list: [
+          "Visit your county revenue office or the county online portal for your county.",
+          "Fill in the single business permit application form.",
+          "Submit your documents and pay the fee based on your business type and size.",
+          "Collect the permit certificate or download it if the county offers online issuance.",
+          "Renew before the expiry date each year to avoid penalties.",
+        ],
+      },
+      {
+        heading: "Tips",
+        paragraphs: [
+          "Fees vary by county and by the size and type of business. Some counties also require a health certificate or a fire certificate for certain trades. Ask us on WhatsApp if you are not sure which permits your business needs.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-register-nssf-kenya",
+    title: "How to Register for NSSF in Kenya",
+    excerpt: "Employers and the self-employed must register with NSSF. Here is how to register, contribute and check your statement.",
+    category: "KRA & Tax",
+    date: "2026-12-22",
+    readTime: "4 min read",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Who must register",
+        paragraphs: [
+          "Employers must register with NSSF and remit contributions for their employees. Self-employed people can also register and save for retirement. NSSF registration is free.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "National ID and KRA PIN.",
+          "For employers: business registration certificate and details of employees.",
+          "A valid phone number and email address.",
+        ],
+      },
+      {
+        heading: "How to register",
+        list: [
+          "Open the NSSF self-service portal or visit an NSSF office or Huduma Centre.",
+          "Choose the member or employer registration option.",
+          "Fill in your details and submit the required documents.",
+          "Receive your NSSF number and save it safely.",
+          "Start contributing monthly as required by law.",
+        ],
+      },
+      {
+        heading: "Contributions and checks",
+        paragraphs: [
+          "Contribution rates follow the NSSF Act and may change over time. Employers must remit on time to avoid penalties. You can check your statement on the NSSF portal or at an NSSF office.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
