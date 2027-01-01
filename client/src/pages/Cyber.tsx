@@ -181,28 +181,34 @@ export default function Cyber() {
             </div>
           ) : (
             <div className="mt-5 grid gap-3 sm:mt-6 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-              {shown.map((c) => {
+              {shown.map((c, i) => {
                 const style = categoryStyles[c.category] || categoryStyles.Other;
+                const accents = ["from-brand-600 to-brand-400","from-topaz-500 to-topaz-300","from-violet-600 to-violet-400","from-emerald-600 to-emerald-400","from-rose-500 to-rose-300","from-sky-600 to-sky-400"];
+                const accent = accents[i % accents.length];
                 return (
-                  <Link key={c.id || c.slug} to={`/cyber/${c.slug}`} className="card card-hover group flex flex-col p-4 sm:p-5">
-                    <div className="flex items-start justify-between gap-3">
-                      <span className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${style.tone} transition-transform duration-300 group-hover:scale-110`}>
-                        <ServiceIcon name={style.icon} size={21} />
-                      </span>
-                      <span className="rounded-full bg-topaz-50 px-3 py-1.5 text-xs font-extrabold text-topaz-700">
-                        KES {Number(c.price).toLocaleString()}
-                      </span>
-                    </div>
-                    <p className="mt-3 text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600 sm:mt-4">{c.category}</p>
-                    <h3 className="mt-1 font-display text-[15px] font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:text-base">{c.title}</h3>
-                    <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{c.short_desc}</p>
-                    <div className="mt-3 flex items-center justify-between gap-3 border-t border-dashed border-navy-100 pt-2.5 sm:mt-4 sm:pt-3.5">
-                      <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy-500">
-                        <Clock3 size={13} className="text-brand-500" /> {c.turnaround || "Fast"}
-                      </span>
-                      <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-brand-600">
-                        View details <ArrowRight size={13} className="transition group-hover:translate-x-0.5" />
-                      </span>
+                  <Link key={c.id || c.slug} to={`/cyber/${c.slug}`} className="group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-navy-100/80 bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:border-brand-200 hover:shadow-soft">
+                    <div className={`h-1.5 w-full bg-gradient-to-r ${accent}`} aria-hidden="true" />
+                    <div className="relative flex-1 p-4 sm:p-5">
+                      <div className="flex items-start justify-between gap-3">
+                        <span className={`relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl ${style.tone} shadow-sm transition-all duration-300 group-hover:scale-110 group-hover:rotate-3`}>
+                          <ServiceIcon name={style.icon} size={21} />
+                          <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-white text-[9px] font-extrabold text-navy-950 shadow-sm">{String(i + 1).padStart(2, "0")}</span>
+                        </span>
+                        <span className="rounded-full bg-topaz-50 px-3 py-1.5 text-xs font-extrabold text-topaz-700">
+                          KES {Number(c.price).toLocaleString()}
+                        </span>
+                      </div>
+                      <p className="mt-3 text-[10px] font-extrabold uppercase tracking-[0.16em] text-brand-600 sm:mt-4">{c.category}</p>
+                      <h3 className="mt-1 font-display text-[15px] font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:text-base">{c.title}</h3>
+                      <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:text-sm">{c.short_desc}</p>
+                      <div className="mt-3 flex items-center justify-between gap-3 border-t border-dashed border-navy-100 pt-2.5 sm:mt-4 sm:pt-3.5">
+                        <span className="flex items-center gap-1.5 text-[11px] font-bold text-navy-500">
+                          <Clock3 size={13} className="text-brand-500" /> {c.turnaround || "Fast"}
+                        </span>
+                        <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-brand-600">
+                          View details <ArrowRight size={13} className="transition group-hover:translate-x-0.5" />
+                        </span>
+                      </div>
                     </div>
                   </Link>
                 );

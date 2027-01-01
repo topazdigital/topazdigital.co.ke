@@ -142,35 +142,44 @@ export default function Services() {
           </p>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-            {shown.map((s, i) => (
-              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="card card-hover group flex flex-col p-4 sm:p-6">
-                <div className="flex items-center justify-between gap-3">
-                  <span className={`flex h-10 w-10 items-center justify-center rounded-2xl sm:h-12 sm:w-12 ${tones[i % tones.length]} transition-transform duration-300 group-hover:scale-110`}>
-                    <ServiceIcon name={s.icon} size={22} />
-                  </span>
-                  <span className="rounded-full bg-[#f5f8ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-navy-500">
-                    {s.category}
-                  </span>
-                </div>
-                <h3 className="mt-3 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:mt-5 sm:text-lg">{s.title}</h3>
-                <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:line-clamp-3 sm:text-sm">{s.short_desc}</p>
-                <div className="mt-3 flex items-end justify-between gap-3 border-t border-dashed border-navy-100 pt-3 sm:mt-5 sm:pt-4">
-                  <div>
-                    {s.price_from > 0 ? (
-                      <>
-                        <p className="text-[10px] font-bold uppercase tracking-wider text-navy-400">From</p>
-                        <p className="font-display text-base font-extrabold text-navy-950 sm:text-lg">KES {Number(s.price_from).toLocaleString()}</p>
-                      </>
-                    ) : (
-                      <p className="text-sm font-extrabold text-navy-950">Custom quote</p>
-                    )}
+            {shown.map((s, i) => {
+              const accents = ["from-brand-600 to-brand-400","from-topaz-500 to-topaz-300","from-violet-600 to-violet-400","from-emerald-600 to-emerald-400","from-rose-500 to-rose-300","from-sky-600 to-sky-400"];
+              const accent = accents[i % accents.length];
+              const tone = tones[i % tones.length];
+              return (
+              <Link key={s.id || s.slug} to={`/services/${s.slug}`} className="group relative flex flex-col overflow-hidden rounded-[1.75rem] border border-navy-100/80 bg-white shadow-card transition-all duration-300 hover:-translate-y-2 hover:border-brand-200 hover:shadow-soft">
+                <div className={`h-1.5 w-full bg-gradient-to-r ${accent}`} aria-hidden="true" />
+                <div className="relative flex-1 p-4 sm:p-6">
+                  <div className="flex items-start justify-between gap-3">
+                    <span className={`relative flex h-12 w-12 items-center justify-center rounded-2xl ${tone} shadow-sm transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 sm:h-14 sm:w-14`}>
+                      <ServiceIcon name={s.icon} size={24} />
+                      <span className="absolute -bottom-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-white text-[9px] font-extrabold text-navy-950 shadow-sm">{String(i + 1).padStart(2, "0")}</span>
+                    </span>
+                    <span className="rounded-full bg-[#f5f8ff] px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-navy-500">
+                      {s.category}
+                    </span>
                   </div>
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-50 text-brand-600 transition group-hover:bg-topaz-500 group-hover:text-white">
-                    <ArrowUpRight size={17} />
-                  </span>
+                  <h3 className="mt-4 font-display text-base font-extrabold leading-snug text-navy-950 transition group-hover:text-brand-700 sm:mt-5 sm:text-lg">{s.title}</h3>
+                  <p className="mt-1.5 line-clamp-2 flex-1 text-xs leading-relaxed text-navy-600 sm:mt-2 sm:line-clamp-3 sm:text-sm">{s.short_desc}</p>
+                  <div className="mt-4 flex items-end justify-between gap-3 border-t border-dashed border-navy-100 pt-3 sm:mt-5 sm:pt-4">
+                    <div>
+                      {s.price_from > 0 ? (
+                        <>
+                          <p className="text-[10px] font-bold uppercase tracking-wider text-navy-400">From</p>
+                          <p className="font-display text-base font-extrabold text-navy-950 sm:text-lg">KES {Number(s.price_from).toLocaleString()}</p>
+                        </>
+                      ) : (
+                        <p className="text-sm font-extrabold text-navy-950">Custom quote</p>
+                      )}
+                    </div>
+                    <span className={`flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br ${accent} text-white shadow-sm transition group-hover:scale-110`}>
+                      <ArrowUpRight size={17} />
+                    </span>
+                  </div>
                 </div>
               </Link>
-            ))}
+              );
+            })}
           </div>
 
           {filtered.length > limit && (
