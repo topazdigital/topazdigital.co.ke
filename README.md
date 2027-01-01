@@ -50,6 +50,19 @@ Server serves the built client from client/dist.
 - Admin panel: dashboard, products, services, cyber, messages, SEO, settings
 - Per-page SEO meta
 
+## Automatic deploy from GitHub (optional)
+
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. On every push to `main` it SSHs into the VPS, pulls, builds and restarts PM2.
+
+To enable it, add these repository secrets in GitHub (Settings → Secrets and variables → Actions):
+
+- `VPS_HOST`: your server IP, for example `157.250.205.180`
+- `VPS_USER`: the SSH user, for example `root` or your deploy user
+- `VPS_SSH_KEY`: a private SSH key that can log in to that user and run `git`, `npm` and `pm2`
+- `VPS_PORT`: optional, defaults to 22
+
+The deploy user must already have the repo cloned at `~/topaz`, Node.js and PM2 installed, and permission to restart the `topaz` process. Test the workflow once with the manual "Run workflow" button before relying on it.
+
 ## Deploy
 Push to GitHub, then pull on your server and run `npm install && npm run build && npm start` with MySQL configured.
 ## What was added (December 2026)

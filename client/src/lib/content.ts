@@ -10391,6 +10391,300 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "how-to-choose-web-hosting-plan-kenya",
+    title: "How to Choose the Right Web Hosting Plan in Kenya",
+    excerpt: "Shared, VPS or cloud? This guide explains the differences in plain English and helps you pick a plan that fits your website and your budget.",
+    category: "Domains & Hosting",
+    date: "2027-01-01",
+    readTime: "6 min read",
+    image: "/images/skyline.webp",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Start with what your website needs",
+        paragraphs: [
+          "The right hosting plan depends on your website, not on the biggest plan you can afford. A simple business website with a few pages has very different needs from a busy online store.",
+          "Before you compare prices, write down three things: how many visitors you expect each month, whether you need email accounts, and whether you or your developer will manage the server.",
+        ],
+      },
+      {
+        heading: "The three common types",
+        list: [
+          "Shared web hosting: your website shares a server with other websites. It is the cheapest and easiest option. Good for small business sites, blogs and simple landing pages.",
+          "VPS hosting: you get your own slice of a server with dedicated memory and root access. Good for busy sites, custom apps and developers who want control.",
+          "Managed cloud hosting: the host runs and maintains the server for you. Good when you want no technical work at all.",
+        ],
+      },
+      {
+        heading: "Questions to ask before you pay",
+        list: [
+          "Is SSL (HTTPS) included, and is it free?",
+          "Are backups included, and how often are they taken?",
+          "How much storage and bandwidth do you get?",
+          "Can you upgrade later without moving your website?",
+          "Who answers when something breaks, and how fast?",
+        ],
+      },
+      {
+        heading: "A simple rule of thumb",
+        paragraphs: [
+          "Start with shared hosting for a new or small website. Move to VPS or managed cloud when your site is slow, your traffic grows, or you run a custom application. You can upgrade later, so do not overpay on day one.",
+          "If you are unsure, tell us about your website and your expected visitors. We will recommend a plan honestly, even if the answer is the cheapest one.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-point-domain-to-hosting",
+    title: "How to Point Your Domain to Your Hosting (Nameservers)",
+    excerpt: "Bought a domain and hosting from different places? This guide shows how to connect them with nameservers, step by step.",
+    category: "Domains & Hosting",
+    date: "2027-01-01",
+    readTime: "5 min read",
+    image: "/images/skyline.webp",
+    accent: "from-topaz-500 to-brand-700",
+    sections: [
+      {
+        heading: "What nameservers do",
+        paragraphs: [
+          "Nameservers tell the internet where your website lives. When someone types your domain, the nameservers send them to your hosting server. If the nameservers are wrong, your website will not open even if everything else is set up.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "The login for your domain (where you bought the domain).",
+          "The nameserver addresses from your hosting provider, usually two addresses like ns1.example.com and ns2.example.com.",
+          "A little patience: changes can take a few minutes to a few hours to spread across the internet.",
+        ],
+      },
+      {
+        heading: "Steps",
+        list: [
+          "Log in to your domain registrar and open the domain management page.",
+          "Find the nameservers or DNS settings section.",
+          "Replace the existing nameservers with the ones your hosting provider gave you.",
+          "Save the changes and wait for them to take effect.",
+          "Check your website in a private browser window. If it still does not open after a few hours, contact support.",
+        ],
+      },
+      {
+        heading: "Common mistakes",
+        paragraphs: [
+          "Do not change nameservers and DNS records at the same time unless you know what you are doing. Pick one method: nameservers or manual DNS records.",
+          "If your email stops working after the change, your MX records may need to be added again on the new hosting side. Ask your host to check.",
+          "When in doubt, send us your domain and hosting logins on WhatsApp and we will connect them for you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-install-wordpress-kenya",
+    title: "How to Install WordPress on Your Hosting (Beginner Guide)",
+    excerpt: "WordPress powers many Kenyan business websites. Here is how to install it on cPanel hosting, step by step, with no coding.",
+    category: "Domains & Hosting",
+    date: "2027-01-01",
+    readTime: "6 min read",
+    image: "/images/workspace.webp",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "Before you start",
+        list: [
+          "An active hosting plan with cPanel access.",
+          "Your domain pointed to the hosting (nameservers set).",
+          "A strong password for your WordPress admin account.",
+          "A few minutes and a phone or computer.",
+        ],
+      },
+      {
+        heading: "Install with Softaculous (easiest)",
+        list: [
+          "Log in to cPanel and open Softaculous Apps Installer.",
+          "Choose WordPress and click Install.",
+          "Pick your domain from the list.",
+          "Set the site name, admin username and a strong password.",
+          "Choose a language and click Install.",
+          "Wait for the success message, then open yourwebsite.com/wp-admin to log in.",
+        ],
+      },
+      {
+        heading: "After installation",
+        list: [
+          "Delete the default sample post and page.",
+          "Install a lightweight theme and only the plugins you need.",
+          "Turn on automatic updates for WordPress core and plugins.",
+          "Add an SSL certificate (Let's Encrypt) so your site uses HTTPS.",
+          "Set up backups and test restoring them once.",
+        ],
+      },
+      {
+        heading: "When to ask for help",
+        paragraphs: [
+          "If you see a white screen, a database connection error or a 500 error, do not panic. Take a screenshot and send it to your host. Most problems are small and quick to fix.",
+          "If you would rather not do this yourself, we install WordPress, set up email and build the site for you. Ask for a quote.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-business-email",
+    title: "How to Set Up a Professional Business Email (you@yourdomain.com)",
+    excerpt: "A business email builds trust. This guide shows how to create mailboxes on your domain and use them on your phone and computer.",
+    category: "Domains & Hosting",
+    date: "2027-01-01",
+    readTime: "5 min read",
+    image: "/images/workspace.webp",
+    accent: "from-violet-600 to-brand-700",
+    sections: [
+      {
+        heading: "Why a business email matters",
+        paragraphs: [
+          "An email like info@yourdomain.com looks more professional than a free Gmail or Yahoo address. It also keeps your business communication separate from your personal mail.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "A domain name you own.",
+          "Hosting that includes email, or a separate email service.",
+          "Access to your domain's DNS or nameservers.",
+        ],
+      },
+      {
+        heading: "Steps on cPanel hosting",
+        list: [
+          "Log in to cPanel and open Email Accounts.",
+          "Create a mailbox such as info@yourdomain.com with a strong password.",
+          "Set the mailbox size limit.",
+          "Open Webmail to send and receive mail in the browser.",
+          "Add the account to your phone or email app using the IMAP settings shown in cPanel.",
+        ],
+      },
+      {
+        heading: "Keep your email safe",
+        list: [
+          "Use a strong, unique password for each mailbox.",
+          "Turn on two-step verification if your host supports it.",
+          "Do not share mailbox passwords in WhatsApp groups.",
+          "Back up important emails by exporting them.",
+        ],
+      },
+      {
+        heading: "Need help?",
+        paragraphs: [
+          "If your emails are not arriving, check spam folders, mailbox size limits and DNS records (MX). Send us a message and we will check everything for you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-accept-mpesa-on-website",
+    title: "How to Accept M-Pesa Payments on Your Website",
+    excerpt: "Let customers pay you by M-Pesa straight from your website. Here is how it works, what you need and the common pitfalls.",
+    category: "Web & Business",
+    date: "2027-01-01",
+    readTime: "6 min read",
+    image: "/images/workspace.webp",
+    accent: "from-emerald-600 to-brand-800",
+    sections: [
+      {
+        heading: "How M-Pesa online payments work",
+        paragraphs: [
+          "Your website sends the payment request to an M-Pesa payment gateway. The customer enters their phone number, gets a prompt on their phone, enters their PIN, and the payment is confirmed. Your website then shows a success message and records the order.",
+        ],
+      },
+      {
+        heading: "What you need",
+        list: [
+          "A registered business or a Paybill/Till number.",
+          "An M-Pesa payment gateway account (for example Safaricom Daraja, or a reseller gateway).",
+          "A website with a checkout page.",
+          "A developer to connect the gateway to your website.",
+        ],
+      },
+      {
+        heading: "Steps at a high level",
+        list: [
+          "Register for a Paybill or Till number for your business.",
+          "Apply for API access on the Daraja portal or through your gateway provider.",
+          "Get your consumer key, consumer secret and passkey.",
+          "Your developer adds the STK Push (prompt) and callback to your website.",
+          "Test with small amounts before going live.",
+          "Monitor payments and reconcile them with your orders.",
+        ],
+      },
+      {
+        heading: "Common pitfalls",
+        paragraphs: [
+          "Do not share your API keys publicly or in your website code. Keep them on the server only.",
+          "Always verify payments on the server, not in the browser, so customers cannot fake a payment.",
+          "Test the callback URL properly; missed callbacks mean missed orders.",
+          "Keep records of every transaction reference for support and accounting.",
+        ],
+      },
+      {
+        heading: "We can build this for you",
+        paragraphs: [
+          "We build websites with M-Pesa checkout for Kenyan businesses. Tell us what you sell and we will quote a clear price and timeline.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "how-to-set-up-whatsapp-business",
+    title: "How to Set Up WhatsApp Business for Your Company",
+    excerpt: "WhatsApp Business makes your company look professional and helps you reply faster. Here is how to set it up and use it well.",
+    category: "Web & Business",
+    date: "2027-01-01",
+    readTime: "5 min read",
+    image: "/images/hero-woman.webp",
+    accent: "from-brand-600 to-topaz-500",
+    sections: [
+      {
+        heading: "Why use WhatsApp Business",
+        paragraphs: [
+          "WhatsApp Business is free and gives your company a profile, business hours, quick replies and labels. Customers in Kenya already use WhatsApp, so meeting them there removes friction.",
+        ],
+      },
+      {
+        heading: "Set up your profile",
+        list: [
+          "Download WhatsApp Business from the app store.",
+          "Register with your business phone number.",
+          "Add your business name, category, description and address.",
+          "Add your website link and email address.",
+          "Set business hours and a welcome message.",
+        ],
+      },
+      {
+        heading: "Tools that save time",
+        list: [
+          "Quick replies for common questions.",
+          "Labels to organise chats by status, for example new, pending and done.",
+          "Catalogue to show products and prices.",
+          "Away messages when you are closed.",
+          "Short links and QR codes to share your number.",
+        ],
+      },
+      {
+        heading: "Good habits",
+        list: [
+          "Reply within a few hours during business hours.",
+          "Keep your profile photo and description up to date.",
+          "Do not spam customers with broadcasts.",
+          "Use a separate number for business, not your personal one.",
+        ],
+      },
+      {
+        heading: "Connect WhatsApp to your website",
+        paragraphs: [
+          "Add a WhatsApp chat button to your website so visitors can message you with one tap. We add this to every site we build, along with a pre-filled message for each page.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
