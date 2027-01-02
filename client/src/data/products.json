@@ -988,5 +988,53 @@
     "original_price": 69,
     "image_url": "/api/img/2026/11/renewora_flutter_subscription_tracker_app_with_laravel_cloud_backup_65848738.jpg",
     "featured": 0
+  },
+  {
+    "slug": "ai-betting-tips-platform-source-code",
+    "title": "Betting Tips & Predictions Platform – Full Source Code",
+    "category": "source-code",
+    "subcategory": "nextjs",
+    "description": "Complete source code for a sports betting tips and predictions platform. Next.js web app with match cards, odds, jackpot picks, live scores, tip history, result tracking and an admin area. You get the full code, setup guide and .env.example. Add your own data feeds, payment keys and branding. Single-project licence. Demo on request.",
+    "price": 149,
+    "original_price": 249,
+    "image_url": "/images/products/betting-platform-source-code.webp",
+    "featured": 1,
+    "source_url": ""
+  },
+  {
+    "slug": "dating-chat-network-source-code",
+    "title": "Dating & Chat Network – Full Source Code",
+    "category": "source-code",
+    "subcategory": "react",
+    "description": "Complete source code for a dating and chat platform. Member profiles, photo uploads, location and goal filters, matches, private chat, online status and an admin dashboard. Built with React and a Node API. You get the full code, setup guide and .env.example. Use your own brand, payments and email settings. Single-project licence. Demo on request.",
+    "price": 129,
+    "original_price": 199,
+    "image_url": "/images/products/dating-network-source-code.webp",
+    "featured": 1,
+    "source_url": ""
+  },
+  {
+    "slug": "adult-dating-chat-app-source-code",
+    "title": "Adult Dating & Private Chat App – Full Source Code (18+)",
+    "category": "source-code",
+    "subcategory": "nextjs",
+    "description": "18+ only. Complete source code for an adult dating and private chat app. Profile cards, private messages, online status, photo gallery, age gate and admin moderation tools. Built with Next.js and a Node API. You get the full code, setup guide and .env.example. Use your own brand, payments and hosting. Single-project licence. Demo on request.",
+    "price": 99,
+    "original_price": 159,
+    "image_url": "/images/products/adult-dating-chat-source-code.webp",
+    "featured": 0,
+    "source_url": ""
+  },
+  {
+    "slug": "directory-listings-platform-source-code",
+    "title": "Directory & Classified Listings Platform – Full Source Code",
+    "category": "source-code",
+    "subcategory": "react",
+    "description": "Complete source code for a directory and classified listings site. Search, city and category filters, listing cards, verified badges, detail pages, contact forms and an admin panel. Built with React and a Node API. You get the full code, setup guide and .env.example. Add your own categories, cities and pricing. Single-project licence. Demo on request.",
+    "price": 89,
+    "original_price": 149,
+    "image_url": "/images/products/directory-listings-source-code.webp",
+    "featured": 0,
+    "source_url": ""
   }
 ]

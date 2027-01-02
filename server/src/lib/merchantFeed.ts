@@ -25,6 +25,7 @@ const CATEGORY_NAMES: Record<string, string> = {
   html: "HTML Templates",
   "cms-theme": "CMS Themes",
   game: "Games",
+  "source-code": "Source Code",
 };
 
 function xmlEscape(value: string): string {

@@ -15,6 +15,7 @@ const PAGE_SIZE = 12;
 
 const cats = [
   { v: "", l: "All" },
+  { v: "source-code", l: "Source Code" },
   { v: "wordpress", l: "WordPress" },
   { v: "app-mobile", l: "Mobile Apps" },
   { v: "scripts", l: "Scripts" },
