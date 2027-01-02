@@ -62,6 +62,7 @@ const credits: Record<string, string> = {
   "/images/blog/best-antivirus.webp": "Photo: The White House, Public domain, via Wikimedia Commons",
   "/images/blog/best-pos-systems.webp": "Photo: ZidaneHartono, CC BY-SA 4.0, via Wikimedia Commons",
   "/images/blog/best-design-tools.webp": "Photo: MariaCl, CC BY-SA 4.0, via Wikimedia Commons",
+  "/images/blog/best-shopping-malls.webp": "Photo: Cactus0625, CC BY-SA 4.0, via Wikimedia Commons",
   "/images/blog/kra.jpg": "Photo: Arthur Buliva, CC BY-SA 3.0, via Wikimedia Commons",
   "/images/blog/vehicles.jpg": "Photo: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
   "/images/blog/money.jpg": "Photo: Fiona Graham, CC BY-SA 2.0, via Wikimedia Commons",
