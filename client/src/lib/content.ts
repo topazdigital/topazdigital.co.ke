@@ -8553,7 +8553,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Who the fund supports",
         paragraphs: [
-          "The Youth Enterprise Development Fund (YEDF) supports Kenyan youth aged 18 to 35 with loans, business development support and training. It works through groups and youth-owned enterprises and aims to help young people start or grow income-generating activities. Products, limits and terms change, so confirm current details on the [YEDF website](https://www.yedf.go.ke) or at a YEDF office.",
+          "The Youth Enterprise Development Fund (YEDF) supports Kenyan youth aged 18 to 35 with loans, business development support and training. It works through groups and youth-owned enterprises and aims to help young people start or grow income-generating activities. Products, limits and terms change, so confirm current details on the [YEDF website](https://www.youthfund.go.ke/) or at a YEDF office.",
         ],
       },
       {
@@ -8766,7 +8766,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Clear customs and get support",
         paragraphs: [
-          "Your clearing agent handles the customs export entry. Keep copies of the invoice, packing list, transport documents, certificates and payment receipts. Register with the relevant trade bodies if your product needs a licence. The [Kenya Export Promotion and Branding Agency](https://www.keproba.go.ke) and county trade offices can guide new exporters on markets, training and trade fairs.",
+          "Your clearing agent handles the customs export entry. Keep copies of the invoice, packing list, transport documents, certificates and payment receipts. Register with the relevant trade bodies if your product needs a licence. The [Kenya Export Promotion and Branding Agency](https://makeitkenya.go.ke/) and county trade offices can guide new exporters on markets, training and trade fairs.",
         ],
       },
       {

@@ -18,9 +18,9 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "1. Betcheza — strong Kenyan-focused option",
+        heading: "1. Betcheza",
         paragraphs: [
-          "Website: [betcheza.co.ke](https://www.betcheza.co.ke/)",
+          "**Strong Kenyan-focused option** — [betcheza.co.ke](https://www.betcheza.co.ke/)",
         ],
         list: [
           "Expert tipsters and performance tracking.",
@@ -31,9 +31,9 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "2. BetTips.co.ke — independent Kenyan guide",
+        heading: "2. BetTips.co.ke",
         paragraphs: [
-          "Website: [bettips.co.ke](https://bettips.co.ke/)",
+          "**Independent Kenyan guide** — [bettips.co.ke](https://bettips.co.ke/)",
           "An independent Kenyan site with predictions, jackpot analysis, booking code guides and bookmaker reviews.",
         ],
         list: [
@@ -44,9 +44,9 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "3. Betwinner360 — free and VIP football tips",
+        heading: "3. Betwinner360",
         paragraphs: [
-          "Website: [betwinner360.com](https://betwinner360.com/)",
+          "**Free and VIP football tips** — [betwinner360.com](https://betwinner360.com/)",
           "Offers free daily predictions and paid VIP plans. It covers SportPesa and Betika jackpots plus local and international leagues.",
         ],
         list: [
@@ -57,22 +57,22 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "4. WekaTips — daily football tips and jackpots",
+        heading: "4. WekaTips",
         paragraphs: [
-          "Website: [wekatips.co.ke](https://www.wekatips.co.ke/)",
+          "**Daily football tips and jackpots** — [wekatips.co.ke](https://wekatips.co.ke/)",
           "A Kenyan tips site with daily football predictions and jackpot analysis. It offers web and SMS subscription plans.",
         ],
         list: [
           "Daily odds and multi-bet slips.",
           "Mega Jackpot and midweek jackpot analysis.",
           "Web and SMS tip packages.",
-          "[Visit WekaTips](https://www.wekatips.co.ke/)",
+          "[Visit WekaTips](https://wekatips.co.ke/)",
         ],
       },
       {
-        heading: "5. Takebet Kenya — free tips across sports",
+        heading: "5. Takebet Kenya",
         paragraphs: [
-          "Website: [takebet.ke](https://takebet.ke/betting-tips)",
+          "**Free tips across sports** — [takebet.ke](https://takebet.ke/betting-tips)",
           "Free tips for football, basketball, tennis and ice hockey, with daily, tomorrow and weekend pages.",
         ],
         list: [
@@ -83,9 +83,9 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "6. ibebet Kenya — free tips and betting guides",
+        heading: "6. ibebet Kenya",
         paragraphs: [
-          "Website: [ibebet.com](https://ibebet.com/ke/betting-tips)",
+          "**Free tips and betting guides** — [ibebet.com](https://ibebet.com/ke/betting-tips)",
           "Free tips plus guides on bookmakers and betting markets for Kenyan players.",
         ],
         list: [
@@ -95,9 +95,9 @@ export const bestGuides: BlogPost[] = [
         ],
       },
       {
-        heading: "7. BetGuru365 — paid football predictions",
+        heading: "7. BetGuru365",
         paragraphs: [
-          "Website: [betguru365.com](https://betguru365.com)",
+          "**Paid football predictions** — [betguru365.com](https://betguru365.com)",
           "Subscription football predictions with daily, weekly and monthly plans.",
         ],
         list: [
@@ -260,15 +260,15 @@ export const bestGuides: BlogPost[] = [
       {
         heading: "Main banks in Kenya",
         paragraphs: [
-          "These are some of the largest licensed commercial banks in Kenya by market share. Confirm any bank on the [CBK licensed banks list](https://centralbank.go.ke/licensed_institution/licenced-commercial-banks).",
+          "These are some of the largest licensed commercial banks in Kenya by market share. Confirm any bank on the [CBK licensed banks list](https://centralbank.go.ke/licensed_institution).",
         ],
         list: [
           "[KCB Bank Kenya](https://ke.kcbgroup.com/) — the largest bank by market share; wide branch network.",
-          "[Equity Bank Kenya](https://equitybank.co.ke/) — strong mobile and agency banking.",
+          "[Equity Bank Kenya](https://equitygroupholdings.com/ke) — strong mobile and agency banking.",
           "[Co-operative Bank of Kenya](https://co-opbank.co.ke/) — strong in cooperatives and SMEs.",
           "[NCBA Bank Kenya](https://ncbagroup.com/ke) — personal, business and asset finance.",
           "[Absa Bank Kenya](https://absabank.co.ke/) — personal and business banking.",
-          "[Stanbic Bank Kenya](https://stanbicbank.co.ke/) — corporate and personal banking.",
+          "[Stanbic Bank Kenya](https://www.stanbicbank.co.ke/) — corporate and personal banking.",
           "[I&M Bank](https://imbank.com/) — personal, business and corporate banking.",
           "[Diamond Trust Bank (DTB)](https://dtbk.dtbafrica.com/) — retail and business banking.",
           "[Standard Chartered Kenya](https://www.sc.com/ke/) — personal and corporate banking.",
@@ -315,7 +315,7 @@ export const bestGuides: BlogPost[] = [
       {
         heading: "Well-known SACCOs in Kenya",
         paragraphs: [
-          "These are some of the largest and best-known deposit-taking SACCOs. Confirm any SACCO on the [SASRA licensed SACCO list](https://www.sasra.go.ke/licensed-dt-saccos) before you join.",
+          "These are some of the largest and best-known deposit-taking SACCOs. Confirm any SACCO on the [SASRA licensed SACCO list](https://www.sasra.go.ke/licensed-dt-saccos/) before you join.",
         ],
         list: [
           "[Mwalimu National SACCO](https://www.mwalimunational.coop/) — large SACCO serving teachers.",
@@ -473,7 +473,7 @@ export const bestGuides: BlogPost[] = [
         ],
         list: [
           "[Safaricom](https://www.safaricom.co.ke/) — Home Fibre and mobile data; largest subscriber base.",
-          "[Faiba (Jamii Telecommunications)](https://www.faiba.co.ke/) — fibre internet with unlimited plans.",
+          "[Faiba (Jamii Telecommunications)](https://jtl.co.ke/) — fibre internet with unlimited plans.",
           "[Zuku](https://www.zuku.co.ke/) — fibre internet and TV.",
           "[Poa Internet](https://www.poa.co.ke/) — low-cost wireless internet in informal areas.",
           "[Mawingu](https://mawingu.co/) — wireless internet for homes and businesses.",
@@ -517,7 +517,7 @@ export const bestGuides: BlogPost[] = [
       {
         heading: "Courier companies in Kenya",
         paragraphs: [
-          "These are well-known licensed courier operators in Kenya. Check the [Communications Authority licensed courier list](https://ca.go.ke/) for the full register.",
+          "These are well-known licensed courier operators in Kenya. Check the [Communications Authority licensed courier list](https://www.ca.go.ke/) for the full register.",
         ],
         list: [
           "[Fargo Courier](https://fargocourier.co.ke/) — large local network with branches countrywide.",
@@ -570,16 +570,15 @@ export const bestGuides: BlogPost[] = [
           "These are some of the well-known licensed insurers in Kenya. Confirm any insurer on the [IRA licensed entities list](https://ira.go.ke/) before you buy a policy.",
         ],
         list: [
-          "[Britam](https://www.britam.co.ke/) — life, health, general and investments.",
-          "[Jubilee Insurance](https://www.jubileeinsurance.com/) — life, health, motor and business cover.",
-          "[CIC Insurance Group](https://www.cic.co.ke/) — general, life and micro-insurance.",
+          "[Britam](https://britam.com/) — life, health, general and investments.",
+          "[Jubilee Insurance](https://jubileeinsurance.com/ke/) — life, health, motor and business cover.",
+          "[CIC Insurance Group](https://ke.cicinsurancegroup.com/) — general, life and micro-insurance.",
           "[ICEA LION Group](https://www.icealion.com/) — life, health, general and pensions.",
           "[APA Insurance](https://www.apainsurance.org/) — motor, health, property and business.",
-          "[Old Mutual Kenya](https://www.oldmutual.co.ke/) — life, investments and savings.",
+          "[Old Mutual Kenya](https://www.oldmutual.co.ke/) — life, general insurance, investments and savings (formerly UAP Old Mutual).",
           "[Madison Insurance](https://www.madison.co.ke/) — life and general insurance.",
           "[Sanlam Kenya](https://www.sanlam.co.ke/) — life, general and investments.",
           "[AAR Insurance](https://www.aar-insurance.com/) — health and general insurance.",
-          "[UAP Old Mutual](https://www.uapoldmutual.com/) — general and life insurance.",
         ],
       },
       {
@@ -728,10 +727,10 @@ export const bestGuides: BlogPost[] = [
         list: [
           "[Spice Travel](https://spicetravel.co.ke/) — IATA-certified travel agency in Nairobi since 1994.",
           "[Carlson Wagonlit Travel](https://mycwt.com/) — corporate and business travel.",
-          "[Acharya Travel Agencies](http://acharyatravel.com/) — flights and travel services (Moi Avenue).",
+          "[Acharya Travel Agencies](https://acharyatravel.com/) — flights and travel services (Moi Avenue).",
           "[Attic Tours & Travel](https://attictravel.com/) — safaris, beach holidays and hotel bookings.",
           "[Kenya Dream Holidays](https://kenyadreamholidays.com/) — tours and safari packages.",
-          "[Best Adventure Safaris](http://bestadventuresafaris.com/) — safari and tour packages.",
+          "[Best Adventure Safaris](https://www.bestadventuresafaris.com/) — safari and tour packages.",
           "[KATA directory](https://katakenya.org/) — Kenya Association of Travel Agents member list.",
         ],
       },
@@ -783,7 +782,7 @@ export const bestGuides: BlogPost[] = [
           "[JW Marriott Nairobi](https://www.marriott.com/en-us/hotels/nbojw-jw-marriott-hotel-nairobi/) — tall modern hotel in Westlands.",
           "[Sankara Nairobi](https://www.sankara.com/) — art-filled hotel in Westlands.",
           "[Tribe Hotel](https://www.tribehotel.com/) — design hotel in Gigiri.",
-          "[The Social House](http://thesocialhouse.ke/) — boutique hotel in Lavington.",
+          "[The Social House](https://thesocialhouse.ke/) — boutique hotel in Lavington.",
           "[Eka Hotel](https://www.ekahotel.com/) — near the airport on Mombasa Road.",
           "[Four Points by Sheraton Airport](https://www.fourpointsnairobiairport.com/) — next to JKIA.",
         ],
