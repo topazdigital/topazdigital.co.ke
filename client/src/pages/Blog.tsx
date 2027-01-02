@@ -31,6 +31,13 @@ function toPost(b: any): Post {
 
 const staticPosts: Post[] = blogPosts.map((p) => toPost({ ...p, image_url: p.image, published_at: p.date, content: p.sections?.flatMap((s: any) => s.paragraphs || []).join(" ") || "" }));
 
+function mergePosts(apiPosts: Post[]): Post[] {
+  const map = new Map<string, Post>();
+  for (const p of staticPosts) map.set(p.slug, p);
+  for (const p of apiPosts) map.set(p.slug, p);
+  return Array.from(map.values()).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+}
+
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString("en-KE", { day: "numeric", month: "short", year: "numeric" });
 
@@ -50,7 +57,7 @@ export default function Blog() {
   const [posts, setPosts] = useState<Post[]>(staticPosts);
   useEffect(() => {
     blogApi.list().then((d: any) => {
-      if (Array.isArray(d) && d.length) setPosts(d.map(toPost));
+      if (Array.isArray(d)) setPosts(mergePosts(d.map(toPost)));
     }).catch(() => {});
   }, []);
   const [query, setQuery] = useState("");
