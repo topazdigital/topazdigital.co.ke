@@ -26,6 +26,7 @@ import mpesaRoutes from "./routes/mpesa.js";
 import trackRoutes from "./routes/track.js";
 import blogsRoutes from "./routes/blogs.js";
 import imageRoutes from "./routes/images.js";
+import feedRoutes from "./routes/feed.js";
 import { getPageMeta, injectMeta } from "./lib/shareMeta.js";
 import { adminGate, adminGatePage, adminGateSubmit } from "./middleware/adminGate.js";
 
@@ -44,6 +45,9 @@ app.use(express.urlencoded({ extended: true }));
 
 // Product image cache (before the rate limiter so image grids load freely)
 app.use("/api/img", imageRoutes);
+
+// Google Merchant Center product feed (all shop products)
+app.use("/feed", feedRoutes);
 
 const limiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 300 });
 app.use("/api", (req, res, next) => (req.path.startsWith("/img") ? next() : limiter(req, res, next)));
