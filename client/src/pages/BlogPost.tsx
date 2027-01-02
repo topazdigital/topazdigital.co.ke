@@ -20,12 +20,14 @@ const formatDate = (date: string) =>
 export default function BlogPost() {
   const { slug } = useParams();
   const staticPost = getBlogPost(slug);
-  const [post, setPost] = useState<any>(staticPost);
-  const [loading, setLoading] = useState(!staticPost);
+  const [postState, setPostState] = useState<{ slug?: string; data: any }>({ slug, data: staticPost });
+  const [loadingSlug, setLoadingSlug] = useState<string | null>(staticPost ? null : slug ?? null);
 
   useEffect(() => {
     if (!slug) return;
-    setLoading(true);
+    const base = getBlogPost(slug);
+    setPostState({ slug, data: base });
+    setLoadingSlug(base ? null : slug);
     blogApi.get(slug).then((d: any) => {
       if (d) {
         const date = d.published_at || d.created_at || new Date().toISOString();
@@ -34,21 +36,26 @@ export default function BlogPost() {
         const sections = d.content
           ? [{ paragraphs: String(d.content).split(/\n\n+/).filter(Boolean) }]
           : [];
-        setPost({
-          slug: d.slug,
-          title: d.title,
-          excerpt: d.excerpt || "",
-          category: d.category || "General",
-          date: String(date).slice(0, 10),
-          readTime: `${mins} min read`,
-          image: d.image_url || undefined,
-          accent: "from-brand-600 to-brand-800",
-          sections: sections.length ? sections : staticPost?.sections || [],
+        setPostState({
+          slug,
+          data: {
+            slug: d.slug,
+            title: d.title,
+            excerpt: d.excerpt || "",
+            category: d.category || "General",
+            date: String(date).slice(0, 10),
+            readTime: `${mins} min read`,
+            image: d.image_url || undefined,
+            accent: "from-brand-600 to-brand-800",
+            sections: sections.length ? sections : base?.sections || [],
+          },
         });
       }
-    }).catch(() => {}).finally(() => setLoading(false));
+    }).catch(() => {}).finally(() => setLoadingSlug((cur) => (cur === slug ? null : cur)));
   }, [slug]);
 
+  const post = postState.slug === slug ? postState.data : staticPost;
+  const loading = loadingSlug === slug;
   if (loading) return null;
 
   if (!post) {
