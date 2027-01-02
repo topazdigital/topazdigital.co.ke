@@ -61,8 +61,10 @@ function absoluteImage(url: unknown): string {
   const raw = String(url ?? "").trim();
   if (!raw) return "";
   // Product images are served from our own domain, same rule as the shop page.
-  const m = raw.match(/\/wp-content\/uploads\/(.+)$/);
-  if (m) return `${FEED_SITE}/api/img/${m[1]}`;
+  const abs = raw.match(/^(?:https?:)?\/\/([^/]+)\/wp-content\/uploads\/(.+)$/);
+  if (abs) return `${FEED_SITE}/api/img/${abs[1].toLowerCase()}/${abs[2]}`;
+  const rel = raw.match(/\/wp-content\/uploads\/(.+)$/);
+  if (rel) return `${FEED_SITE}/api/img/${rel[1]}`;
   if (raw.startsWith("/")) return FEED_SITE + raw;
   if (/^https?:\/\//i.test(raw)) return raw;
   return "";

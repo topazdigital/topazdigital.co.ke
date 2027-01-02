@@ -35,8 +35,12 @@ function publicProduct(p: any) {
   const copy = { ...p };
   delete copy.source_url;
   if (typeof copy.image_url === "string") {
-    const m = copy.image_url.match(/\/wp-content\/uploads\/(.+)$/);
-    if (m) copy.image_url = `/api/img/${m[1]}`;
+    const m = copy.image_url.match(/^(?:https?:)?\/\/([^/]+)\/wp-content\/uploads\/(.+)$/);
+    if (m) copy.image_url = `/api/img/${m[1].toLowerCase()}/${m[2]}`;
+    else {
+      const rel = copy.image_url.match(/\/wp-content\/uploads\/(.+)$/);
+      if (rel) copy.image_url = `/api/img/${rel[1]}`;
+    }
   }
   return copy;
 }

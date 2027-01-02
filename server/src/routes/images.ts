@@ -10,12 +10,31 @@ const CACHE_DIR = path.resolve(__dirname, "..", "..", "uploads", "products");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
 const inflight = new Map<string, Promise<Buffer>>();
 
+// Hosts allowed in the /api/img/<host>/<path> image cache.
+const ALLOWED_SOURCE_HOSTS = new Set([
+  "sky-coder.com",
+  "www.sky-coder.com",
+  "gpl247.com",
+  "www.gpl247.com",
+  "gplwppass.com",
+  "www.gplwppass.com",
+  "gpldownload.com",
+  "www.gpldownload.com",
+]);
+
 const router = Router();
 
 function upstreamUrl(relPath: string): URL | null {
   const clean = String(relPath || "").replace(/^\/+/, "");
   if (!clean || clean.includes("..") || !/^[A-Za-z0-9_\-./]+$/.test(clean)) return null;
   if (!/\.(jpe?g|png|webp|gif|avif)$/i.test(clean)) return null;
+  // New form: /api/img/<source-host>/<path> for products from other shops.
+  const parts = clean.split("/");
+  if (parts.length > 1 && parts[0].includes(".")) {
+    const host = parts.shift()!.toLowerCase();
+    if (!ALLOWED_SOURCE_HOSTS.has(host)) return null;
+    return new URL(`https://${host}/wp-content/uploads/${parts.join("/")}`);
+  }
   return new URL("https://sky-coder.com/wp-content/uploads/" + clean);
 }
 
