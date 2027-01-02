@@ -3,26 +3,107 @@ import type { BlogPost } from "./content";
 export const bestGuides: BlogPost[] = [
   {
     slug: "best-betting-tips-sites-kenya",
-    title: "Best Betting Tips Sites in Kenya (Names, Links and What to Check)",
-    excerpt: "A list of Kenyan betting tips and review sites, the licensed bookmakers they cover, and the checks to make before you trust any tip.",
+    title: "Best Betting Tips Sites in Kenya (Top Picks, Features and Links)",
+    excerpt: "The best betting tips sites in Kenya, ranked. Compare tipsters, AI predictions, jackpot analysis, free tips and links to visit each site.",
     category: "Best in Kenya",
     date: "2027-01-02",
-    readTime: "7 min read",
+    readTime: "8 min read",
     image: "/images/blog/best-betting-tips.webp",
     accent: "from-emerald-600 to-brand-800",
     sections: [
       {
-        heading: "Betting tips and review sites in Kenya",
+        heading: "Recommended betting tips websites in Kenya",
         paragraphs: [
-          "These are well-known Kenyan sites that publish predictions, bookmaker reviews and betting guides. Use them as research tools, not as a promise of wins.",
+          "If you want the best betting tips sites in Kenya, check prediction accuracy, transparency of past results, odds analysis, football coverage, daily updates, and whether the site gives useful advice instead of only jackpot predictions. Here are platforms worth comparing, including Kenyan-focused and international options.",
+        ],
+      },
+      {
+        heading: "1. Betcheza — strong Kenyan-focused option",
+        paragraphs: [
+          "Website: [betcheza.co.ke](https://www.betcheza.co.ke/)",
         ],
         list: [
-          "[bettips.co.ke](https://bettips.co.ke) — bookmaker reviews, licence checks and daily tips.",
-          "[BetMzuri](https://betmzuri.com) — compares bookmakers on licence, M-Pesa paybill and bonuses.",
-          "[Bookmakers.co.ke](https://www.bookmakers.co.ke/) — compares odds, jackpots and welcome offers.",
-          "[Bettingtop10 Kenya](https://bettingtop10.ke/) — reviews and guides for online sportsbooks.",
-          "[Kenya-Betting.com](https://kenya-betting.com) — betting site reviews and predictions.",
-          "[BetGuru365](https://betguru365.com) — football tips on paid subscription plans.",
+          "Expert tipsters and performance tracking.",
+          "AI match predictions.",
+          "Live odds, jackpot analysis and community.",
+          "Leaderboards and tipster competitions.",
+          "[Visit Betcheza](https://www.betcheza.co.ke/)",
+        ],
+      },
+      {
+        heading: "2. BetTips.co.ke — independent Kenyan guide",
+        paragraphs: [
+          "Website: [bettips.co.ke](https://bettips.co.ke/)",
+          "An independent Kenyan site with predictions, jackpot analysis, booking code guides and bookmaker reviews.",
+        ],
+        list: [
+          "Football predictions for local and European leagues.",
+          "Jackpot analysis for weekend and midweek cards.",
+          "Bookmaker reviews with licence checks.",
+          "[Visit BetTips.co.ke](https://bettips.co.ke/)",
+        ],
+      },
+      {
+        heading: "3. Betwinner360 — free and VIP football tips",
+        paragraphs: [
+          "Website: [betwinner360.com](https://betwinner360.com/)",
+          "Offers free daily predictions and paid VIP plans. It covers SportPesa and Betika jackpots plus local and international leagues.",
+        ],
+        list: [
+          "Free predictions with today, tomorrow and weekend pages.",
+          "SportPesa Mega Jackpot and Betika jackpot analysis.",
+          "VIP and VVIP subscription options.",
+          "[Visit Betwinner360](https://betwinner360.com/)",
+        ],
+      },
+      {
+        heading: "4. WekaTips — daily football tips and jackpots",
+        paragraphs: [
+          "Website: [wekatips.co.ke](https://www.wekatips.co.ke/)",
+          "A Kenyan tips site with daily football predictions and jackpot analysis. It offers web and SMS subscription plans.",
+        ],
+        list: [
+          "Daily odds and multi-bet slips.",
+          "Mega Jackpot and midweek jackpot analysis.",
+          "Web and SMS tip packages.",
+          "[Visit WekaTips](https://www.wekatips.co.ke/)",
+        ],
+      },
+      {
+        heading: "5. Takebet Kenya — free tips across sports",
+        paragraphs: [
+          "Website: [takebet.ke](https://takebet.ke/betting-tips)",
+          "Free tips for football, basketball, tennis and ice hockey, with daily, tomorrow and weekend pages.",
+        ],
+        list: [
+          "Free predictions with no subscription.",
+          "Coverage of major leagues in Europe, Africa and the Americas.",
+          "Tips on 1X2, over/under and handicap markets.",
+          "[Visit Takebet Kenya](https://takebet.ke/betting-tips)",
+        ],
+      },
+      {
+        heading: "6. ibebet Kenya — free tips and betting guides",
+        paragraphs: [
+          "Website: [ibebet.com](https://ibebet.com/ke/betting-tips)",
+          "Free tips plus guides on bookmakers and betting markets for Kenyan players.",
+        ],
+        list: [
+          "Free betting tips across several sports.",
+          "Guides to Kenyan betting sites and odds.",
+          "[Visit ibebet Kenya](https://ibebet.com/ke/betting-tips)",
+        ],
+      },
+      {
+        heading: "7. BetGuru365 — paid football predictions",
+        paragraphs: [
+          "Website: [betguru365.com](https://betguru365.com)",
+          "Subscription football predictions with daily, weekly and monthly plans.",
+        ],
+        list: [
+          "Daily and weekly football tips.",
+          "Predictions for popular Kenyan and international bookmakers.",
+          "[Visit BetGuru365](https://betguru365.com)",
         ],
       },
       {
