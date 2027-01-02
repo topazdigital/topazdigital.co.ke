@@ -19,7 +19,7 @@ jobs:
           script: |
             set -e
             cd ~/topaz
-            git checkout -- package-lock.json client/public/sitemap.xml
+            git checkout -- package-lock.json client/public/sitemap.xml server/generated/meta.json
             git pull --ff-only origin main
             npm install --no-audit --no-fund
             npm run build
