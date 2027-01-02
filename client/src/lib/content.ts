@@ -10911,6 +10911,68 @@ export const privacySections: BlogSection[] = [
   },
 ];
 
+export const returnSections: BlogSection[] = [
+  {
+    heading: "About this policy",
+    paragraphs: [
+      "This policy explains returns and refunds for products bought from the Topaz Digital Shop (topazdigital.co.ke/shop). These products are ready-made digital items such as themes, plugins, scripts, mobile apps and templates. For web design, hosting, domains and cyber services, read our Terms of Service at topazdigital.co.ke/terms.",
+    ],
+  },
+  {
+    heading: "Digital products are delivered instantly",
+    paragraphs: [
+      "After we confirm your payment, we send your download link by email or in your order page. Because the files are digital, you cannot return a product after you download it. All sales are final once the files are delivered, except in the cases below.",
+    ],
+  },
+  {
+    heading: "When you get a fix or a refund",
+    paragraphs: [
+      "We want every product to work as described. You get a fix or a full refund when:",
+    ],
+    list: [
+      "The product is faulty or does not work as described, and we cannot fix it.",
+      "The files are damaged or incomplete, and we cannot send a working copy.",
+      "You were charged twice, or you paid but never got your download link.",
+    ],
+  },
+  {
+    heading: "When we do not give a refund",
+    paragraphs: [
+      "We do not give a refund when:",
+    ],
+    list: [
+      "You changed your mind after you downloaded the product.",
+      "You bought the wrong product by mistake and already downloaded it.",
+      "The product works as described, but it does not fit your own project, hosting or design.",
+      "The problem comes from your hosting, server or another plugin that is not part of the product.",
+    ],
+  },
+  {
+    heading: "How to ask for a fix or a refund",
+    paragraphs: [
+      "Email info@topazdigital.co.ke or send a WhatsApp message to +254 723 744 915 within 7 days of your purchase. Add your order number or M-Pesa code, the product name and a short note or screenshot of the problem. We reply within 2 business days. We first try to fix the product or send a working file. If we cannot fix it, we approve your refund.",
+    ],
+  },
+  {
+    heading: "How we pay refunds",
+    paragraphs: [
+      "We send approved refunds to the same method you used to pay, such as M-Pesa or bank transfer. Refunds are paid within 5 business days after we approve them. Product prices are shown in US dollars. M-Pesa payments are collected in Kenyan shillings at the rate shown at checkout, and refunds use the same amount in Kenyan shillings that you paid.",
+    ],
+  },
+  {
+    heading: "Cancellations",
+    paragraphs: [
+      "Digital orders start at once, so you cannot cancel an order after we send the download link. If you paid by mistake before delivery, contact us and we will cancel the order and refund you.",
+    ],
+  },
+  {
+    heading: "Questions",
+    paragraphs: [
+      "Not sure if a product fits your project? Email info@topazdigital.co.ke or call +254 723 744 915 before you buy. We are happy to check it with you.",
+    ],
+  },
+];
+
 export const termsSections: BlogSection[] = [
   {
     heading: "Using this website",
@@ -10933,7 +10995,7 @@ export const termsSections: BlogSection[] = [
   {
     heading: "Shop products",
     paragraphs: [
-      "Shop products are ready-made themes, plugins, scripts and templates. Because they are digital downloads, orders cannot be refunded once the files are delivered, unless the product is faulty and we cannot fix it. Product prices are shown in US dollars; M-Pesa payments are collected in Kenyan shillings at the rate shown at checkout.",
+      "Shop products are ready-made themes, plugins, scripts and templates. Because they are digital downloads, orders cannot be refunded once the files are delivered, unless the product is faulty and we cannot fix it. Read our Return & Refund Policy at topazdigital.co.ke/return-policy for full details. Product prices are shown in US dollars; M-Pesa payments are collected in Kenyan shillings at the rate shown at checkout.",
     ],
   },
   {

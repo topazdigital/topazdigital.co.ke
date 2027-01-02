@@ -22,6 +22,7 @@ import Track from "./pages/Track";
 import Downloads from "./pages/Downloads";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import ReturnPolicy from "./pages/ReturnPolicy";
 import AdminLogin from "./pages/admin/Login";
 import AdminDashboard from "./pages/admin/Dashboard";
 import AdminOrders from "./pages/admin/Orders";
@@ -62,6 +63,7 @@ export default function App() {
         <Route path="/downloads" element={<Downloads />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />
+        <Route path="/return-policy" element={<ReturnPolicy />} />
       </Route>
 
       {/* Admin area: every page is guarded and kept out of search engines. */}

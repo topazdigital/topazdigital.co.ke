@@ -39,6 +39,7 @@ const PAGES: Record<string, { title: string; description: string }> = {
   "/downloads": { title: "Free Downloads — Government Forms, Printer Reset Tools & Agreements | Topaz Digital", description: "Download the P3 form, police abstract, NTSA transfer links, KRA forms, land forms, court forms, WicReset and printer adjustment tools. Official links in one place." },
   "/privacy": { title: "Privacy Policy | Topaz Digital", description: "How Topaz Digital collects, uses and protects your personal information when you use our website, shop and cyber services." },
   "/terms": { title: "Terms of Service | Topaz Digital", description: "The terms that apply when you use the Topaz Digital website, buy from our shop or order web design, hosting and cyber services." },
+  "/return-policy": { title: "Return & Refund Policy | Topaz Digital", description: "How returns, fixes and refunds work for digital products bought from the Topaz Digital Shop: themes, plugins, scripts, apps and templates." },
 };
 
 const CATEGORY_SHARE: Record<string, string> = {

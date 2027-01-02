@@ -36,6 +36,7 @@ const urls = [
   { loc: "/downloads", priority: "0.8", changefreq: "weekly" },
   { loc: "/privacy", priority: "0.3", changefreq: "yearly" },
   { loc: "/terms", priority: "0.3", changefreq: "yearly" },
+  { loc: "/return-policy", priority: "0.3", changefreq: "yearly" },
   ...services.map((s) => ({ loc: `/services/${s.slug}`, priority: "0.7", changefreq: "monthly" })),
   ...cyber.map((c) => ({ loc: `/cyber/${c.slug}`, priority: "0.7", changefreq: "monthly" })),
   ...products.map((p) => ({ loc: `/shop/${p.slug}`, priority: "0.6", changefreq: "monthly" })),

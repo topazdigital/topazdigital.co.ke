@@ -124,6 +124,7 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <Link to="/privacy" className="transition hover:text-topaz-400">Privacy Policy</Link>
             <Link to="/terms" className="transition hover:text-topaz-400">Terms of Service</Link>
+            <Link to="/return-policy" className="transition hover:text-topaz-400">Return & Refund Policy</Link>
             <Link to="/track" className="transition hover:text-topaz-400">Track Order</Link>
             <span className="flex items-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-topaz-400" /> Innovating Africa Digitally.
