@@ -13,8 +13,11 @@ const services = readJson("client/src/data/services.json");
 const cyber = readJson("client/src/data/cyber.json");
 const products = readJson("client/src/data/products.json");
 
-const contentTs = fs.readFileSync(path.join(root, "client/src/lib/content.ts"), "utf8");
-const blogSlugs = [...contentTs.matchAll(/^\s{4}slug:\s*"([^"]+)"/gm)].map((m) => m[1]);
+const guideFiles = ["client/src/lib/content.ts", "client/src/lib/schoolGuides.ts", "client/src/lib/bestGuides.ts"];
+const blogSlugs = guideFiles.flatMap((rel) => {
+  const text = fs.readFileSync(path.join(root, rel), "utf8");
+  return [...text.matchAll(/^\s{4}slug:\s*"([^"]+)"/gm)].map((m) => m[1]);
+});
 
 const urls = [
   { loc: "/", priority: "1.0", changefreq: "weekly" },

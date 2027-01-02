@@ -1,4 +1,5 @@
 import { schoolGuides } from "./schoolGuides";
+import { bestGuides } from "./bestGuides";
 
 export type Faq = { q: string; a: string };
 
@@ -10839,6 +10840,7 @@ export const blogPosts: BlogPost[] = [
 
 
 ...schoolGuides,
+...bestGuides,
 ];
 
 export const getBlogPost = (slug?: string) => blogPosts.find((p) => p.slug === slug);
