@@ -8,7 +8,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "7 min read",
-    image: "/images/blog/best-betting-tips.jpg",
+    image: "/images/blog/best-betting-tips.webp",
     accent: "from-emerald-600 to-brand-800",
     sections: [
       {
@@ -65,7 +65,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "7 min read",
-    image: "/images/blog/best-betting-sites.jpg",
+    image: "/images/blog/best-betting-sites.webp",
     accent: "from-brand-600 to-brand-800",
     sections: [
       {
@@ -120,7 +120,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "7 min read",
-    image: "/images/blog/best-loan-apps.jpg",
+    image: "/images/blog/best-loan-apps.webp",
     accent: "from-topaz-500 to-brand-700",
     sections: [
       {
@@ -173,7 +173,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "6 min read",
-    image: "/images/blog/best-banks.jpg",
+    image: "/images/blog/best-banks.webp",
     accent: "from-brand-600 to-topaz-500",
     sections: [
       {
@@ -228,7 +228,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "6 min read",
-    image: "/images/blog/best-saccos.jpg",
+    image: "/images/blog/best-saccos.webp",
     accent: "from-emerald-600 to-brand-700",
     sections: [
       {
@@ -281,7 +281,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "6 min read",
-    image: "/images/blog/best-web-hosting.jpg",
+    image: "/images/blog/best-web-hosting.webp",
     accent: "from-brand-800 to-navy-950",
     sections: [
       {
@@ -334,7 +334,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "5 min read",
-    image: "/images/blog/best-domains.jpg",
+    image: "/images/blog/best-domains.webp",
     accent: "from-topaz-500 to-brand-700",
     sections: [
       {
@@ -382,7 +382,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "6 min read",
-    image: "/images/blog/best-internet.jpg",
+    image: "/images/blog/best-internet.webp",
     accent: "from-brand-600 to-brand-800",
     sections: [
       {
@@ -480,7 +480,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "6 min read",
-    image: "/images/blog/best-insurance.jpg",
+    image: "/images/blog/best-insurance.webp",
     accent: "from-brand-600 to-topaz-500",
     sections: [
       {
@@ -531,7 +531,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "5 min read",
-    image: "/images/blog/best-phone-repair.jpg",
+    image: "/images/blog/best-phone-repair.webp",
     accent: "from-topaz-500 to-brand-700",
     sections: [
       {
@@ -739,7 +739,7 @@ export const bestGuides: BlogPost[] = [
     category: "Best in Kenya",
     date: "2027-01-02",
     readTime: "5 min read",
-    image: "/images/blog/best-cyber-cafes.jpg",
+    image: "/images/blog/best-cyber-cafes.webp",
     accent: "from-topaz-500 to-brand-700",
     sections: [
       {

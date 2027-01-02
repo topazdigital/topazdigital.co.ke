@@ -30,6 +30,21 @@ const categoryShareImages: Record<string, string> = {
 export const DEFAULT_SHARE_IMAGE = "/images/og/og-default.jpg";
 
 const credits: Record<string, string> = {
+  "/images/blog/best-betting-tips.webp": "Photo: Betty Longbottom, CC BY-SA 2.0, via Wikimedia Commons",
+  "/images/blog/best-betting-sites.webp": "Photo: Milliped, CC BY 3.0, via Wikimedia Commons",
+  "/images/blog/best-banks.webp": "Photo: Adrian Pingstone, Public domain, via Wikimedia Commons",
+  "/images/blog/best-saccos.webp": "Photo: Haelliott, CC BY-SA 3.0, via Wikimedia Commons",
+  "/images/blog/best-web-hosting.webp": "Photo: David Monniaux, CC BY-SA 3.0, via Wikimedia Commons",
+  "/images/blog/best-domains.webp": "Photo: ComputerUserUser, CC0, via Wikimedia Commons",
+  "/images/blog/best-internet.webp": "Photo: Stealth Communications, CC BY-SA 3.0, via Wikimedia Commons",
+  "/images/blog/best-courier.webp": "Photo: ThomasYehYeh, CC BY-SA 4.0, via Wikimedia Commons",
+  "/images/blog/best-insurance.webp": "Photo: Tangent, CC BY-SA 3.0, via Wikimedia Commons",
+  "/images/blog/best-phone-repair.webp": "Photo: Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons",
+  "/images/blog/best-laptop-shops.webp": "Photo: Premeditated, Tom Page, Maurizio Pesce, CC BY 2.0, via Wikimedia Commons",
+  "/images/blog/best-travel-agents.webp": "Photo: Clarke Dhana, CC BY-SA 4.0, via Wikimedia Commons",
+  "/images/blog/best-hotels.webp": "Photo: Daniel Case, CC BY-SA 4.0, via Wikimedia Commons",
+  "/images/blog/best-cyber-cafes.webp": "Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons",
+  "/images/blog/best-loan-apps.webp": "Photo: Fiona Graham, CC BY-SA 2.0, via Wikimedia Commons",
   "/images/blog/kra.jpg": "Photo: Arthur Buliva, CC BY-SA 3.0, via Wikimedia Commons",
   "/images/blog/vehicles.jpg": "Photo: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons",
   "/images/blog/money.jpg": "Photo: Fiona Graham, CC BY-SA 2.0, via Wikimedia Commons",
